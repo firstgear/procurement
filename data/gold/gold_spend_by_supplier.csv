@@ -1,0 +1,224 @@
+supplier_name,tier,year,spend_eur,transactions
+Microsoft Azure,Strategic,2022,32183144.06,108
+Salesforce,Strategic,2022,29975472.31,84
+Accenture,Strategic,2022,19744355.88,56
+Capgemini,Strategic,2022,16852407.65,48
+AWS,Strategic,2022,15461823.21,36
+SAP,Strategic,2022,15209144.84,72
+TCS,Strategic,2022,12095391.99,42
+ServiceNow,Strategic,2022,8847770.45,24
+Microsoft,Strategic,2022,8795191.53,24
+NetApp,Preferred,2022,5078077.27,72
+Palo Alto Networks,Preferred,2022,4841924.23,58
+Dell Technologies,Preferred,2022,4046859.89,48
+CrowdStrike,Preferred,2022,3994681.94,36
+Infosys,Preferred,2022,2859663.93,32
+Okta,Preferred,2022,2684919.54,36
+Deloitte,Preferred,2022,2682521.08,24
+Informatica,Preferred,2022,2525366.78,34
+Fortinet,Preferred,2022,2494492.21,24
+Oracle Cloud Infrastructure,Preferred,2022,2466511.36,36
+Atlassian,Preferred,2022,2115165.6,36
+Datadog,Preferred,2022,1865203.04,24
+HPE (Aruba),Preferred,2022,1632990.16,21
+Pure Storage,Tactical,2022,1541555.15,24
+Databricks,Preferred,2022,1336279.85,12
+Workday,Preferred,2022,1329746.07,12
+Splunk,Preferred,2022,1326095.86,12
+Zscaler,Preferred,2022,1202599.07,12
+Coupa,Preferred,2022,1094460.05,13
+Netskope,Tactical,2022,1069630.31,24
+Cognizant,Preferred,2022,994902.69,24
+NiCE,Tactical,2022,931781.74,20
+Genesys,Preferred,2022,893353.99,12
+Qlik,Tactical,2022,861901.54,33
+Boomi,Tactical,2022,829121.14,20
+GitLab,Tactical,2022,745196.03,12
+Zoom,Tactical,2022,735230.98,12
+Juniper Networks,Tactical,2022,666993.65,12
+BeyondTrust,Niche,2022,491703.79,36
+Sirion,Niche,2022,489026.41,24
+Mendix,Tactical,2022,467804.4,24
+Dynatrace,Tactical,2022,383504.48,12
+SentinelOne,Tactical,2022,373859.93,12
+Google Cloud,Preferred,2022,323737.75,12
+Appian,Niche,2022,89931.18,10
+Microsoft Azure,Strategic,2023,36434296.39,108
+Salesforce,Strategic,2023,31698690.89,84
+AWS,Strategic,2023,19667449.74,40
+SAP,Strategic,2023,18104639.47,77
+Capgemini,Strategic,2023,17505211.44,48
+Accenture,Strategic,2023,15098456.98,48
+TCS,Strategic,2023,13949156.34,48
+Microsoft,Strategic,2023,9201633.39,24
+ServiceNow,Strategic,2023,9166515.81,24
+NetApp,Preferred,2023,5714589.77,72
+Infosys,Preferred,2023,4724563.14,48
+CrowdStrike,Preferred,2023,4636337.47,39
+Palo Alto Networks,Preferred,2023,3988786.82,48
+Dell Technologies,Preferred,2023,3848080.32,42
+Okta,Preferred,2023,3844134.13,46
+Informatica,Preferred,2023,2977240.72,36
+Fortinet,Preferred,2023,2947304.56,24
+Deloitte,Preferred,2023,2829046.24,24
+Oracle Cloud Infrastructure,Preferred,2023,2777692.74,36
+HPE (Aruba),Preferred,2023,2131818.33,24
+Datadog,Preferred,2023,2115491.47,24
+Coupa,Preferred,2023,2087195.02,24
+Zscaler,Preferred,2023,1987823.45,15
+Pure Storage,Tactical,2023,1686812.53,24
+Splunk,Preferred,2023,1535747.0,12
+Databricks,Preferred,2023,1439670.03,12
+Genesys,Preferred,2023,1439106.57,17
+Workday,Preferred,2023,1420749.52,12
+NiCE,Tactical,2023,1260386.61,24
+Netskope,Tactical,2023,1228978.89,24
+Boomi,Tactical,2023,1114246.01,24
+Cognizant,Preferred,2023,1067567.91,24
+Atlassian,Preferred,2023,984040.32,14
+Qlik,Tactical,2023,960598.08,36
+Zoom,Tactical,2023,780984.38,12
+GitLab,Tactical,2023,765854.91,12
+Juniper Networks,Tactical,2023,750457.71,12
+SentinelOne,Tactical,2023,685717.64,17
+BeyondTrust,Niche,2023,640831.19,41
+CyberArk,Preferred,2023,614575.09,7
+Sirion,Niche,2023,540486.98,24
+Mendix,Tactical,2023,504207.67,24
+Dynatrace,Tactical,2023,401520.77,12
+Google Cloud,Preferred,2023,360765.76,12
+Microsoft Azure,Strategic,2024,40884822.19,108
+Salesforce,Strategic,2024,33809406.64,84
+AWS,Strategic,2024,26666227.26,48
+SAP,Strategic,2024,25664919.75,89
+Capgemini,Strategic,2024,17895570.05,48
+Accenture,Strategic,2024,15772801.97,48
+TCS,Strategic,2024,13295760.19,43
+ServiceNow,Strategic,2024,9869970.73,24
+Microsoft,Strategic,2024,9855033.57,24
+NetApp,Preferred,2024,6881308.53,76
+CrowdStrike,Preferred,2024,5752925.4,48
+Infosys,Preferred,2024,4900742.66,48
+Palo Alto Networks,Preferred,2024,4569749.2,48
+Fortinet,Preferred,2024,4294843.57,31
+Dell Technologies,Preferred,2024,4187041.07,48
+Zscaler,Preferred,2024,3873513.2,24
+Okta,Preferred,2024,3258923.22,28
+Informatica,Preferred,2024,3162564.35,31
+Oracle Cloud Infrastructure,Preferred,2024,3089289.71,36
+Deloitte,Preferred,2024,2838294.25,24
+Workday,Preferred,2024,2428321.72,21
+HPE (Aruba),Preferred,2024,2368109.58,24
+Genesys,Preferred,2024,2333535.06,24
+Coupa,Preferred,2024,2251058.83,24
+Datadog,Preferred,2024,2217955.99,24
+Pure Storage,Tactical,2024,1965143.83,24
+Atlassian,Preferred,2024,1935525.81,21
+Databricks,Preferred,2024,1885599.1,19
+Splunk,Preferred,2024,1729711.46,12
+Netskope,Tactical,2024,1444485.47,24
+NiCE,Tactical,2024,1386662.17,24
+CyberArk,Preferred,2024,1209573.09,12
+SentinelOne,Tactical,2024,1166608.11,24
+Boomi,Tactical,2024,1139411.72,22
+Cognizant,Preferred,2024,1060391.52,24
+Qlik,Tactical,2024,1029766.31,36
+BeyondTrust,Niche,2024,863291.8,48
+Zoom,Tactical,2024,857915.4,12
+Mendix,Tactical,2024,845376.33,32
+Juniper Networks,Tactical,2024,834449.58,12
+GitLab,Tactical,2024,831581.58,12
+Sirion,Niche,2024,774782.38,36
+Dynatrace,Tactical,2024,452005.29,12
+Google Cloud,Preferred,2024,399397.6,12
+Appian,Niche,2024,115354.85,10
+Microsoft Azure,Strategic,2025,45882201.58,108
+Salesforce,Strategic,2025,38251833.55,84
+SAP,Strategic,2025,34963949.5,98
+AWS,Strategic,2025,29158216.97,48
+Capgemini,Strategic,2025,18437431.53,48
+Accenture,Strategic,2025,15900438.36,48
+TCS,Strategic,2025,15012555.54,48
+Microsoft,Strategic,2025,10937685.15,24
+ServiceNow,Strategic,2025,10652315.67,24
+NetApp,Preferred,2025,8944571.46,84
+CrowdStrike,Preferred,2025,6563970.38,48
+Fortinet,Preferred,2025,5800816.75,36
+Palo Alto Networks,Preferred,2025,5234358.49,48
+Dell Technologies,Preferred,2025,4827551.29,48
+Zscaler,Preferred,2025,4464861.0,24
+Workday,Preferred,2025,4420257.63,36
+Infosys,Preferred,2025,3735449.7,36
+Okta,Preferred,2025,3589894.1,24
+Oracle Cloud Infrastructure,Preferred,2025,3478822.06,36
+Informatica,Preferred,2025,3098024.82,24
+Deloitte,Preferred,2025,2889160.28,24
+HPE (Aruba),Preferred,2025,2710706.1,24
+Atlassian,Preferred,2025,2415153.03,24
+Coupa,Preferred,2025,2360577.71,24
+Datadog,Preferred,2025,2327115.42,24
+Databricks,Preferred,2025,2289703.51,24
+Pure Storage,Tactical,2025,2198658.66,24
+Splunk,Preferred,2025,1963680.03,12
+Genesys,Preferred,2025,1853476.99,19
+Netskope,Tactical,2025,1692591.61,24
+NiCE,Tactical,2025,1482688.06,24
+Dynatrace,Tactical,2025,1470245.6,28
+CyberArk,Preferred,2025,1380724.11,12
+SentinelOne,Tactical,2025,1355954.96,24
+Qlik,Tactical,2025,1110661.76,36
+Cognizant,Preferred,2025,1101814.08,24
+Mendix,Tactical,2025,1089148.09,36
+BeyondTrust,Niche,2025,1015260.11,48
+Juniper Networks,Tactical,2025,964502.43,12
+GitLab,Tactical,2025,914707.84,12
+Zoom,Tactical,2025,910025.63,12
+Sirion,Niche,2025,812925.94,36
+Boomi,Tactical,2025,810360.75,12
+Google Cloud,Preferred,2025,449970.43,12
+Appian,Niche,2025,202959.74,16
+Microsoft Azure,Strategic,2026,26341608.4,54
+SAP,Strategic,2026,24461402.53,54
+Salesforce,Strategic,2026,21401679.81,42
+AWS,Strategic,2026,16795624.87,24
+Capgemini,Strategic,2026,10096777.28,24
+Accenture,Strategic,2026,8626925.83,24
+TCS,Strategic,2026,8321161.08,24
+ServiceNow,Strategic,2026,5928195.1,12
+Microsoft,Strategic,2026,5903147.5,12
+NetApp,Preferred,2026,5171883.3,42
+CrowdStrike,Preferred,2026,3931621.24,24
+Fortinet,Preferred,2026,3563645.96,18
+Palo Alto Networks,Preferred,2026,3086553.94,24
+Dell Technologies,Preferred,2026,2766507.54,24
+Zscaler,Preferred,2026,2625143.0,12
+Workday,Preferred,2026,2477263.49,18
+Okta,Preferred,2026,2081131.59,12
+Infosys,Preferred,2026,2051613.05,18
+Oracle Cloud Infrastructure,Preferred,2026,2023266.13,18
+Informatica,Preferred,2026,1675071.33,12
+Deloitte,Preferred,2026,1627878.15,12
+HPE (Aruba),Preferred,2026,1526780.23,12
+Atlassian,Preferred,2026,1357192.72,12
+Coupa,Preferred,2026,1301258.08,12
+Pure Storage,Tactical,2026,1297617.81,12
+Datadog,Preferred,2026,1274968.96,12
+Databricks,Preferred,2026,1238821.71,12
+Splunk,Preferred,2026,1223858.81,6
+Netskope,Tactical,2026,963737.79,12
+Dynatrace,Tactical,2026,933058.93,18
+CyberArk,Preferred,2026,843944.28,6
+NiCE,Tactical,2026,820183.44,12
+SentinelOne,Tactical,2026,796021.05,12
+Qlik,Tactical,2026,635394.92,18
+Genesys,Preferred,2026,612688.41,6
+Cognizant,Preferred,2026,606691.42,12
+BeyondTrust,Niche,2026,602084.63,24
+Mendix,Tactical,2026,594245.19,18
+Juniper Networks,Tactical,2026,556414.05,6
+GitLab,Tactical,2026,502578.37,6
+Zoom,Tactical,2026,487920.53,6
+Sirion,Niche,2026,459252.71,18
+Boomi,Tactical,2026,456898.43,6
+Google Cloud,Preferred,2026,257945.79,6
+Appian,Niche,2026,147771.22,12

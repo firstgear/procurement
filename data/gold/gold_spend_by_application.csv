@@ -1,0 +1,222 @@
+application_id,application_name,business_unit_name,category,criticality,spend_eur
+APP0175,Data Treasury 8,Retail Banking Belgium,IT Hosting,High,36419184.64
+APP0086,Group Mobile Banking 2,SME & Corporate Banking,IT Applications,Critical,35000080.95
+APP0012,Open Risk Engine 3,Payments & Cards,IT Hosting,Medium,24890204.96
+APP0026,Core KYC Onboarding 3,Digital Bank (NL),IT Applications,Critical,24414606.13
+APP0012,Open Risk Engine 3,Digital Bank (NL),IT Hosting,Medium,22320181.04
+APP0123,Secure Core Banking 4,"Group Risk, Compliance & Finance",IT Applications,High,22197525.75
+APP0026,Core KYC Onboarding 3,Retail Banking Belgium,IT Applications,Critical,20278085.01
+APP0143,Secure Contact Center 4,Payments & Cards,IT Hosting,High,19516325.88
+APP0175,Data Treasury 8,Markets & Treasury,IT Hosting,High,17608077.97
+APP0075,Retail Mobile Banking 1,Group Operations & Technology,IT Applications,High,17397253.35
+APP0105,Secure Identity 4,Markets & Treasury,IT Hosting,Medium,17158055.13
+APP0143,Secure Contact Center 4,Group Operations & Technology,IT Hosting,High,15547049.43
+APP0125,Unified Risk Engine 1,"Group Risk, Compliance & Finance",IT Applications,Medium,15130187.62
+APP0156,Open Wealth Portal 1,Markets & Treasury,IT Applications,Medium,14932542.05
+APP0175,Data Treasury 8,Group Operations & Technology,IT Hosting,High,14862041.36
+APP0058,Group AML Monitoring 4,Digital Bank (NL),IT Hosting,Medium,14314997.63
+APP0152,Secure Credit Decisioning 6,"Group Risk, Compliance & Finance",IT Applications,High,12991886.49
+APP0058,Group AML Monitoring 4,Group Operations & Technology,IT Hosting,Medium,12310416.84
+APP0006,Secure Treasury 6,Markets & Treasury,IT Applications,Medium,11781670.39
+APP0143,Secure Contact Center 4,Leasing & Consumer Finance,IT Hosting,High,11670669.33
+APP0156,Open Wealth Portal 1,Leasing & Consumer Finance,IT Applications,Medium,11177510.21
+APP0152,Secure Credit Decisioning 6,Payments & Cards,IT Applications,High,10783113.01
+APP0152,Secure Credit Decisioning 6,Markets & Treasury,IT Applications,High,10399152.53
+APP0012,Open Risk Engine 3,Group Operations & Technology,IT Hosting,Medium,9781308.0
+APP0106,Digital AML Monitoring 2,Payments & Cards,IT Hosting,Low,9645495.96
+APP0123,Secure Core Banking 4,Payments & Cards,IT Applications,High,9582714.32
+APP0119,Secure Contact Center 4,SME & Corporate Banking,IT Applications,Medium,9464686.81
+APP0125,Unified Risk Engine 1,Group Operations & Technology,IT Applications,Medium,8872489.05
+APP0093,Group Treasury 6,Group Operations & Technology,IT Applications,High,8662735.67
+APP0012,Open Risk Engine 3,Markets & Treasury,IT Hosting,Medium,8428609.92
+APP0106,Digital AML Monitoring 2,Group Operations & Technology,IT Hosting,Low,8425378.58
+APP0167,Core Mortgage Origination 5,Digital Bank (NL),IT Applications,Medium,8353634.87
+APP0175,Data Treasury 8,Private Banking & Wealth (LU),IT Hosting,High,8333946.48
+APP0104,Smart Treasury 5,Markets & Treasury,IT Applications,High,8319122.66
+APP0123,Secure Core Banking 4,Leasing & Consumer Finance,IT Applications,High,8243050.24
+APP0125,Unified Risk Engine 1,SME & Corporate Banking,IT Applications,Medium,8007195.54
+APP0106,Digital AML Monitoring 2,SME & Corporate Banking,IT Hosting,Low,7369757.4
+APP0150,Data Mobile Banking 7,Payments & Cards,IT Hosting,Critical,7165229.22
+APP0058,Group AML Monitoring 4,SME & Corporate Banking,IT Hosting,Medium,7139535.65
+APP0058,Group AML Monitoring 4,Payments & Cards,IT Hosting,Medium,7035366.61
+APP0105,Secure Identity 4,Private Banking & Wealth (LU),IT Hosting,Medium,6976473.99
+APP0075,Retail Mobile Banking 1,Payments & Cards,IT Applications,High,6821795.08
+APP0139,Cloud KYC Onboarding 7,Digital Bank (NL),IT Applications,Medium,6719370.12
+APP0126,Digital Identity 4,Retail Banking Netherlands,IT Hosting,High,6579789.77
+APP0105,Secure Identity 4,Group Operations & Technology,IT Hosting,Medium,6391562.48
+APP0058,Group AML Monitoring 4,Leasing & Consumer Finance,IT Hosting,Medium,6360708.45
+APP0123,Secure Core Banking 4,Retail Banking Belgium,IT Applications,High,5627390.34
+APP0163,Unified Treasury 6,Group Operations & Technology,IT Security,Medium,5542977.21
+APP0068,Digital Core Banking 5,Digital Bank (NL),IT Security,High,5371873.1
+APP0099,Digital Treasury 2,Markets & Treasury,IT Applications,High,5369577.73
+APP0075,Retail Mobile Banking 1,Retail Banking Belgium,IT Applications,High,5265928.49
+APP0005,Core Payments Hub 4,Markets & Treasury,IT Security,High,5085439.2
+APP0034,Unified Card Issuing 5,Private Banking & Wealth (LU),IT Applications,High,4964510.85
+APP0012,Open Risk Engine 3,Leasing & Consumer Finance,IT Hosting,Medium,4846259.14
+APP0165,Group Regulatory Reporting 8,Digital Bank (NL),IT Hosting,High,4842651.87
+APP0125,Unified Risk Engine 1,Leasing & Consumer Finance,IT Applications,Medium,4838032.2
+APP0143,Secure Contact Center 4,SME & Corporate Banking,IT Hosting,High,4780952.37
+APP0099,Digital Treasury 2,Retail Banking Netherlands,IT Applications,High,4580046.59
+APP0131,Cloud Mortgage Origination 6,Markets & Treasury,IT Applications,High,4561033.0
+APP0051,Smart Lease Admin 7,Markets & Treasury,IT Applications,High,4534802.36
+APP0147,Unified Wealth Portal 8,Digital Bank (NL),IT Security,Critical,4495734.57
+APP0011,Group Wealth Portal 3,"Group Risk, Compliance & Finance",IT Applications,Medium,4286441.28
+APP0174,Data General Ledger 4,Retail Banking Netherlands,IT Security,High,4238906.13
+APP0099,Digital Treasury 2,Payments & Cards,IT Applications,High,4213125.36
+APP0093,Group Treasury 6,Retail Banking Netherlands,IT Applications,High,4144683.92
+APP0079,Data Lease Admin 4,Private Banking & Wealth (LU),IT Security,High,4134223.61
+APP0151,Digital CRM 8,Retail Banking Belgium,IT Security,High,4048816.57
+APP0069,Unified Card Issuing 3,Group Operations & Technology,IT Security,Low,4023702.76
+APP0072,Data Wealth Portal 2,SME & Corporate Banking,IT Applications,High,3910082.01
+APP0104,Smart Treasury 5,Digital Bank (NL),IT Applications,High,3906245.11
+APP0104,Smart Treasury 5,Leasing & Consumer Finance,IT Applications,High,3851197.79
+APP0024,Group CRM 1,Markets & Treasury,IT Hosting,Critical,3847136.11
+APP0059,Core Mortgage Origination 6,Retail Banking Belgium,IT Applications,Medium,3718752.42
+APP0007,Secure General Ledger 2,Group Operations & Technology,IT Security,Critical,3646894.46
+APP0012,Open Risk Engine 3,Retail Banking Belgium,IT Hosting,Medium,3593608.93
+APP0100,Smart Lease Admin 1,Group Operations & Technology,IT Security,Low,3458219.24
+APP0099,Digital Treasury 2,SME & Corporate Banking,IT Applications,High,3396178.95
+APP0074,Data Identity 5,Payments & Cards,IT Applications,Low,3388949.21
+APP0006,Secure Treasury 6,Retail Banking Belgium,IT Applications,Medium,3374517.95
+APP0009,Open KYC Onboarding 2,Payments & Cards,IT Applications,High,3364910.55
+APP0012,Open Risk Engine 3,SME & Corporate Banking,IT Hosting,Medium,3347504.19
+APP0046,Smart General Ledger 4,SME & Corporate Banking,IT Applications,Low,3319864.76
+APP0001,Core Risk Engine 7,Digital Bank (NL),IT Security,High,3283358.59
+APP0106,Digital AML Monitoring 2,Digital Bank (NL),IT Hosting,Low,3255426.06
+APP0113,Open Mobile Banking 6,Group Operations & Technology,IT Security,High,3233743.13
+APP0100,Smart Lease Admin 1,Digital Bank (NL),IT Security,Low,3220934.97
+APP0132,Retail KYC Onboarding 2,Payments & Cards,IT Hosting,Low,3205175.18
+APP0058,Group AML Monitoring 4,Retail Banking Belgium,IT Hosting,Medium,3201738.21
+APP0100,Smart Lease Admin 1,Retail Banking Netherlands,IT Security,Low,3190058.19
+APP0104,Smart Treasury 5,Group Operations & Technology,IT Applications,High,3099709.08
+APP0106,Digital AML Monitoring 2,Private Banking & Wealth (LU),IT Hosting,Low,3094372.33
+APP0163,Unified Treasury 6,Markets & Treasury,IT Security,Medium,3077489.81
+APP0167,Core Mortgage Origination 5,Leasing & Consumer Finance,IT Applications,Medium,3071150.72
+APP0025,Retail Regulatory Reporting 7,Digital Bank (NL),IT Security,Medium,3018873.24
+APP0167,Core Mortgage Origination 5,Payments & Cards,IT Applications,Medium,3010222.82
+APP0014,Data Identity 6,Retail Banking Belgium,IT Security,Medium,3004030.06
+APP0025,Retail Regulatory Reporting 7,Retail Banking Netherlands,IT Security,Medium,2987448.38
+APP0094,Group Card Issuing 8,Payments & Cards,IT Security,Critical,2945032.02
+APP0167,Core Mortgage Origination 5,SME & Corporate Banking,IT Applications,Medium,2941219.94
+APP0003,Unified AML Monitoring 4,Private Banking & Wealth (LU),IT Security,High,2910986.71
+APP0099,Digital Treasury 2,Group Operations & Technology,IT Applications,High,2866960.14
+APP0068,Digital Core Banking 5,Retail Banking Netherlands,IT Security,High,2854051.2
+APP0135,Data CRM 7,Payments & Cards,IT Hosting,Medium,2851402.1
+APP0030,Retail Lease Admin 4,Retail Banking Netherlands,IT Applications,Low,2830059.72
+APP0038,Cloud Lease Admin 7,Markets & Treasury,IT Applications,Critical,2743983.31
+APP0069,Unified Card Issuing 3,Payments & Cards,IT Security,Low,2691554.57
+APP0174,Data General Ledger 4,Digital Bank (NL),IT Security,High,2648887.37
+APP0143,Secure Contact Center 4,Retail Banking Belgium,IT Hosting,High,2640636.04
+APP0083,Smart Payments Hub 2,SME & Corporate Banking,IT Applications,High,2570788.11
+APP0140,Open CRM 7,Payments & Cards,IT Hosting,Low,2568114.22
+APP0093,Group Treasury 6,Digital Bank (NL),IT Applications,High,2523228.6
+APP0011,Group Wealth Portal 3,Digital Bank (NL),IT Applications,Medium,2495416.59
+APP0178,Unified Treasury 7,Payments & Cards,IT Hosting,Low,2484302.9
+APP0094,Group Card Issuing 8,Group Operations & Technology,IT Security,Critical,2480266.43
+APP0167,Core Mortgage Origination 5,Group Operations & Technology,IT Applications,Medium,2465253.86
+APP0022,Smart Treasury 2,Retail Banking Netherlands,IT Applications,High,2464698.99
+APP0002,Data KYC Onboarding 2,Leasing & Consumer Finance,IT Applications,Medium,2370851.33
+APP0169,Data Contact Center 5,Retail Banking Netherlands,IT Security,Low,2315744.0
+APP0102,Digital Mobile Banking 7,Group Operations & Technology,IT Applications,High,2311689.27
+APP0038,Cloud Lease Admin 7,Retail Banking Netherlands,IT Applications,Critical,2299000.55
+APP0163,Unified Treasury 6,"Group Risk, Compliance & Finance",IT Security,Medium,2276147.38
+APP0101,Digital Credit Decisioning 1,Group Operations & Technology,IT Security,Medium,2273798.31
+APP0039,Cloud KYC Onboarding 8,Group Operations & Technology,IT Hosting,Medium,2272832.35
+APP0003,Unified AML Monitoring 4,Retail Banking Belgium,IT Security,High,2272433.55
+APP0022,Smart Treasury 2,Markets & Treasury,IT Applications,High,2262254.71
+APP0020,Secure Wealth Portal 4,Retail Banking Belgium,IT Applications,Medium,2154064.17
+APP0042,Cloud Core Banking 1,Retail Banking Belgium,IT Hosting,Critical,2126369.73
+APP0009,Open KYC Onboarding 2,"Group Risk, Compliance & Finance",IT Applications,High,2120708.57
+APP0090,Digital Data Platform 5,Retail Banking Belgium,IT Applications,Medium,2045108.46
+APP0034,Unified Card Issuing 5,Retail Banking Belgium,IT Applications,High,1969732.48
+APP0098,Secure General Ledger 5,Payments & Cards,IT Security,High,1943293.83
+APP0060,Secure Treasury 8,"Group Risk, Compliance & Finance",IT Security,Medium,1914945.89
+APP0014,Data Identity 6,Private Banking & Wealth (LU),IT Security,Medium,1913057.47
+APP0161,Cloud Treasury 3,"Group Risk, Compliance & Finance",IT Hosting,High,1857821.6
+APP0166,Cloud Credit Decisioning 8,Digital Bank (NL),IT Hosting,High,1846689.21
+APP0067,Digital Mobile Banking 8,Leasing & Consumer Finance,IT Hosting,Critical,1791817.33
+APP0129,Retail Regulatory Reporting 3,Digital Bank (NL),IT Hosting,Medium,1752704.5
+APP0149,Smart General Ledger 2,Retail Banking Netherlands,IT Applications,High,1687401.51
+APP0078,Cloud Payments Hub 5,Group Operations & Technology,IT Hosting,High,1679789.03
+APP0062,Digital AML Monitoring 5,Retail Banking Belgium,IT Hosting,High,1646447.69
+APP0126,Digital Identity 4,Leasing & Consumer Finance,IT Hosting,High,1645119.74
+APP0070,Smart KYC Onboarding 8,SME & Corporate Banking,IT Security,High,1629331.86
+APP0035,Core Contact Center 4,"Group Risk, Compliance & Finance",IT Security,Critical,1625329.57
+APP0019,Smart Card Issuing 2,Digital Bank (NL),IT Security,Critical,1582113.56
+APP0002,Data KYC Onboarding 2,Markets & Treasury,IT Applications,Medium,1539063.74
+APP0005,Core Payments Hub 4,Group Operations & Technology,IT Security,High,1514700.08
+APP0126,Digital Identity 4,"Group Risk, Compliance & Finance",IT Hosting,High,1491582.37
+APP0077,Smart Risk Engine 8,Retail Banking Belgium,IT Applications,Low,1485351.77
+APP0139,Cloud KYC Onboarding 7,Private Banking & Wealth (LU),IT Applications,Medium,1470704.08
+APP0005,Core Payments Hub 4,"Group Risk, Compliance & Finance",IT Security,High,1465519.79
+APP0008,Unified Card Issuing 5,Group Operations & Technology,IT Applications,High,1460387.65
+APP0074,Data Identity 5,Group Operations & Technology,IT Applications,Low,1407571.94
+APP0170,Data Regulatory Reporting 2,Leasing & Consumer Finance,IT Applications,Critical,1405975.63
+APP0063,Group Lease Admin 6,Group Operations & Technology,IT Security,High,1382837.23
+APP0116,Retail Contact Center 3,Markets & Treasury,IT Security,Critical,1376274.05
+APP0005,Core Payments Hub 4,Retail Banking Belgium,IT Security,High,1376261.98
+APP0176,Secure Lease Admin 8,Group Operations & Technology,IT Applications,Medium,1366561.34
+APP0109,Group Mortgage Origination 7,"Group Risk, Compliance & Finance",IT Applications,Medium,1359926.29
+APP0078,Cloud Payments Hub 5,Retail Banking Belgium,IT Hosting,High,1275776.97
+APP0130,Smart Payments Hub 6,Digital Bank (NL),IT Security,High,1259824.6
+APP0084,Cloud Regulatory Reporting 3,SME & Corporate Banking,IT Security,Low,1229816.75
+APP0074,Data Identity 5,"Group Risk, Compliance & Finance",IT Applications,Low,1174746.66
+APP0161,Cloud Treasury 3,Leasing & Consumer Finance,IT Hosting,High,1148237.45
+APP0053,Data Regulatory Reporting 1,Markets & Treasury,IT Applications,High,1145966.98
+APP0164,Data Lease Admin 7,"Group Risk, Compliance & Finance",IT Hosting,High,1113031.07
+APP0029,Cloud Card Issuing 3,Retail Banking Netherlands,IT Applications,High,1067825.91
+APP0071,Secure Regulatory Reporting 5,"Group Risk, Compliance & Finance",IT Applications,High,1034475.62
+APP0068,Digital Core Banking 5,Group Operations & Technology,IT Security,High,1005966.35
+APP0033,Open Wealth Portal 1,Retail Banking Netherlands,IT Applications,Medium,1004691.31
+APP0036,Group Regulatory Reporting 3,Private Banking & Wealth (LU),IT Applications,High,933929.42
+APP0128,Data Payments Hub 5,Retail Banking Netherlands,IT Security,High,929072.77
+APP0036,Group Regulatory Reporting 3,Group Operations & Technology,IT Applications,High,848519.33
+APP0080,Core Credit Decisioning 3,"Group Risk, Compliance & Finance",IT Hosting,High,848492.67
+APP0172,Retail Mobile Banking 2,Markets & Treasury,IT Security,High,844755.24
+APP0038,Cloud Lease Admin 7,"Group Risk, Compliance & Finance",IT Applications,Critical,838270.72
+APP0154,Cloud Risk Engine 1,"Group Risk, Compliance & Finance",IT Hosting,Low,832851.61
+APP0114,Digital Wealth Portal 6,Markets & Treasury,IT Applications,High,825819.97
+APP0080,Core Credit Decisioning 3,Retail Banking Belgium,IT Hosting,High,813378.32
+APP0007,Secure General Ledger 2,Markets & Treasury,IT Security,Critical,796495.68
+APP0051,Smart Lease Admin 7,"Group Risk, Compliance & Finance",IT Applications,High,788512.9
+APP0073,Secure AML Monitoring 8,"Group Risk, Compliance & Finance",IT Security,High,786714.01
+APP0047,Unified Credit Decisioning 3,"Group Risk, Compliance & Finance",IT Applications,Medium,774370.14
+APP0091,Smart Wealth Portal 8,Payments & Cards,IT Applications,High,769763.86
+APP0043,Group CRM 7,Group Operations & Technology,IT Applications,Low,719312.32
+APP0176,Secure Lease Admin 8,Retail Banking Netherlands,IT Applications,Medium,716175.64
+APP0169,Data Contact Center 5,Markets & Treasury,IT Security,Low,686143.64
+APP0036,Group Regulatory Reporting 3,Markets & Treasury,IT Applications,High,683463.57
+APP0018,Core CRM 4,Payments & Cards,IT Applications,Low,664717.03
+APP0111,Secure Contact Center 3,SME & Corporate Banking,IT Applications,Medium,621357.6
+APP0009,Open KYC Onboarding 2,Group Operations & Technology,IT Applications,High,619451.5
+APP0027,Open Risk Engine 2,Group Operations & Technology,IT Applications,Medium,600193.37
+APP0109,Group Mortgage Origination 7,SME & Corporate Banking,IT Applications,Medium,592584.39
+APP0043,Group CRM 7,Markets & Treasury,IT Applications,Low,559469.31
+APP0020,Secure Wealth Portal 4,"Group Risk, Compliance & Finance",IT Applications,Medium,551766.57
+APP0085,Group Credit Decisioning 1,Payments & Cards,IT Applications,High,537283.71
+APP0142,Group Mobile Banking 5,Group Operations & Technology,IT Applications,High,528122.85
+APP0109,Group Mortgage Origination 7,Digital Bank (NL),IT Applications,Medium,502606.14
+APP0117,Open Regulatory Reporting 5,"Group Risk, Compliance & Finance",IT Security,Medium,471705.05
+APP0166,Cloud Credit Decisioning 8,"Group Risk, Compliance & Finance",IT Hosting,High,449706.23
+APP0017,Unified Wealth Portal 7,"Group Risk, Compliance & Finance",IT Security,Medium,397261.7
+APP0059,Core Mortgage Origination 6,SME & Corporate Banking,IT Applications,Medium,373488.48
+APP0142,Group Mobile Banking 5,Retail Banking Netherlands,IT Applications,High,326846.57
+APP0020,Secure Wealth Portal 4,SME & Corporate Banking,IT Applications,Medium,325406.86
+APP0160,Digital Mobile Banking 1,Retail Banking Netherlands,IT Applications,High,313564.59
+APP0128,Data Payments Hub 5,Private Banking & Wealth (LU),IT Security,High,295198.41
+APP0027,Open Risk Engine 2,Markets & Treasury,IT Applications,Medium,253435.29
+APP0160,Digital Mobile Banking 1,Group Operations & Technology,IT Applications,High,249510.69
+APP0065,Cloud Core Banking 3,"Group Risk, Compliance & Finance",IT Security,High,240719.72
+APP0077,Smart Risk Engine 8,SME & Corporate Banking,IT Applications,Low,198247.21
+APP0037,Smart General Ledger 8,Digital Bank (NL),IT Applications,Medium,136244.19
+APP0052,Data Identity 4,Leasing & Consumer Finance,IT Applications,Medium,135427.93
+APP0019,Smart Card Issuing 2,"Group Risk, Compliance & Finance",IT Security,Critical,134657.48
+APP0061,Open Lease Admin 6,Leasing & Consumer Finance,IT Applications,High,119919.02
+APP0048,Open CRM 3,Leasing & Consumer Finance,IT Applications,Critical,117198.36
+APP0034,Unified Card Issuing 5,SME & Corporate Banking,IT Applications,High,115197.9
+APP0048,Open CRM 3,"Group Risk, Compliance & Finance",IT Applications,Critical,89931.18
+APP0091,Smart Wealth Portal 8,Digital Bank (NL),IT Applications,High,77599.2
+APP0061,Open Lease Admin 6,Retail Banking Belgium,IT Applications,High,56267.78
+APP0170,Data Regulatory Reporting 2,Digital Bank (NL),IT Applications,Critical,48751.45
+APP0048,Open CRM 3,Retail Banking Belgium,IT Applications,Critical,19627.59
+APP0045,Core Credit Decisioning 1,Retail Banking Belgium,IT Applications,Medium,17645.13

@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Databricks bundle state
+.databricks/
+
+# Node / frontend build (dist is deployed via bundle sync.include, not committed)
+app/frontend/node_modules/
+app/frontend/dist/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,49 @@
+supplier_id,supplier_name,primary_category,gartner_mq_leader,region,tier,is_sole_source,market_alternatives,esg_rating,total_spend_eur,spend_share_pct,contract_count,avg_payment_terms,avg_risk_score,max_risk_score,open_risks,customer_of_choice_score,asymmetry_flag
+SUP002,Microsoft Azure,IT Hosting,Strategic Cloud Platform Services,Americas,Strategic,false,3,B,181726072.62000003,14.9,20,66.0,3.75,5,2,80.0,Balanced
+SUP013,Salesforce,IT Applications,Sales Force Automation Platforms,Americas,Strategic,false,2,A,155137083.20000005,12.72,16,63.0,1.67,2,2,82.0,Balanced
+SUP011,SAP,IT Applications,Cloud ERP for Service-Centric Enterprises,EMEA,Strategic,true,1,B,118404056.09,9.71,20,50.0,2.8,4,4,89.0,Supplier-dominant
+SUP001,AWS,IT Hosting,Strategic Cloud Platform Services,Americas,Strategic,false,3,B,107749342.05000001,8.83,7,81.0,4.0,4,1,72.0,Balanced
+SUP044,Capgemini,IT Services,Public Cloud IT Transformation Services,EMEA,Strategic,false,3,B,80787397.95,6.62,11,46.0,2.67,4,0,91.0,Balanced
+SUP043,Accenture,IT Services,Public Cloud IT Transformation Services,EMEA,Strategic,false,3,A,75142979.02000001,6.16,10,69.0,2.67,3,0,78.0,Balanced
+SUP046,TCS,IT Services,Public Cloud IT Transformation Services,APAC,Strategic,false,3,B,62674025.14000001,5.14,9,70.0,3.5,5,1,78.0,Balanced
+SUP010,Microsoft,IT Applications,Unified Communications as a Service,Americas,Strategic,true,1,B,44692691.140000015,3.66,4,75.0,3.6,4,3,75.0,Supplier-dominant
+SUP014,ServiceNow,IT Applications,Enterprise Low-Code Application Platforms,Americas,Strategic,true,1,B,44464767.760000005,3.64,5,63.0,2.5,4,1,82.0,Supplier-dominant
+SUP006,NetApp,IT Hosting,Enterprise Storage Platforms,Americas,Preferred,false,3,B,31790430.33,2.61,16,55.0,3.5,5,2,76.0,Balanced
+SUP032,CrowdStrike,IT Security,Endpoint Protection Platforms,Americas,Preferred,false,3,A,24879536.43,2.04,9,58.0,3.5,4,1,74.0,Balanced
+SUP034,Palo Alto Networks,IT Security,Security Service Edge,Americas,Preferred,false,3,B,21721372.68,1.78,13,72.0,3.5,5,1,67.0,Balanced
+SUP005,Dell Technologies,IT Hosting,Enterprise Storage Platforms,Americas,Preferred,false,3,C,19676040.11,1.61,12,72.0,5.0,5,0,47.0,Balanced
+SUP037,Fortinet,IT Security,Enterprise Wired and Wireless LAN Infrastructure,Americas,Preferred,false,3,C,19101103.05,1.57,5,69.0,5.0,5,0,48.0,Balanced
+SUP047,Infosys,IT Services,Public Cloud IT Transformation Services,APAC,Preferred,false,3,B,18272032.479999997,1.5,10,57.0,3.33,4,1,75.0,Balanced
+SUP038,Okta,IT Security,Access Management,Americas,Preferred,false,3,B,15459002.579999998,1.27,7,84.0,3.0,4,2,60.0,Balanced
+SUP035,Zscaler,IT Security,Security Service Edge,Americas,Preferred,false,2,B,14153939.719999995,1.16,4,94.0,2.33,3,2,54.0,Balanced
+SUP004,Oracle Cloud Infrastructure,IT Hosting,Strategic Cloud Platform Services,Americas,Preferred,false,3,C,13835581.999999998,1.13,7,69.0,2.2,4,4,48.0,Balanced
+SUP016,Informatica,IT Applications,Integration Platform as a Service,Americas,Preferred,false,2,B,13438268.0,1.1,6,58.0,3.0,5,2,74.0,Balanced
+SUP045,Deloitte,IT Services,Public Cloud IT Transformation Services,EMEA,Preferred,false,3,B,12866899.999999998,1.05,6,48.0,2.2,4,4,80.0,Balanced
+SUP012,Workday,IT Applications,"Cloud HCM Suites for 1,000+ Employee Enterprises",Americas,Preferred,false,2,A,12076338.43,0.99,5,75.0,3.6,5,2,65.0,Balanced
+SUP008,HPE (Aruba),IT Hosting,Enterprise Wired and Wireless LAN Infrastructure,Americas,Preferred,false,2,B,10370404.4,0.85,5,66.0,2.8,5,1,70.0,Balanced
+SUP030,Datadog,IT Applications,Observability Platforms,Americas,Preferred,false,3,B,9800734.879999999,0.8,7,81.0,3.0,4,1,62.0,Balanced
+SUP026,Coupa,IT Applications,Source-to-Pay Suites,Americas,Preferred,false,2,B,9094549.69,0.75,5,60.0,2.33,3,0,73.0,Balanced
+SUP018,Atlassian,IT Applications,DevOps Platforms,APAC,Preferred,false,3,B,8807077.479999999,0.72,6,65.0,1.75,4,0,71.0,Balanced
+SUP007,Pure Storage,IT Hosting,Enterprise Storage Platforms,Americas,Tactical,false,3,A,8689787.98,0.71,7,88.0,3.2,5,3,58.0,Balanced
+SUP015,Databricks,IT Applications,Data Science and Machine Learning Platforms,Americas,Preferred,false,2,A,8190074.2,0.67,2,30.0,3.0,5,0,90.0,Balanced
+SUP042,Splunk,IT Security,Security Information and Event Management,Americas,Preferred,true,1,B,7779093.160000003,0.64,2,82.0,4.5,5,1,61.0,Supplier-dominant
+SUP023,Genesys,IT Applications,Contact Center as a Service,Americas,Preferred,false,2,C,7132161.02,0.58,3,70.0,3.0,4,1,48.0,Balanced
+SUP036,Netskope,IT Security,Security Service Edge,Americas,Tactical,false,2,B,6399424.07,0.52,6,50.0,3.0,4,1,79.0,Balanced
+SUP024,NiCE,IT Applications,Contact Center as a Service,EMEA,Tactical,false,2,B,5881702.02,0.48,4,56.0,1.0,1,1,76.0,Buyer-dominant
+SUP048,Cognizant,IT Services,Public Cloud IT Transformation Services,Americas,Preferred,false,3,B,4831367.619999999,0.4,6,38.0,2.4,5,0,86.0,Buyer-dominant
+SUP029,Qlik,IT Applications,Analytics and BI Platforms,Americas,Tactical,false,3,B,4598322.609999999,0.38,6,55.0,3.4,5,3,76.0,Buyer-dominant
+SUP033,SentinelOne,IT Security,Endpoint Protection Platforms,Americas,Tactical,false,3,B,4378161.6899999995,0.36,6,75.0,2.33,3,1,65.0,Buyer-dominant
+SUP017,Boomi,IT Applications,Integration Platform as a Service,Americas,Tactical,false,3,B,4350038.05,0.36,3,50.0,3.67,5,1,79.0,Buyer-dominant
+SUP040,CyberArk,IT Security,Privileged Access Management,EMEA,Preferred,true,1,B,4048816.57,0.33,1,30.0,3.5,5,2,90.0,Supplier-dominant
+SUP009,Juniper Networks,IT Hosting,Enterprise Wired and Wireless LAN Infrastructure,Americas,Tactical,false,2,B,3772817.4200000004,0.31,2,82.0,4.0,5,0,61.0,Buyer-dominant
+SUP025,Zoom,IT Applications,Unified Communications as a Service,Americas,Tactical,false,3,B,3772076.9200000004,0.31,3,85.0,4.0,4,0,59.0,Buyer-dominant
+SUP019,GitLab,IT Applications,DevOps Platforms,Americas,Tactical,false,3,A,3759918.7300000004,0.31,2,75.0,2.5,4,0,65.0,Buyer-dominant
+SUP031,Dynatrace,IT Applications,Observability Platforms,Americas,Tactical,false,3,B,3640335.07,0.3,4,60.0,3.67,5,0,73.0,Buyer-dominant
+SUP041,BeyondTrust,IT Security,Privileged Access Management,Americas,Niche,false,2,B,3613171.5199999996,0.3,11,61.0,4.5,5,1,73.0,Buyer-dominant
+SUP021,Mendix,IT Applications,Enterprise Low-Code Application Platforms,EMEA,Tactical,false,2,A,3500781.6800000006,0.29,9,53.0,2.4,3,2,77.0,Buyer-dominant
+SUP028,Sirion,IT Applications,Contract Life Cycle Management,Americas,Niche,false,3,B,3076474.4200000004,0.25,7,66.0,3.4,4,3,70.0,Buyer-dominant
+SUP003,Google Cloud,IT Hosting,Strategic Cloud Platform Services,Americas,Preferred,false,3,A,1791817.3299999998,0.15,3,60.0,4.5,5,1,73.0,Buyer-dominant
+SUP022,Appian,IT Applications,Enterprise Low-Code Application Platforms,Americas,Niche,false,3,B,556016.99,0.05,4,82.0,1.5,2,0,61.0,Buyer-dominant
+SUP020,OutSystems,IT Applications,Enterprise Low-Code Application Platforms,EMEA,Preferred,true,1,B,0.0,0.0,0,,,,0,73.0,Supplier-dominant
+SUP027,Ivalua,IT Applications,Source-to-Pay Suites,EMEA,Niche,false,3,A,0.0,0.0,0,,,,0,73.0,Buyer-dominant
+SUP039,Ping Identity,IT Security,Access Management,Americas,Tactical,false,3,B,0.0,0.0,0,,,,0,73.0,Buyer-dominant

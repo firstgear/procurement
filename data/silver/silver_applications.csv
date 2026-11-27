@@ -1,0 +1,181 @@
+application_id,application_name,business_unit_id,supplier_id,category,criticality,hosting_model,data_classification,user_count,go_live_year,contains_pii,ai_enabled,supplier_name,tier,business_unit_name,region,app_spend_eur
+APP0001,Core Risk Engine 7,BU009,SUP042,IT Security,High,SaaS,Confidential,2265,2013,false,false,Splunk,Preferred,Group Operations & Technology,Belgium,3283358.59
+APP0002,Data KYC Onboarding 2,BU005,SUP024,IT Applications,Medium,SaaS,Public,6176,2022,true,true,NiCE,Tactical,Private Banking & Wealth (LU),Luxembourg,3909915.07
+APP0003,Unified AML Monitoring 4,BU006,SUP038,IT Security,High,SaaS,Internal,3580,2021,true,true,Okta,Preferred,Payments & Cards,Belgium,5183420.26
+APP0004,Data CRM 8,BU004,SUP027,IT Applications,Low,Public cloud,Internal,6118,2025,false,false,Ivalua,Niche,SME & Corporate Banking,Belgium,0.0
+APP0005,Core Payments Hub 4,BU005,SUP034,IT Security,High,Public cloud,Internal,7222,2022,false,true,Palo Alto Networks,Preferred,Private Banking & Wealth (LU),Luxembourg,9441921.05
+APP0006,Secure Treasury 6,BU005,SUP013,IT Applications,Medium,SaaS,Confidential,1138,2020,false,true,Salesforce,Strategic,Private Banking & Wealth (LU),Luxembourg,15156188.34
+APP0007,Secure General Ledger 2,BU005,SUP032,IT Security,Critical,SaaS,Internal,2652,2014,true,false,CrowdStrike,Preferred,Private Banking & Wealth (LU),Luxembourg,4443390.14
+APP0008,Unified Card Issuing 5,BU010,SUP025,IT Applications,High,SaaS,Restricted,3356,2018,false,true,Zoom,Tactical,"Group Risk, Compliance & Finance",Belgium,1460387.65
+APP0009,Open KYC Onboarding 2,BU005,SUP012,IT Applications,High,Public cloud,Internal,4582,2025,true,false,Workday,Preferred,Private Banking & Wealth (LU),Luxembourg,6105070.62
+APP0010,Digital Core Banking 8,BU003,SUP014,IT Applications,Medium,SaaS,Confidential,2539,2013,false,true,ServiceNow,Strategic,Digital Bank (NL),Netherlands,0.0
+APP0011,Group Wealth Portal 3,BU007,SUP011,IT Applications,Medium,On-premise,Internal,879,2015,false,false,SAP,Strategic,Markets & Treasury,Belgium,6781857.87
+APP0012,Open Risk Engine 3,BU004,SUP002,IT Hosting,Medium,On-premise,Internal,4982,2019,true,false,Microsoft Azure,Strategic,SME & Corporate Banking,Belgium,77207676.17999999
+APP0013,Secure Identity 8,BU002,SUP008,IT Hosting,Critical,Private cloud,Confidential,7939,2023,false,false,HPE (Aruba),Preferred,Retail Banking Netherlands,Netherlands,0.0
+APP0014,Data Identity 6,BU005,SUP038,IT Security,Medium,SaaS,Public,5898,2022,true,false,Okta,Preferred,Private Banking & Wealth (LU),Luxembourg,4917087.53
+APP0015,Retail Payments Hub 8,BU003,SUP040,IT Security,Critical,SaaS,Confidential,1243,2022,true,false,CyberArk,Preferred,Digital Bank (NL),Netherlands,0.0
+APP0016,Secure Regulatory Reporting 5,BU010,SUP037,IT Security,Low,SaaS,Public,1410,2015,true,false,Fortinet,Preferred,"Group Risk, Compliance & Finance",Belgium,0.0
+APP0017,Unified Wealth Portal 7,BU002,SUP041,IT Security,Medium,SaaS,Restricted,4657,2012,false,true,BeyondTrust,Niche,Retail Banking Netherlands,Netherlands,397261.7
+APP0018,Core CRM 4,BU005,SUP031,IT Applications,Low,SaaS,Confidential,4076,2021,false,true,Dynatrace,Tactical,Private Banking & Wealth (LU),Luxembourg,664717.03
+APP0019,Smart Card Issuing 2,BU010,SUP041,IT Security,Critical,SaaS,Internal,5079,2022,false,false,BeyondTrust,Niche,"Group Risk, Compliance & Finance",Belgium,1716771.04
+APP0020,Secure Wealth Portal 4,BU002,SUP018,IT Applications,Medium,Private cloud,Public,5315,2013,false,false,Atlassian,Preferred,Retail Banking Netherlands,Netherlands,3031237.6
+APP0021,Unified Regulatory Reporting 8,BU003,SUP020,IT Applications,Medium,Public cloud,Internal,6944,2013,true,false,OutSystems,Preferred,Digital Bank (NL),Netherlands,0.0
+APP0022,Smart Treasury 2,BU010,SUP016,IT Applications,High,SaaS,Confidential,6730,2023,true,true,Informatica,Preferred,"Group Risk, Compliance & Finance",Belgium,4726953.7
+APP0023,Retail General Ledger 3,BU006,SUP020,IT Applications,Critical,SaaS,Restricted,2496,2020,true,true,OutSystems,Preferred,Payments & Cards,Belgium,0.0
+APP0024,Group CRM 1,BU005,SUP007,IT Hosting,Critical,SaaS,Public,3445,2020,false,false,Pure Storage,Tactical,Private Banking & Wealth (LU),Luxembourg,3847136.11
+APP0025,Retail Regulatory Reporting 7,BU004,SUP035,IT Security,Medium,SaaS,Internal,6812,2024,true,false,Zscaler,Preferred,SME & Corporate Banking,Belgium,6006321.62
+APP0026,Core KYC Onboarding 3,BU010,SUP010,IT Applications,Critical,Public cloud,Internal,764,2023,true,false,Microsoft,Strategic,"Group Risk, Compliance & Finance",Belgium,44692691.14
+APP0027,Open Risk Engine 2,BU001,SUP029,IT Applications,Medium,Private cloud,Confidential,7836,2020,false,true,Qlik,Tactical,Retail Banking Belgium,Belgium,853628.66
+APP0028,Open Credit Decisioning 7,BU009,SUP027,IT Applications,Medium,Public cloud,Internal,5495,2020,true,true,Ivalua,Niche,Group Operations & Technology,Belgium,0.0
+APP0029,Cloud Card Issuing 3,BU005,SUP019,IT Applications,High,SaaS,Internal,2952,2018,false,true,GitLab,Tactical,Private Banking & Wealth (LU),Luxembourg,1067825.91
+APP0030,Retail Lease Admin 4,BU008,SUP016,IT Applications,Low,SaaS,Confidential,7684,2023,false,false,Informatica,Preferred,Leasing & Consumer Finance,Netherlands,2830059.7199999997
+APP0031,Cloud Payments Hub 2,BU006,SUP024,IT Applications,Medium,SaaS,Confidential,5884,2019,true,false,NiCE,Tactical,Payments & Cards,Belgium,0.0
+APP0032,Smart Payments Hub 1,BU007,SUP037,IT Security,Medium,On-premise,Internal,7680,2025,false,false,Fortinet,Preferred,Markets & Treasury,Belgium,0.0
+APP0033,Open Wealth Portal 1,BU008,SUP019,IT Applications,Medium,Public cloud,Public,2041,2019,true,false,GitLab,Tactical,Leasing & Consumer Finance,Netherlands,1004691.31
+APP0034,Unified Card Issuing 5,BU001,SUP026,IT Applications,High,Private cloud,Confidential,4151,2018,false,false,Coupa,Preferred,Retail Banking Belgium,Belgium,7049441.23
+APP0035,Core Contact Center 4,BU002,SUP036,IT Security,Critical,SaaS,Confidential,5269,2014,true,false,Netskope,Tactical,Retail Banking Netherlands,Netherlands,1625329.57
+APP0036,Group Regulatory Reporting 3,BU009,SUP029,IT Applications,High,SaaS,Internal,7691,2014,false,false,Qlik,Tactical,Group Operations & Technology,Belgium,2465912.32
+APP0037,Smart General Ledger 8,BU004,SUP031,IT Applications,Medium,Private cloud,Confidential,7490,2013,false,false,Dynatrace,Tactical,SME & Corporate Banking,Belgium,136244.19
+APP0038,Cloud Lease Admin 7,BU009,SUP016,IT Applications,Critical,Public cloud,Internal,3835,2020,false,true,Informatica,Preferred,Group Operations & Technology,Belgium,5881254.58
+APP0039,Cloud KYC Onboarding 8,BU005,SUP005,IT Hosting,Medium,SaaS,Internal,3679,2019,false,true,Dell Technologies,Preferred,Private Banking & Wealth (LU),Luxembourg,2272832.35
+APP0040,Unified Lease Admin 3,BU004,SUP039,IT Security,Low,Private cloud,Internal,5332,2025,false,false,Ping Identity,Tactical,SME & Corporate Banking,Belgium,0.0
+APP0041,Core Treasury 2,BU001,SUP027,IT Applications,Low,SaaS,Confidential,1941,2023,false,false,Ivalua,Niche,Retail Banking Belgium,Belgium,0.0
+APP0042,Cloud Core Banking 1,BU010,SUP009,IT Hosting,Critical,Public cloud,Restricted,7706,2015,false,true,Juniper Networks,Tactical,"Group Risk, Compliance & Finance",Belgium,2126369.73
+APP0043,Group CRM 7,BU009,SUP029,IT Applications,Low,Private cloud,Public,5591,2018,true,false,Qlik,Tactical,Group Operations & Technology,Belgium,1278781.63
+APP0044,Core Regulatory Reporting 7,BU006,SUP009,IT Hosting,Medium,SaaS,Confidential,443,2014,true,false,Juniper Networks,Tactical,Payments & Cards,Belgium,0.0
+APP0045,Core Credit Decisioning 1,BU010,SUP022,IT Applications,Medium,SaaS,Restricted,4938,2018,true,true,Appian,Niche,"Group Risk, Compliance & Finance",Belgium,17645.129999999997
+APP0046,Smart General Ledger 4,BU008,SUP030,IT Applications,Low,Private cloud,Confidential,6984,2020,true,false,Datadog,Preferred,Leasing & Consumer Finance,Netherlands,3319864.76
+APP0047,Unified Credit Decisioning 3,BU004,SUP023,IT Applications,Medium,On-premise,Internal,5200,2018,true,false,Genesys,Preferred,SME & Corporate Banking,Belgium,774370.14
+APP0048,Open CRM 3,BU002,SUP022,IT Applications,Critical,SaaS,Internal,6288,2020,false,false,Appian,Niche,Retail Banking Netherlands,Netherlands,226757.13
+APP0049,Smart Lease Admin 5,BU005,SUP007,IT Hosting,High,SaaS,Internal,2549,2018,true,false,Pure Storage,Tactical,Private Banking & Wealth (LU),Luxembourg,0.0
+APP0050,Smart Card Issuing 6,BU004,SUP020,IT Applications,Medium,Public cloud,Internal,1985,2023,true,false,OutSystems,Preferred,SME & Corporate Banking,Belgium,0.0
+APP0051,Smart Lease Admin 7,BU007,SUP023,IT Applications,High,Private cloud,Restricted,5898,2023,true,false,Genesys,Preferred,Markets & Treasury,Belgium,5323315.26
+APP0052,Data Identity 4,BU003,SUP022,IT Applications,Medium,SaaS,Public,6950,2023,true,true,Appian,Niche,Digital Bank (NL),Netherlands,135427.93
+APP0053,Data Regulatory Reporting 1,BU004,SUP024,IT Applications,High,SaaS,Restricted,5946,2021,true,true,NiCE,Tactical,SME & Corporate Banking,Belgium,1145966.98
+APP0054,Smart Card Issuing 3,BU003,SUP036,IT Security,Critical,On-premise,Restricted,3607,2022,true,false,Netskope,Tactical,Digital Bank (NL),Netherlands,0.0
+APP0055,Unified Wealth Portal 3,BU008,SUP007,IT Hosting,High,SaaS,Confidential,105,2018,true,false,Pure Storage,Tactical,Leasing & Consumer Finance,Netherlands,0.0
+APP0056,Cloud Lease Admin 7,BU010,SUP007,IT Hosting,Medium,On-premise,Internal,4033,2018,true,true,Pure Storage,Tactical,"Group Risk, Compliance & Finance",Belgium,0.0
+APP0057,Secure AML Monitoring 8,BU008,SUP036,IT Security,High,SaaS,Restricted,1222,2025,true,true,Netskope,Tactical,Leasing & Consumer Finance,Netherlands,0.0
+APP0058,Group AML Monitoring 4,BU002,SUP002,IT Hosting,Medium,SaaS,Internal,6727,2023,false,false,Microsoft Azure,Strategic,Retail Banking Netherlands,Netherlands,50362763.39
+APP0059,Core Mortgage Origination 6,BU007,SUP018,IT Applications,Medium,Public cloud,Internal,2945,2025,true,false,Atlassian,Preferred,Markets & Treasury,Belgium,4092240.9
+APP0060,Secure Treasury 8,BU007,SUP036,IT Security,Medium,Public cloud,Restricted,3086,2016,true,false,Netskope,Tactical,Markets & Treasury,Belgium,1914945.89
+APP0061,Open Lease Admin 6,BU002,SUP022,IT Applications,High,SaaS,Internal,5054,2016,true,false,Appian,Niche,Retail Banking Netherlands,Netherlands,176186.8
+APP0062,Digital AML Monitoring 5,BU007,SUP009,IT Hosting,High,SaaS,Internal,1378,2021,false,false,Juniper Networks,Tactical,Markets & Treasury,Belgium,1646447.69
+APP0063,Group Lease Admin 6,BU007,SUP034,IT Security,High,Public cloud,Restricted,7228,2020,false,true,Palo Alto Networks,Preferred,Markets & Treasury,Belgium,1382837.23
+APP0064,Unified Regulatory Reporting 5,BU006,SUP033,IT Security,High,Public cloud,Restricted,875,2025,true,false,SentinelOne,Tactical,Payments & Cards,Belgium,0.0
+APP0065,Cloud Core Banking 3,BU008,SUP041,IT Security,High,Private cloud,Confidential,346,2024,true,false,BeyondTrust,Niche,Leasing & Consumer Finance,Netherlands,240719.72
+APP0066,Unified KYC Onboarding 1,BU003,SUP042,IT Security,Medium,Public cloud,Restricted,2143,2024,false,true,Splunk,Preferred,Digital Bank (NL),Netherlands,0.0
+APP0067,Digital Mobile Banking 8,BU004,SUP003,IT Hosting,Critical,Public cloud,Confidential,5408,2012,false,false,Google Cloud,Preferred,SME & Corporate Banking,Belgium,1791817.33
+APP0068,Digital Core Banking 5,BU004,SUP037,IT Security,High,Private cloud,Public,7614,2019,false,true,Fortinet,Preferred,SME & Corporate Banking,Belgium,9231890.65
+APP0069,Unified Card Issuing 3,BU005,SUP032,IT Security,Low,Private cloud,Internal,1916,2022,true,false,CrowdStrike,Preferred,Private Banking & Wealth (LU),Luxembourg,6715257.33
+APP0070,Smart KYC Onboarding 8,BU005,SUP036,IT Security,High,SaaS,Public,5406,2016,false,false,Netskope,Tactical,Private Banking & Wealth (LU),Luxembourg,1629331.86
+APP0071,Secure Regulatory Reporting 5,BU010,SUP023,IT Applications,High,Public cloud,Restricted,1111,2023,false,false,Genesys,Preferred,"Group Risk, Compliance & Finance",Belgium,1034475.62
+APP0072,Data Wealth Portal 2,BU005,SUP030,IT Applications,High,SaaS,Public,2819,2014,true,false,Datadog,Preferred,Private Banking & Wealth (LU),Luxembourg,3910082.0100000002
+APP0073,Secure AML Monitoring 8,BU007,SUP041,IT Security,High,Private cloud,Confidential,7674,2025,false,true,BeyondTrust,Niche,Markets & Treasury,Belgium,786714.01
+APP0074,Data Identity 5,BU006,SUP012,IT Applications,Low,Public cloud,Confidential,4966,2021,true,true,Workday,Preferred,Payments & Cards,Belgium,5971267.8100000005
+APP0075,Retail Mobile Banking 1,BU004,SUP013,IT Applications,High,Public cloud,Confidential,2280,2020,true,false,Salesforce,Strategic,SME & Corporate Banking,Belgium,29484976.92
+APP0076,Cloud Lease Admin 7,BU010,SUP033,IT Security,Medium,On-premise,Confidential,3772,2014,false,true,SentinelOne,Tactical,"Group Risk, Compliance & Finance",Belgium,0.0
+APP0077,Smart Risk Engine 8,BU007,SUP018,IT Applications,Low,SaaS,Restricted,3475,2022,true,true,Atlassian,Preferred,Markets & Treasury,Belgium,1683598.98
+APP0078,Cloud Payments Hub 5,BU006,SUP005,IT Hosting,High,SaaS,Public,6818,2013,true,true,Dell Technologies,Preferred,Payments & Cards,Belgium,2955566.0
+APP0079,Data Lease Admin 4,BU007,SUP038,IT Security,High,SaaS,Public,3165,2016,false,true,Okta,Preferred,Markets & Treasury,Belgium,4134223.61
+APP0080,Core Credit Decisioning 3,BU002,SUP005,IT Hosting,High,SaaS,Confidential,3748,2023,true,false,Dell Technologies,Preferred,Retail Banking Netherlands,Netherlands,1661870.99
+APP0081,Unified Treasury 3,BU003,SUP026,IT Applications,High,SaaS,Restricted,1841,2018,true,false,Coupa,Preferred,Digital Bank (NL),Netherlands,0.0
+APP0082,Data CRM 2,BU002,SUP003,IT Hosting,Critical,On-premise,Public,7464,2014,true,true,Google Cloud,Preferred,Retail Banking Netherlands,Netherlands,0.0
+APP0083,Smart Payments Hub 2,BU007,SUP030,IT Applications,High,Private cloud,Public,4729,2015,false,true,Datadog,Preferred,Markets & Treasury,Belgium,2570788.11
+APP0084,Cloud Regulatory Reporting 3,BU009,SUP036,IT Security,Low,On-premise,Confidential,7746,2020,false,false,Netskope,Tactical,Group Operations & Technology,Belgium,1229816.75
+APP0085,Group Credit Decisioning 1,BU009,SUP031,IT Applications,High,SaaS,Internal,4813,2020,true,true,Dynatrace,Tactical,Group Operations & Technology,Belgium,537283.71
+APP0086,Group Mobile Banking 2,BU008,SUP014,IT Applications,Critical,Public cloud,Confidential,2425,2022,true,false,ServiceNow,Strategic,Leasing & Consumer Finance,Netherlands,35000080.95
+APP0087,Digital Regulatory Reporting 6,BU006,SUP007,IT Hosting,Critical,SaaS,Confidential,5550,2013,true,true,Pure Storage,Tactical,Payments & Cards,Belgium,0.0
+APP0088,Data Lease Admin 2,BU006,SUP042,IT Security,Medium,Private cloud,Restricted,3332,2019,false,true,Splunk,Preferred,Payments & Cards,Belgium,0.0
+APP0089,Cloud CRM 3,BU001,SUP031,IT Applications,Medium,Private cloud,Public,5315,2012,true,false,Dynatrace,Tactical,Retail Banking Belgium,Belgium,0.0
+APP0090,Digital Data Platform 5,BU009,SUP026,IT Applications,Medium,SaaS,Confidential,4270,2022,false,false,Coupa,Preferred,Group Operations & Technology,Belgium,2045108.46
+APP0091,Smart Wealth Portal 8,BU010,SUP031,IT Applications,High,Private cloud,Confidential,119,2017,true,false,Dynatrace,Tactical,"Group Risk, Compliance & Finance",Belgium,847363.0599999999
+APP0092,Secure KYC Onboarding 2,BU007,SUP018,IT Applications,Medium,On-premise,Internal,5462,2014,false,false,Atlassian,Preferred,Markets & Treasury,Belgium,0.0
+APP0093,Group Treasury 6,BU003,SUP011,IT Applications,High,SaaS,Confidential,7029,2013,false,false,SAP,Strategic,Digital Bank (NL),Netherlands,15330648.19
+APP0094,Group Card Issuing 8,BU010,SUP032,IT Security,Critical,Private cloud,Confidential,4032,2013,true,false,CrowdStrike,Preferred,"Group Risk, Compliance & Finance",Belgium,5425298.45
+APP0095,Data Lease Admin 7,BU001,SUP020,IT Applications,Low,Private cloud,Internal,5760,2020,false,false,OutSystems,Preferred,Retail Banking Belgium,Belgium,0.0
+APP0096,Smart KYC Onboarding 8,BU004,SUP014,IT Applications,Medium,Public cloud,Internal,2717,2017,true,true,ServiceNow,Strategic,SME & Corporate Banking,Belgium,0.0
+APP0097,Secure Core Banking 1,BU002,SUP014,IT Applications,Medium,SaaS,Public,7640,2018,false,true,ServiceNow,Strategic,Retail Banking Netherlands,Netherlands,0.0
+APP0098,Secure General Ledger 5,BU005,SUP032,IT Security,High,Public cloud,Internal,1041,2012,true,false,CrowdStrike,Preferred,Private Banking & Wealth (LU),Luxembourg,1943293.83
+APP0099,Digital Treasury 2,BU007,SUP011,IT Applications,High,SaaS,Confidential,2034,2016,false,false,SAP,Strategic,Markets & Treasury,Belgium,20425888.77
+APP0100,Smart Lease Admin 1,BU007,SUP037,IT Security,Low,SaaS,Internal,1794,2019,true,false,Fortinet,Preferred,Markets & Treasury,Belgium,9869212.4
+APP0101,Digital Credit Decisioning 1,BU007,SUP032,IT Security,Medium,SaaS,Restricted,2040,2017,false,true,CrowdStrike,Preferred,Markets & Treasury,Belgium,2273798.31
+APP0102,Digital Mobile Banking 7,BU009,SUP025,IT Applications,High,Private cloud,Internal,4834,2025,true,false,Zoom,Tactical,Group Operations & Technology,Belgium,2311689.27
+APP0103,Retail General Ledger 5,BU002,SUP031,IT Applications,High,SaaS,Internal,1452,2014,false,false,Dynatrace,Tactical,Retail Banking Netherlands,Netherlands,0.0
+APP0104,Smart Treasury 5,BU006,SUP011,IT Applications,High,SaaS,Internal,2383,2014,false,false,SAP,Strategic,Payments & Cards,Belgium,19176274.64
+APP0105,Secure Identity 4,BU008,SUP001,IT Hosting,Medium,Public cloud,Internal,4247,2017,true,false,AWS,Strategic,Leasing & Consumer Finance,Netherlands,30526091.6
+APP0106,Digital AML Monitoring 2,BU001,SUP006,IT Hosting,Low,Public cloud,Internal,1331,2015,true,true,NetApp,Preferred,Retail Banking Belgium,Belgium,31790430.33
+APP0107,Unified Wealth Portal 1,BU010,SUP007,IT Hosting,High,SaaS,Confidential,3730,2021,false,false,Pure Storage,Tactical,"Group Risk, Compliance & Finance",Belgium,0.0
+APP0108,Retail Regulatory Reporting 2,BU009,SUP008,IT Hosting,High,On-premise,Internal,4482,2012,true,false,HPE (Aruba),Preferred,Group Operations & Technology,Belgium,0.0
+APP0109,Group Mortgage Origination 7,BU007,SUP028,IT Applications,Medium,On-premise,Internal,1711,2016,true,false,Sirion,Niche,Markets & Treasury,Belgium,2455116.82
+APP0110,Data Identity 4,BU003,SUP027,IT Applications,Critical,SaaS,Internal,6305,2020,true,false,Ivalua,Niche,Digital Bank (NL),Netherlands,0.0
+APP0111,Secure Contact Center 3,BU004,SUP028,IT Applications,Medium,Public cloud,Confidential,5286,2020,true,true,Sirion,Niche,SME & Corporate Banking,Belgium,621357.6
+APP0112,Smart Contact Center 1,BU001,SUP040,IT Security,Medium,SaaS,Restricted,5976,2022,false,false,CyberArk,Preferred,Retail Banking Belgium,Belgium,0.0
+APP0113,Open Mobile Banking 6,BU007,SUP032,IT Security,High,Public cloud,Internal,2943,2024,false,false,CrowdStrike,Preferred,Markets & Treasury,Belgium,3233743.13
+APP0114,Digital Wealth Portal 6,BU008,SUP024,IT Applications,High,SaaS,Internal,3725,2018,true,true,NiCE,Tactical,Leasing & Consumer Finance,Netherlands,825819.97
+APP0115,Unified Regulatory Reporting 3,BU007,SUP014,IT Applications,Medium,SaaS,Internal,177,2014,false,true,ServiceNow,Strategic,Markets & Treasury,Belgium,0.0
+APP0116,Retail Contact Center 3,BU010,SUP033,IT Security,Critical,SaaS,Internal,2263,2021,false,true,SentinelOne,Tactical,"Group Risk, Compliance & Finance",Belgium,1376274.05
+APP0117,Open Regulatory Reporting 5,BU006,SUP041,IT Security,Medium,SaaS,Confidential,4888,2012,false,false,BeyondTrust,Niche,Payments & Cards,Belgium,471705.05
+APP0118,Smart Contact Center 4,BU005,SUP014,IT Applications,Critical,Private cloud,Confidential,2913,2018,false,false,ServiceNow,Strategic,Private Banking & Wealth (LU),Luxembourg,0.0
+APP0119,Secure Contact Center 4,BU004,SUP014,IT Applications,Medium,SaaS,Internal,5064,2017,false,false,ServiceNow,Strategic,SME & Corporate Banking,Belgium,9464686.81
+APP0120,Open Lease Admin 7,BU010,SUP039,IT Security,Medium,Private cloud,Confidential,5017,2018,true,false,Ping Identity,Tactical,"Group Risk, Compliance & Finance",Belgium,0.0
+APP0121,Smart AML Monitoring 3,BU003,SUP027,IT Applications,High,SaaS,Restricted,3291,2016,true,true,Ivalua,Niche,Digital Bank (NL),Netherlands,0.0
+APP0122,Digital Mobile Banking 7,BU001,SUP037,IT Security,Medium,SaaS,Confidential,4847,2013,true,false,Fortinet,Preferred,Retail Banking Belgium,Belgium,0.0
+APP0123,Secure Core Banking 4,BU002,SUP013,IT Applications,High,On-premise,Restricted,4964,2020,true,false,Salesforce,Strategic,Retail Banking Netherlands,Netherlands,45650680.65
+APP0124,Cloud Data Platform 6,BU003,SUP003,IT Hosting,Low,SaaS,Restricted,4613,2014,true,false,Google Cloud,Preferred,Digital Bank (NL),Netherlands,0.0
+APP0125,Unified Risk Engine 1,BU006,SUP011,IT Applications,Medium,On-premise,Confidential,7936,2013,false,false,SAP,Strategic,Payments & Cards,Belgium,36847904.41
+APP0126,Digital Identity 4,BU004,SUP004,IT Hosting,High,SaaS,Confidential,6109,2016,false,false,Oracle Cloud Infrastructure,Preferred,SME & Corporate Banking,Belgium,9716491.88
+APP0127,Data KYC Onboarding 2,BU009,SUP039,IT Security,High,Private cloud,Confidential,5995,2015,true,false,Ping Identity,Tactical,Group Operations & Technology,Belgium,0.0
+APP0128,Data Payments Hub 5,BU010,SUP038,IT Security,High,SaaS,Public,1829,2012,true,false,Okta,Preferred,"Group Risk, Compliance & Finance",Belgium,1224271.18
+APP0129,Retail Regulatory Reporting 3,BU001,SUP005,IT Hosting,Medium,SaaS,Restricted,1360,2015,true,false,Dell Technologies,Preferred,Retail Banking Belgium,Belgium,1752704.5
+APP0130,Smart Payments Hub 6,BU001,SUP035,IT Security,High,SaaS,Confidential,1627,2019,false,false,Zscaler,Preferred,Retail Banking Belgium,Belgium,1259824.6
+APP0131,Cloud Mortgage Origination 6,BU004,SUP013,IT Applications,High,SaaS,Public,6016,2016,true,false,Salesforce,Strategic,SME & Corporate Banking,Belgium,4561033.0
+APP0132,Retail KYC Onboarding 2,BU001,SUP008,IT Hosting,Low,Public cloud,Internal,7344,2017,false,false,HPE (Aruba),Preferred,Retail Banking Belgium,Belgium,3205175.18
+APP0133,Cloud Mortgage Origination 4,BU009,SUP041,IT Security,High,SaaS,Confidential,5255,2012,false,false,BeyondTrust,Niche,Group Operations & Technology,Belgium,0.0
+APP0134,Smart Contact Center 1,BU004,SUP024,IT Applications,Critical,Public cloud,Confidential,4961,2015,true,false,NiCE,Tactical,SME & Corporate Banking,Belgium,0.0
+APP0135,Data CRM 7,BU009,SUP005,IT Hosting,Medium,Public cloud,Internal,2180,2018,false,true,Dell Technologies,Preferred,Group Operations & Technology,Belgium,2851402.1
+APP0136,Unified Core Banking 8,BU004,SUP024,IT Applications,High,Public cloud,Internal,6721,2024,true,false,NiCE,Tactical,SME & Corporate Banking,Belgium,0.0
+APP0137,Cloud Mobile Banking 4,BU010,SUP036,IT Security,Critical,SaaS,Confidential,4694,2012,true,true,Netskope,Tactical,"Group Risk, Compliance & Finance",Belgium,0.0
+APP0138,Core KYC Onboarding 2,BU002,SUP009,IT Hosting,High,Private cloud,Internal,2763,2017,true,false,Juniper Networks,Tactical,Retail Banking Netherlands,Netherlands,0.0
+APP0139,Cloud KYC Onboarding 7,BU003,SUP015,IT Applications,Medium,On-premise,Public,7109,2022,true,false,Databricks,Preferred,Digital Bank (NL),Netherlands,8190074.2
+APP0140,Open CRM 7,BU005,SUP005,IT Hosting,Low,Private cloud,Confidential,1163,2025,true,false,Dell Technologies,Preferred,Private Banking & Wealth (LU),Luxembourg,2568114.22
+APP0141,Smart Payments Hub 8,BU004,SUP003,IT Hosting,Low,SaaS,Restricted,6453,2016,true,false,Google Cloud,Preferred,SME & Corporate Banking,Belgium,0.0
+APP0142,Group Mobile Banking 5,BU010,SUP021,IT Applications,High,SaaS,Internal,1750,2014,true,false,Mendix,Tactical,"Group Risk, Compliance & Finance",Belgium,854969.42
+APP0143,Secure Contact Center 4,BU006,SUP002,IT Hosting,High,Public cloud,Restricted,3463,2023,true,false,Microsoft Azure,Strategic,Payments & Cards,Belgium,54155633.05
+APP0144,Data AML Monitoring 4,BU003,SUP040,IT Security,Medium,Public cloud,Confidential,2971,2016,true,false,CyberArk,Preferred,Digital Bank (NL),Netherlands,0.0
+APP0145,Group Credit Decisioning 8,BU001,SUP023,IT Applications,High,SaaS,Confidential,3124,2022,true,false,Genesys,Preferred,Retail Banking Belgium,Belgium,0.0
+APP0146,Digital Wealth Portal 6,BU010,SUP032,IT Security,Medium,SaaS,Restricted,6780,2017,false,false,CrowdStrike,Preferred,"Group Risk, Compliance & Finance",Belgium,0.0
+APP0147,Unified Wealth Portal 8,BU001,SUP042,IT Security,Critical,SaaS,Confidential,4510,2014,true,false,Splunk,Preferred,Retail Banking Belgium,Belgium,4495734.57
+APP0148,Open Core Banking 3,BU005,SUP036,IT Security,Medium,Private cloud,Internal,6810,2019,true,true,Netskope,Tactical,Private Banking & Wealth (LU),Luxembourg,0.0
+APP0149,Smart General Ledger 2,BU008,SUP019,IT Applications,High,On-premise,Restricted,7724,2023,false,false,GitLab,Tactical,Leasing & Consumer Finance,Netherlands,1687401.51
+APP0150,Data Mobile Banking 7,BU006,SUP008,IT Hosting,Critical,Public cloud,Confidential,5111,2025,false,false,HPE (Aruba),Preferred,Payments & Cards,Belgium,7165229.22
+APP0151,Digital CRM 8,BU004,SUP040,IT Security,High,Private cloud,Internal,6362,2021,false,true,CyberArk,Preferred,SME & Corporate Banking,Belgium,4048816.57
+APP0152,Secure Credit Decisioning 6,BU010,SUP013,IT Applications,High,SaaS,Confidential,926,2017,false,true,Salesforce,Strategic,"Group Risk, Compliance & Finance",Belgium,34174152.03
+APP0153,Cloud Wealth Portal 4,BU005,SUP025,IT Applications,Medium,SaaS,Internal,1134,2014,false,false,Zoom,Tactical,Private Banking & Wealth (LU),Luxembourg,0.0
+APP0154,Cloud Risk Engine 1,BU003,SUP005,IT Hosting,Low,Public cloud,Restricted,7075,2020,true,false,Dell Technologies,Preferred,Digital Bank (NL),Netherlands,832851.61
+APP0155,Open Mobile Banking 4,BU001,SUP016,IT Applications,Medium,SaaS,Confidential,7670,2019,false,true,Informatica,Preferred,Retail Banking Belgium,Belgium,0.0
+APP0156,Open Wealth Portal 1,BU004,SUP013,IT Applications,Medium,SaaS,Restricted,7496,2014,true,false,Salesforce,Strategic,SME & Corporate Banking,Belgium,26110052.26
+APP0157,Secure Risk Engine 8,BU006,SUP037,IT Security,High,On-premise,Internal,523,2023,true,false,Fortinet,Preferred,Payments & Cards,Belgium,0.0
+APP0158,Digital Payments Hub 6,BU002,SUP008,IT Hosting,Low,Private cloud,Restricted,4960,2023,false,true,HPE (Aruba),Preferred,Retail Banking Netherlands,Netherlands,0.0
+APP0159,Smart Mobile Banking 8,BU008,SUP039,IT Security,Medium,On-premise,Confidential,7193,2022,true,false,Ping Identity,Tactical,Leasing & Consumer Finance,Netherlands,0.0
+APP0160,Digital Mobile Banking 1,BU003,SUP021,IT Applications,High,SaaS,Confidential,5801,2018,false,false,Mendix,Tactical,Digital Bank (NL),Netherlands,563075.28
+APP0161,Cloud Treasury 3,BU001,SUP004,IT Hosting,High,SaaS,Confidential,7806,2021,false,true,Oracle Cloud Infrastructure,Preferred,Retail Banking Belgium,Belgium,3006059.05
+APP0162,Open Core Banking 1,BU006,SUP040,IT Security,High,SaaS,Confidential,2927,2024,true,false,CyberArk,Preferred,Payments & Cards,Belgium,0.0
+APP0163,Unified Treasury 6,BU003,SUP034,IT Security,Medium,On-premise,Internal,6915,2013,true,false,Palo Alto Networks,Preferred,Digital Bank (NL),Netherlands,10896614.4
+APP0164,Data Lease Admin 7,BU007,SUP004,IT Hosting,High,Public cloud,Internal,4939,2016,false,false,Oracle Cloud Infrastructure,Preferred,Markets & Treasury,Belgium,1113031.07
+APP0165,Group Regulatory Reporting 8,BU005,SUP007,IT Hosting,High,On-premise,Internal,1367,2023,true,false,Pure Storage,Tactical,Private Banking & Wealth (LU),Luxembourg,4842651.87
+APP0166,Cloud Credit Decisioning 8,BU001,SUP005,IT Hosting,High,Public cloud,Confidential,7375,2017,true,false,Dell Technologies,Preferred,Retail Banking Belgium,Belgium,2296395.44
+APP0167,Core Mortgage Origination 5,BU003,SUP011,IT Applications,Medium,Public cloud,Restricted,7851,2015,true,false,SAP,Strategic,Digital Bank (NL),Netherlands,19841482.21
+APP0168,Open Mortgage Origination 4,BU008,SUP020,IT Applications,Medium,Public cloud,Restricted,6168,2020,true,false,OutSystems,Preferred,Leasing & Consumer Finance,Netherlands,0.0
+APP0169,Data Contact Center 5,BU007,SUP033,IT Security,Low,Private cloud,Confidential,3412,2012,true,true,SentinelOne,Tactical,Markets & Treasury,Belgium,3001887.64
+APP0170,Data Regulatory Reporting 2,BU006,SUP031,IT Applications,Critical,Public cloud,Confidential,1812,2024,true,true,Dynatrace,Tactical,Payments & Cards,Belgium,1454727.08
+APP0171,Digital Identity 4,BU010,SUP005,IT Hosting,High,Public cloud,Restricted,2344,2022,false,true,Dell Technologies,Preferred,"Group Risk, Compliance & Finance",Belgium,0.0
+APP0172,Retail Mobile Banking 2,BU008,SUP032,IT Security,High,SaaS,Internal,3071,2013,false,false,CrowdStrike,Preferred,Leasing & Consumer Finance,Netherlands,844755.24
+APP0173,Retail Data Platform 5,BU001,SUP007,IT Hosting,High,Private cloud,Internal,5988,2018,true,false,Pure Storage,Tactical,Retail Banking Belgium,Belgium,0.0
+APP0174,Data General Ledger 4,BU002,SUP035,IT Security,High,SaaS,Confidential,1414,2016,true,true,Zscaler,Preferred,Retail Banking Netherlands,Netherlands,6887793.5
+APP0175,Data Treasury 8,BU005,SUP001,IT Hosting,High,Private cloud,Restricted,1903,2017,false,false,AWS,Strategic,Private Banking & Wealth (LU),Luxembourg,77223250.45
+APP0176,Secure Lease Admin 8,BU007,SUP021,IT Applications,Medium,On-premise,Confidential,2883,2018,true,true,Mendix,Tactical,Markets & Treasury,Belgium,2082736.98
+APP0177,Secure AML Monitoring 4,BU005,SUP025,IT Applications,High,Public cloud,Restricted,4553,2025,true,false,Zoom,Tactical,Private Banking & Wealth (LU),Luxembourg,0.0
+APP0178,Unified Treasury 7,BU001,SUP005,IT Hosting,Low,Private cloud,Internal,1042,2017,true,false,Dell Technologies,Preferred,Retail Banking Belgium,Belgium,2484302.9
+APP0179,Smart Lease Admin 5,BU010,SUP027,IT Applications,High,SaaS,Internal,2384,2022,false,false,Ivalua,Niche,"Group Risk, Compliance & Finance",Belgium,0.0
+APP0180,Unified Treasury 2,BU001,SUP003,IT Hosting,Medium,SaaS,Restricted,7833,2015,false,true,Google Cloud,Preferred,Retail Banking Belgium,Belgium,0.0

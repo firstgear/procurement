@@ -1,0 +1,49 @@
+supplier_id,supplier_name,primary_category,hq_country,region,tier,is_sole_source,market_alternatives,esg_rating,founded_year,gartner_mq_leader,relationship_since,diversity_owned,total_spend_eur,transaction_count,max_risk_score,open_risks,avg_risk_score,contract_count,avg_payment_terms,spend_share_pct,customer_of_choice_score
+SUP001,AWS,IT Hosting,United States,Americas,Strategic,false,3,B,2006,Strategic Cloud Platform Services,2006,false,107749342.05000001,196,4,1,4.0,7,81.0,8.83,72.0
+SUP002,Microsoft Azure,IT Hosting,United States,Americas,Strategic,false,3,B,2010,Strategic Cloud Platform Services,2018,false,181726072.62000003,486,5,2,3.75,20,66.0,14.9,80.0
+SUP003,Google Cloud,IT Hosting,United States,Americas,Preferred,false,3,A,2008,Strategic Cloud Platform Services,2006,true,1791817.3299999998,54,5,1,4.5,3,60.0,0.15,73.0
+SUP004,Oracle Cloud Infrastructure,IT Hosting,United States,Americas,Preferred,false,3,C,2016,Strategic Cloud Platform Services,2017,false,13835581.999999998,162,4,4,2.2,7,69.0,1.13,48.0
+SUP005,Dell Technologies,IT Hosting,United States,Americas,Preferred,false,3,C,1984,Enterprise Storage Platforms,2018,false,19676040.11,210,5,0,5.0,12,72.0,1.61,47.0
+SUP006,NetApp,IT Hosting,United States,Americas,Preferred,false,3,B,1992,Enterprise Storage Platforms,2018,false,31790430.33,346,5,2,3.5,16,55.0,2.61,76.0
+SUP007,Pure Storage,IT Hosting,United States,Americas,Tactical,false,3,A,2009,Enterprise Storage Platforms,2020,false,8689787.98,108,5,3,3.2,7,88.0,0.71,58.0
+SUP008,HPE (Aruba),IT Hosting,United States,Americas,Preferred,false,2,B,2015,Enterprise Wired and Wireless LAN Infrastructure,2013,false,10370404.4,105,5,1,2.8,5,66.0,0.85,70.0
+SUP009,Juniper Networks,IT Hosting,United States,Americas,Tactical,false,2,B,1996,Enterprise Wired and Wireless LAN Infrastructure,2019,false,3772817.4200000004,54,5,0,4.0,2,82.0,0.31,61.0
+SUP010,Microsoft,IT Applications,United States,Americas,Strategic,true,1,B,1975,Unified Communications as a Service,2016,false,44692691.140000015,108,4,3,3.6,4,75.0,3.66,75.0
+SUP011,SAP,IT Applications,Germany,EMEA,Strategic,true,1,B,1972,Cloud ERP for Service-Centric Enterprises,2013,false,118404056.09,390,4,4,2.8,20,50.0,9.71,89.0
+SUP012,Workday,IT Applications,United States,Americas,Preferred,false,2,A,2005,"Cloud HCM Suites for 1,000+ Employee Enterprises",2009,true,12076338.43,99,5,2,3.6,5,75.0,0.99,65.0
+SUP013,Salesforce,IT Applications,United States,Americas,Strategic,false,2,A,1999,Sales Force Automation Platforms,2020,false,155137083.20000005,378,2,2,1.67,16,63.0,12.72,82.0
+SUP014,ServiceNow,IT Applications,United States,Americas,Strategic,true,1,B,2004,Enterprise Low-Code Application Platforms,2019,false,44464767.760000005,108,4,1,2.5,5,63.0,3.64,82.0
+SUP015,Databricks,IT Applications,United States,Americas,Preferred,false,2,A,2013,Data Science and Machine Learning Platforms,2017,false,8190074.2,79,5,0,3.0,2,30.0,0.67,90.0
+SUP016,Informatica,IT Applications,United States,Americas,Preferred,false,2,B,1993,Integration Platform as a Service,2011,false,13438268.0,137,5,2,3.0,6,58.0,1.1,74.0
+SUP017,Boomi,IT Applications,United States,Americas,Tactical,false,3,B,2000,Integration Platform as a Service,2017,false,4350038.05,84,5,1,3.67,3,50.0,0.36,79.0
+SUP018,Atlassian,IT Applications,Australia,APAC,Preferred,false,3,B,2002,DevOps Platforms,2019,false,8807077.479999999,107,4,0,1.75,6,65.0,0.72,71.0
+SUP019,GitLab,IT Applications,United States,Americas,Tactical,false,3,A,2014,DevOps Platforms,2013,false,3759918.7300000004,54,4,0,2.5,2,75.0,0.31,65.0
+SUP020,OutSystems,IT Applications,Portugal,EMEA,Preferred,true,1,B,2001,Enterprise Low-Code Application Platforms,2005,false,0.0,,,0,,0,,0.0,73.0
+SUP021,Mendix,IT Applications,Netherlands,EMEA,Tactical,false,2,A,2005,Enterprise Low-Code Application Platforms,2021,false,3500781.6800000006,134,3,2,2.4,9,53.0,0.29,77.0
+SUP022,Appian,IT Applications,United States,Americas,Niche,false,3,B,1999,Enterprise Low-Code Application Platforms,2018,false,556016.99,48,2,0,1.5,4,82.0,0.05,61.0
+SUP023,Genesys,IT Applications,United States,Americas,Preferred,false,2,C,1990,Contact Center as a Service,2021,false,7132161.02,78,4,1,3.0,3,70.0,0.58,48.0
+SUP024,NiCE,IT Applications,Israel,EMEA,Tactical,false,2,B,1986,Contact Center as a Service,2011,false,5881702.02,104,1,1,1.0,4,56.0,0.48,76.0
+SUP025,Zoom,IT Applications,United States,Americas,Tactical,false,3,B,2011,Unified Communications as a Service,2013,false,3772076.9200000004,54,4,0,4.0,3,85.0,0.31,59.0
+SUP026,Coupa,IT Applications,United States,Americas,Preferred,false,2,B,2006,Source-to-Pay Suites,2007,false,9094549.69,97,3,0,2.33,5,60.0,0.75,73.0
+SUP027,Ivalua,IT Applications,France,EMEA,Niche,false,3,A,2000,Source-to-Pay Suites,2015,false,0.0,,,0,,0,,0.0,73.0
+SUP028,Sirion,IT Applications,United States,Americas,Niche,false,3,B,2012,Contract Life Cycle Management,2017,false,3076474.4200000004,138,4,3,3.4,7,66.0,0.25,70.0
+SUP029,Qlik,IT Applications,United States,Americas,Tactical,false,3,B,1993,Analytics and BI Platforms,2016,false,4598322.609999999,159,5,3,3.4,6,55.0,0.38,76.0
+SUP030,Datadog,IT Applications,United States,Americas,Preferred,false,3,B,2010,Observability Platforms,2017,false,9800734.879999999,108,4,1,3.0,7,81.0,0.8,62.0
+SUP031,Dynatrace,IT Applications,United States,Americas,Tactical,false,3,B,2005,Observability Platforms,2012,false,3640335.07,82,5,0,3.67,4,60.0,0.3,73.0
+SUP032,CrowdStrike,IT Security,United States,Americas,Preferred,false,3,A,2011,Endpoint Protection Platforms,2019,false,24879536.43,195,4,1,3.5,9,58.0,2.04,74.0
+SUP033,SentinelOne,IT Security,United States,Americas,Tactical,false,3,B,2013,Endpoint Protection Platforms,2009,false,4378161.6899999995,89,3,1,2.33,6,75.0,0.36,65.0
+SUP034,Palo Alto Networks,IT Security,United States,Americas,Preferred,false,3,B,2005,Security Service Edge,2017,false,21721372.68,226,5,1,3.5,13,72.0,1.78,67.0
+SUP035,Zscaler,IT Security,United States,Americas,Preferred,false,2,B,2007,Security Service Edge,2019,false,14153939.719999995,87,3,2,2.33,4,94.0,1.16,54.0
+SUP036,Netskope,IT Security,United States,Americas,Tactical,false,2,B,2012,Security Service Edge,2005,false,6399424.07,108,4,1,3.0,6,50.0,0.52,79.0
+SUP037,Fortinet,IT Security,United States,Americas,Preferred,false,3,C,2000,Enterprise Wired and Wireless LAN Infrastructure,2013,false,19101103.05,133,5,0,5.0,5,69.0,1.57,48.0
+SUP038,Okta,IT Security,United States,Americas,Preferred,false,3,B,2009,Access Management,2017,false,15459002.579999998,146,4,2,3.0,7,84.0,1.27,60.0
+SUP039,Ping Identity,IT Security,United States,Americas,Tactical,false,3,B,2002,Access Management,2014,false,0.0,,,0,,0,,0.0,73.0
+SUP040,CyberArk,IT Security,Israel,EMEA,Preferred,true,1,B,1999,Privileged Access Management,2015,true,4048816.57,37,5,2,3.5,1,30.0,0.33,90.0
+SUP041,BeyondTrust,IT Security,United States,Americas,Niche,false,2,B,1985,Privileged Access Management,2012,false,3613171.5199999996,197,5,1,4.5,11,61.0,0.3,73.0
+SUP042,Splunk,IT Security,United States,Americas,Preferred,true,1,B,2003,Security Information and Event Management,2017,false,7779093.160000003,54,5,1,4.5,2,82.0,0.64,61.0
+SUP043,Accenture,IT Services,Ireland,EMEA,Strategic,false,3,A,1989,Public Cloud IT Transformation Services,2006,false,75142979.02000001,224,3,0,2.67,10,69.0,6.16,78.0
+SUP044,Capgemini,IT Services,France,EMEA,Strategic,false,3,B,1967,Public Cloud IT Transformation Services,2018,false,80787397.95,216,4,0,2.67,11,46.0,6.62,91.0
+SUP045,Deloitte,IT Services,United Kingdom,EMEA,Preferred,false,3,B,1845,Public Cloud IT Transformation Services,2006,false,12866899.999999998,108,4,4,2.2,6,48.0,1.05,80.0
+SUP046,TCS,IT Services,India,APAC,Strategic,false,3,B,1968,Public Cloud IT Transformation Services,2015,true,62674025.14000001,205,5,1,3.5,9,70.0,5.14,78.0
+SUP047,Infosys,IT Services,India,APAC,Preferred,false,3,B,1981,Public Cloud IT Transformation Services,2011,false,18272032.479999997,182,4,1,3.33,10,57.0,1.5,75.0
+SUP048,Cognizant,IT Services,United States,Americas,Preferred,false,3,B,1994,Public Cloud IT Transformation Services,2012,false,4831367.619999999,108,5,0,2.4,6,38.0,0.4,86.0

@@ -1,0 +1,13 @@
+resources:
+  schemas:
+    procurement:
+      catalog_name: ${var.catalog}
+      name: ${var.schema}
+      comment: "Next-gen IT procurement demo -- synthetic bronze/silver/gold medallion (${var.company_name})."
+
+  volumes:
+    landing:
+      catalog_name: ${var.catalog}
+      schema_name: ${resources.schemas.procurement.name}
+      name: landing
+      comment: CSV landing area for the procurement medallion load.

@@ -1,0 +1,39 @@
+# Next-Gen IT Procurement on the Databricks Data + AI Platform -- Databricks Asset Bundle
+#
+#   databricks bundle deploy -t demo -p <profile> --var catalog=<existing_catalog>
+#   databricks bundle run setup_tables -t demo -p <profile>      # load Delta tables + comments + grants
+#   databricks bundle run procurement_app -t demo -p <profile>    # start / deploy the app
+#
+# See README.md for details.
+bundle:
+  name: next-gen-procurement
+
+include:
+  - resources/*.yml
+
+sync:
+  include:
+    - app/frontend/dist/**        # built SPA is git-ignored but must be deployed with the app
+
+variables:
+  catalog:
+    description: Existing Unity Catalog catalog to create the schema in (you need CREATE SCHEMA on it).
+  schema:
+    description: Schema that will hold the bronze / silver / gold tables.
+    default: procurement
+  warehouse_id:
+    description: SQL warehouse for the dashboard, Genie and the app.
+    lookup:
+      warehouse: "Serverless Starter Warehouse"
+  company_name:
+    description: Fictional customer persona shown in titles (keep in sync with src/procurement/persona.py).
+    default: "Scaldis Bank Group"
+  app_name:
+    description: Databricks App name (lowercase, dashes).
+    default: next-gen-procurement
+
+targets:
+  demo:
+    default: true
+    workspace:
+      root_path: /Workspace/Users/${workspace.current_user.userName}/.bundle/${bundle.name}/${bundle.target}

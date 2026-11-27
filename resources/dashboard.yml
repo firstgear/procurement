@@ -1,0 +1,9 @@
+resources:
+  dashboards:
+    procurement_dashboard:
+      display_name: "${var.company_name} — IT Procurement"
+      file_path: ../dashboards/procurement_overview.lvdash.json
+      warehouse_id: ${var.warehouse_id}
+      dataset_catalog: ${var.catalog}
+      dataset_schema: ${resources.schemas.procurement.name}
+      embed_credentials: false

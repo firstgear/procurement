@@ -1,0 +1,24 @@
+resources:
+  apps:
+    procurement_app:
+      name: ${var.app_name}
+      description: "Next-gen IT procurement cockpit (${var.company_name}, synthetic data)."
+      source_code_path: ../app
+      config:
+        command: ["uvicorn", "app:app", "--host", "0.0.0.0", "--port", "8000"]
+        env:
+          - name: DATA_BACKEND
+            value: databricks
+          - name: COMPANY_NAME
+            value: ${var.company_name}
+          - name: DATABRICKS_CATALOG
+            value: ${var.catalog}
+          - name: DATABRICKS_SCHEMA
+            value: ${var.schema}
+          - name: DATABRICKS_WAREHOUSE_ID
+            value_from: sql-warehouse
+      resources:
+        - name: sql-warehouse
+          sql_warehouse:
+            id: ${var.warehouse_id}
+            permission: CAN_USE

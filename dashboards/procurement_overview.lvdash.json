@@ -1,0 +1,2134 @@
+{
+  "datasets": [
+    {
+      "name": "kpi_spend",
+      "displayName": "Total spend",
+      "queryLines": [
+        "SELECT spend_eur FROM gold_spend_by_category"
+      ]
+    },
+    {
+      "name": "kpi_suppliers",
+      "displayName": "Suppliers",
+      "queryLines": [
+        "SELECT supplier_id FROM gold_supplier_360"
+      ]
+    },
+    {
+      "name": "kpi_expiring",
+      "displayName": "Expiring",
+      "queryLines": [
+        "SELECT contract_id FROM gold_contract_expiry_calendar WHERE expiring_within_180d"
+      ]
+    },
+    {
+      "name": "kpi_solesource",
+      "displayName": "Sole source",
+      "queryLines": [
+        "SELECT supplier_id FROM gold_supplier_360 WHERE is_sole_source"
+      ]
+    },
+    {
+      "name": "cat_year",
+      "displayName": "By category / year",
+      "queryLines": [
+        "SELECT category, year, spend_eur FROM gold_spend_by_category"
+      ]
+    },
+    {
+      "name": "cat_total",
+      "displayName": "By category",
+      "queryLines": [
+        "SELECT category, SUM(spend_eur) AS spend_eur FROM gold_spend_by_category GROUP BY category"
+      ]
+    },
+    {
+      "name": "bu_total",
+      "displayName": "By business unit",
+      "queryLines": [
+        "SELECT business_unit_name, SUM(spend_eur) AS spend_eur FROM gold_spend_by_business_unit GROUP BY business_unit_name"
+      ]
+    },
+    {
+      "name": "sup_region",
+      "displayName": "By vendor HQ region",
+      "queryLines": [
+        "SELECT region, SUM(total_spend_eur) AS total_spend_eur FROM gold_supplier_360 GROUP BY region"
+      ]
+    },
+    {
+      "name": "region_total",
+      "displayName": "By country",
+      "queryLines": [
+        "SELECT region, SUM(spend_eur) AS spend_eur FROM gold_spend_by_business_unit GROUP BY region"
+      ]
+    },
+    {
+      "name": "top_apps",
+      "displayName": "Top applications",
+      "queryLines": [
+        "SELECT application_name, business_unit_name, category, criticality, spend_eur FROM gold_spend_by_application ORDER BY spend_eur DESC LIMIT 15"
+      ]
+    },
+    {
+      "name": "app_by_cat",
+      "displayName": "App spend by category",
+      "queryLines": [
+        "SELECT category, SUM(spend_eur) AS spend_eur FROM gold_spend_by_application GROUP BY category"
+      ]
+    },
+    {
+      "name": "app_by_crit",
+      "displayName": "App spend by criticality",
+      "queryLines": [
+        "SELECT criticality, SUM(spend_eur) AS spend_eur FROM gold_spend_by_application GROUP BY criticality"
+      ]
+    },
+    {
+      "name": "fc_cat",
+      "displayName": "Forecast by category",
+      "queryLines": [
+        "SELECT group_value, ds, yhat FROM gold_spend_forecast WHERE group_type='category' ORDER BY ds"
+      ]
+    },
+    {
+      "name": "fc_bu",
+      "displayName": "Forecast by business unit",
+      "queryLines": [
+        "SELECT group_value, ds, yhat FROM gold_spend_forecast WHERE group_type='business_unit' ORDER BY ds"
+      ]
+    },
+    {
+      "name": "fc_next12",
+      "displayName": "Forecast next 18m",
+      "queryLines": [
+        "SELECT group_value, ROUND(SUM(yhat),0) AS forecast_eur FROM gold_spend_forecast WHERE is_forecast AND group_type IN ('category','total') GROUP BY group_value ORDER BY forecast_eur DESC"
+      ]
+    },
+    {
+      "name": "risk_domain",
+      "displayName": "Risk by domain",
+      "queryLines": [
+        "SELECT risk_domain, SUM(assessments) AS assessments, SUM(open_items) AS open_items FROM gold_risk_summary GROUP BY risk_domain"
+      ]
+    },
+    {
+      "name": "risk_framework",
+      "displayName": "Risk by regulation",
+      "queryLines": [
+        "SELECT regulatory_framework, COUNT(*) AS assessments, SUM(CASE WHEN status IN ('Open','In review') THEN 1 ELSE 0 END) AS open_items FROM silver_risk GROUP BY regulatory_framework"
+      ]
+    },
+    {
+      "name": "risk_time",
+      "displayName": "Time to assess",
+      "queryLines": [
+        "SELECT risk_domain, ROUND(AVG(days_to_complete),0) AS avg_days FROM silver_risk GROUP BY risk_domain"
+      ]
+    },
+    {
+      "name": "risk_tbl",
+      "displayName": "Risk summary",
+      "queryLines": [
+        "SELECT risk_domain, risk_rating, assessments, suppliers, open_items FROM gold_risk_summary ORDER BY open_items DESC"
+      ]
+    },
+    {
+      "name": "ai_cost",
+      "displayName": "AI token cost",
+      "queryLines": [
+        "SELECT token_cost_eur FROM gold_ai_value"
+      ]
+    },
+    {
+      "name": "ai_value",
+      "displayName": "AI value",
+      "queryLines": [
+        "SELECT estimated_value_eur FROM gold_ai_value"
+      ]
+    },
+    {
+      "name": "ai_by_usecase",
+      "displayName": "AI by use case",
+      "queryLines": [
+        "SELECT use_case, SUM(token_cost_eur) AS token_cost_eur, SUM(estimated_value_eur) AS estimated_value_eur FROM gold_ai_value GROUP BY use_case"
+      ]
+    },
+    {
+      "name": "ai_roi",
+      "displayName": "AI ROI",
+      "queryLines": [
+        "SELECT use_case, ROUND(AVG(roi_multiple),2) AS roi_multiple FROM gold_ai_value GROUP BY use_case ORDER BY roi_multiple DESC"
+      ]
+    },
+    {
+      "name": "ai_tbl",
+      "displayName": "AI tokenomics",
+      "queryLines": [
+        "SELECT use_case, adoption_stage, token_cost_eur, estimated_value_eur, roi_multiple FROM gold_ai_value ORDER BY estimated_value_eur DESC"
+      ]
+    },
+    {
+      "name": "sup_top",
+      "displayName": "Top suppliers",
+      "queryLines": [
+        "SELECT supplier_name, SUM(spend_eur) AS spend_eur FROM gold_spend_by_supplier GROUP BY supplier_name ORDER BY spend_eur DESC LIMIT 12"
+      ]
+    },
+    {
+      "name": "s360",
+      "displayName": "Supplier 360",
+      "queryLines": [
+        "SELECT supplier_name, tier, primary_category, region, total_spend_eur, spend_share_pct, asymmetry_flag, open_risks, customer_of_choice_score FROM gold_supplier_360 ORDER BY total_spend_eur DESC"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "name": "602f4f27",
+      "displayName": "Overview",
+      "pageType": "PAGE_TYPE_CANVAS",
+      "layout": [
+        {
+          "widget": {
+            "name": "e7207972",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "kpi_spend",
+                  "fields": [
+                    {
+                      "name": "sum(spend_eur)",
+                      "expression": "SUM(`spend_eur`)"
+                    }
+                  ],
+                  "disaggregated": true
+                }
+              }
+            ],
+            "spec": {
+              "version": 2,
+              "widgetType": "counter",
+              "encodings": {
+                "value": {
+                  "fieldName": "sum(spend_eur)",
+                  "displayName": "Total IT spend (EUR)"
+                }
+              },
+              "frame": {
+                "showTitle": true,
+                "title": "Total IT spend (EUR)"
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 0,
+            "width": 2,
+            "height": 3
+          }
+        },
+        {
+          "widget": {
+            "name": "17d29b48",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "kpi_suppliers",
+                  "fields": [
+                    {
+                      "name": "count(*)",
+                      "expression": "COUNT(`*`)"
+                    }
+                  ],
+                  "disaggregated": true
+                }
+              }
+            ],
+            "spec": {
+              "version": 2,
+              "widgetType": "counter",
+              "encodings": {
+                "value": {
+                  "fieldName": "count(*)",
+                  "displayName": "Active suppliers"
+                }
+              },
+              "frame": {
+                "showTitle": true,
+                "title": "Active suppliers"
+              }
+            }
+          },
+          "position": {
+            "x": 2,
+            "y": 0,
+            "width": 2,
+            "height": 3
+          }
+        },
+        {
+          "widget": {
+            "name": "68789e7e",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "kpi_expiring",
+                  "fields": [
+                    {
+                      "name": "count(*)",
+                      "expression": "COUNT(`*`)"
+                    }
+                  ],
+                  "disaggregated": true
+                }
+              }
+            ],
+            "spec": {
+              "version": 2,
+              "widgetType": "counter",
+              "encodings": {
+                "value": {
+                  "fieldName": "count(*)",
+                  "displayName": "Contracts expiring < 180d"
+                }
+              },
+              "frame": {
+                "showTitle": true,
+                "title": "Contracts expiring < 180d"
+              }
+            }
+          },
+          "position": {
+            "x": 4,
+            "y": 0,
+            "width": 2,
+            "height": 3
+          }
+        },
+        {
+          "widget": {
+            "name": "528cc7b9",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "cat_year",
+                  "fields": [
+                    {
+                      "name": "year",
+                      "expression": "`year`"
+                    },
+                    {
+                      "name": "sum(spend_eur)",
+                      "expression": "SUM(`spend_eur`)"
+                    },
+                    {
+                      "name": "category",
+                      "expression": "`category`"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "version": 3,
+              "widgetType": "line",
+              "encodings": {
+                "x": {
+                  "fieldName": "year",
+                  "scale": {
+                    "type": "categorical"
+                  },
+                  "displayName": "year"
+                },
+                "y": {
+                  "fieldName": "sum(spend_eur)",
+                  "scale": {
+                    "type": "quantitative"
+                  },
+                  "displayName": "SUM of spend_eur"
+                },
+                "color": {
+                  "fieldName": "category",
+                  "scale": {
+                    "type": "categorical"
+                  },
+                  "displayName": "category"
+                }
+              },
+              "frame": {
+                "showTitle": true,
+                "title": "IT cost levels by category (2022\u20132026)"
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 3,
+            "width": 6,
+            "height": 6
+          }
+        },
+        {
+          "widget": {
+            "name": "698f8539",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "bu_total",
+                  "fields": [
+                    {
+                      "name": "business_unit_name",
+                      "expression": "`business_unit_name`"
+                    },
+                    {
+                      "name": "sum(spend_eur)",
+                      "expression": "SUM(`spend_eur`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "version": 3,
+              "widgetType": "bar",
+              "encodings": {
+                "x": {
+                  "fieldName": "business_unit_name",
+                  "scale": {
+                    "type": "categorical",
+                    "sort": {
+                      "by": "y-reversed"
+                    }
+                  },
+                  "displayName": "business_unit_name"
+                },
+                "y": {
+                  "fieldName": "sum(spend_eur)",
+                  "scale": {
+                    "type": "quantitative"
+                  },
+                  "displayName": "SUM of spend_eur"
+                },
+                "label": {
+                  "show": true
+                }
+              },
+              "frame": {
+                "showTitle": true,
+                "title": "Spend by business unit"
+              },
+              "mark": {
+                "colors": [
+                  "#FF3621",
+                  "#00A972",
+                  "#FFAB00",
+                  "#8BCAE7",
+                  "#AB4057",
+                  "#919191",
+                  "#BF7080",
+                  "#99DDB4"
+                ]
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 9,
+            "width": 3,
+            "height": 6
+          }
+        },
+        {
+          "widget": {
+            "name": "0cbd9412",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "region_total",
+                  "fields": [
+                    {
+                      "name": "sum(spend_eur)",
+                      "expression": "SUM(`spend_eur`)"
+                    },
+                    {
+                      "name": "region",
+                      "expression": "`region`"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "version": 3,
+              "widgetType": "pie",
+              "encodings": {
+                "angle": {
+                  "fieldName": "sum(spend_eur)",
+                  "scale": {
+                    "type": "quantitative"
+                  },
+                  "displayName": "SUM of spend_eur"
+                },
+                "color": {
+                  "fieldName": "region",
+                  "scale": {
+                    "type": "categorical"
+                  },
+                  "displayName": "region"
+                }
+              },
+              "frame": {
+                "showTitle": true,
+                "title": "Spend by country"
+              }
+            }
+          },
+          "position": {
+            "x": 3,
+            "y": 9,
+            "width": 3,
+            "height": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "aa687c7f",
+      "displayName": "Spend per Application",
+      "pageType": "PAGE_TYPE_CANVAS",
+      "layout": [
+        {
+          "widget": {
+            "name": "e305dacb",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "top_apps",
+                  "fields": [
+                    {
+                      "name": "application_name",
+                      "expression": "`application_name`"
+                    },
+                    {
+                      "name": "sum(spend_eur)",
+                      "expression": "SUM(`spend_eur`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "version": 3,
+              "widgetType": "bar",
+              "encodings": {
+                "x": {
+                  "fieldName": "application_name",
+                  "scale": {
+                    "type": "categorical",
+                    "sort": {
+                      "by": "y-reversed"
+                    }
+                  },
+                  "displayName": "application_name"
+                },
+                "y": {
+                  "fieldName": "sum(spend_eur)",
+                  "scale": {
+                    "type": "quantitative"
+                  },
+                  "displayName": "SUM of spend_eur"
+                },
+                "label": {
+                  "show": true
+                }
+              },
+              "frame": {
+                "showTitle": true,
+                "title": "Top applications by spend (per-application, not per-supplier)"
+              },
+              "mark": {
+                "colors": [
+                  "#FF3621",
+                  "#00A972",
+                  "#FFAB00",
+                  "#8BCAE7",
+                  "#AB4057",
+                  "#919191",
+                  "#BF7080",
+                  "#99DDB4"
+                ]
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 0,
+            "width": 6,
+            "height": 7
+          }
+        },
+        {
+          "widget": {
+            "name": "8c666507",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "app_by_cat",
+                  "fields": [
+                    {
+                      "name": "category",
+                      "expression": "`category`"
+                    },
+                    {
+                      "name": "sum(spend_eur)",
+                      "expression": "SUM(`spend_eur`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "version": 3,
+              "widgetType": "bar",
+              "encodings": {
+                "x": {
+                  "fieldName": "category",
+                  "scale": {
+                    "type": "categorical",
+                    "sort": {
+                      "by": "y-reversed"
+                    }
+                  },
+                  "displayName": "category"
+                },
+                "y": {
+                  "fieldName": "sum(spend_eur)",
+                  "scale": {
+                    "type": "quantitative"
+                  },
+                  "displayName": "SUM of spend_eur"
+                },
+                "label": {
+                  "show": true
+                }
+              },
+              "frame": {
+                "showTitle": true,
+                "title": "Application spend by category"
+              },
+              "mark": {
+                "colors": [
+                  "#FF3621",
+                  "#00A972",
+                  "#FFAB00",
+                  "#8BCAE7",
+                  "#AB4057",
+                  "#919191",
+                  "#BF7080",
+                  "#99DDB4"
+                ]
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 7,
+            "width": 3,
+            "height": 6
+          }
+        },
+        {
+          "widget": {
+            "name": "d98d44ac",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "app_by_crit",
+                  "fields": [
+                    {
+                      "name": "criticality",
+                      "expression": "`criticality`"
+                    },
+                    {
+                      "name": "sum(spend_eur)",
+                      "expression": "SUM(`spend_eur`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "version": 3,
+              "widgetType": "bar",
+              "encodings": {
+                "x": {
+                  "fieldName": "criticality",
+                  "scale": {
+                    "type": "categorical",
+                    "sort": {
+                      "by": "y-reversed"
+                    }
+                  },
+                  "displayName": "criticality"
+                },
+                "y": {
+                  "fieldName": "sum(spend_eur)",
+                  "scale": {
+                    "type": "quantitative"
+                  },
+                  "displayName": "SUM of spend_eur"
+                },
+                "label": {
+                  "show": true
+                }
+              },
+              "frame": {
+                "showTitle": true,
+                "title": "Application spend by criticality"
+              },
+              "mark": {
+                "colors": [
+                  "#FF3621",
+                  "#00A972",
+                  "#FFAB00",
+                  "#8BCAE7",
+                  "#AB4057",
+                  "#919191",
+                  "#BF7080",
+                  "#99DDB4"
+                ]
+              }
+            }
+          },
+          "position": {
+            "x": 3,
+            "y": 7,
+            "width": 3,
+            "height": 6
+          }
+        },
+        {
+          "widget": {
+            "name": "bb27910f",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "top_apps",
+                  "fields": [
+                    {
+                      "name": "application_name",
+                      "expression": "`application_name`"
+                    },
+                    {
+                      "name": "business_unit_name",
+                      "expression": "`business_unit_name`"
+                    },
+                    {
+                      "name": "category",
+                      "expression": "`category`"
+                    },
+                    {
+                      "name": "criticality",
+                      "expression": "`criticality`"
+                    },
+                    {
+                      "name": "spend_eur",
+                      "expression": "`spend_eur`"
+                    }
+                  ],
+                  "disaggregated": true
+                }
+              }
+            ],
+            "spec": {
+              "version": 1,
+              "widgetType": "table",
+              "encodings": {
+                "columns": [
+                  {
+                    "fieldName": "application_name",
+                    "type": "string",
+                    "displayAs": "string",
+                    "title": "Application",
+                    "displayName": "Application",
+                    "order": 100000,
+                    "alignContent": "left"
+                  },
+                  {
+                    "fieldName": "business_unit_name",
+                    "type": "string",
+                    "displayAs": "string",
+                    "title": "Business unit",
+                    "displayName": "Business unit",
+                    "order": 100001,
+                    "alignContent": "left"
+                  },
+                  {
+                    "fieldName": "category",
+                    "type": "string",
+                    "displayAs": "string",
+                    "title": "Category",
+                    "displayName": "Category",
+                    "order": 100002,
+                    "alignContent": "left"
+                  },
+                  {
+                    "fieldName": "criticality",
+                    "type": "string",
+                    "displayAs": "string",
+                    "title": "Criticality",
+                    "displayName": "Criticality",
+                    "order": 100003,
+                    "alignContent": "left"
+                  },
+                  {
+                    "fieldName": "spend_eur",
+                    "type": "float",
+                    "displayAs": "number",
+                    "title": "Spend (EUR)",
+                    "displayName": "Spend (EUR)",
+                    "order": 100004,
+                    "alignContent": "right",
+                    "numberFormat": "#,##0"
+                  }
+                ]
+              },
+              "frame": {
+                "showTitle": true,
+                "title": "Top applications"
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 13,
+            "width": 6,
+            "height": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "f32cbe6c",
+      "displayName": "Forecast & Workload",
+      "pageType": "PAGE_TYPE_CANVAS",
+      "layout": [
+        {
+          "widget": {
+            "name": "1e87a075",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "fc_cat",
+                  "fields": [
+                    {
+                      "name": "month(ds)",
+                      "expression": "DATE_TRUNC(\"MONTH\", `ds`)"
+                    },
+                    {
+                      "name": "sum(yhat)",
+                      "expression": "SUM(`yhat`)"
+                    },
+                    {
+                      "name": "group_value",
+                      "expression": "`group_value`"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "version": 3,
+              "widgetType": "line",
+              "encodings": {
+                "x": {
+                  "fieldName": "month(ds)",
+                  "scale": {
+                    "type": "temporal"
+                  },
+                  "displayName": "ds"
+                },
+                "y": {
+                  "fieldName": "sum(yhat)",
+                  "scale": {
+                    "type": "quantitative"
+                  },
+                  "displayName": "SUM of yhat"
+                },
+                "color": {
+                  "fieldName": "group_value",
+                  "scale": {
+                    "type": "categorical"
+                  },
+                  "displayName": "group_value"
+                }
+              },
+              "frame": {
+                "showTitle": true,
+                "title": "Spend forecast by category (workload per category)"
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 0,
+            "width": 6,
+            "height": 6
+          }
+        },
+        {
+          "widget": {
+            "name": "f03a232e",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "fc_bu",
+                  "fields": [
+                    {
+                      "name": "month(ds)",
+                      "expression": "DATE_TRUNC(\"MONTH\", `ds`)"
+                    },
+                    {
+                      "name": "sum(yhat)",
+                      "expression": "SUM(`yhat`)"
+                    },
+                    {
+                      "name": "group_value",
+                      "expression": "`group_value`"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "version": 3,
+              "widgetType": "line",
+              "encodings": {
+                "x": {
+                  "fieldName": "month(ds)",
+                  "scale": {
+                    "type": "temporal"
+                  },
+                  "displayName": "ds"
+                },
+                "y": {
+                  "fieldName": "sum(yhat)",
+                  "scale": {
+                    "type": "quantitative"
+                  },
+                  "displayName": "SUM of yhat"
+                },
+                "color": {
+                  "fieldName": "group_value",
+                  "scale": {
+                    "type": "categorical"
+                  },
+                  "displayName": "group_value"
+                }
+              },
+              "frame": {
+                "showTitle": true,
+                "title": "Spend forecast by business unit (workload per unit)"
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 6,
+            "width": 6,
+            "height": 6
+          }
+        },
+        {
+          "widget": {
+            "name": "a6580260",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "fc_next12",
+                  "fields": [
+                    {
+                      "name": "group_value",
+                      "expression": "`group_value`"
+                    },
+                    {
+                      "name": "sum(forecast_eur)",
+                      "expression": "SUM(`forecast_eur`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "version": 3,
+              "widgetType": "bar",
+              "encodings": {
+                "x": {
+                  "fieldName": "group_value",
+                  "scale": {
+                    "type": "categorical",
+                    "sort": {
+                      "by": "y-reversed"
+                    }
+                  },
+                  "displayName": "group_value"
+                },
+                "y": {
+                  "fieldName": "sum(forecast_eur)",
+                  "scale": {
+                    "type": "quantitative"
+                  },
+                  "displayName": "SUM of forecast_eur"
+                },
+                "label": {
+                  "show": true
+                }
+              },
+              "frame": {
+                "showTitle": true,
+                "title": "Forecast spend, next 18 months (category & total)"
+              },
+              "mark": {
+                "colors": [
+                  "#FF3621",
+                  "#00A972",
+                  "#FFAB00",
+                  "#8BCAE7",
+                  "#AB4057",
+                  "#919191",
+                  "#BF7080",
+                  "#99DDB4"
+                ]
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 12,
+            "width": 6,
+            "height": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "fa025bfa",
+      "displayName": "Risk & Compliance",
+      "pageType": "PAGE_TYPE_CANVAS",
+      "layout": [
+        {
+          "widget": {
+            "name": "b6732f09",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "risk_domain",
+                  "fields": [
+                    {
+                      "name": "risk_domain",
+                      "expression": "`risk_domain`"
+                    },
+                    {
+                      "name": "sum(open_items)",
+                      "expression": "SUM(`open_items`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "version": 3,
+              "widgetType": "bar",
+              "encodings": {
+                "x": {
+                  "fieldName": "risk_domain",
+                  "scale": {
+                    "type": "categorical",
+                    "sort": {
+                      "by": "y-reversed"
+                    }
+                  },
+                  "displayName": "risk_domain"
+                },
+                "y": {
+                  "fieldName": "sum(open_items)",
+                  "scale": {
+                    "type": "quantitative"
+                  },
+                  "displayName": "SUM of open_items"
+                },
+                "label": {
+                  "show": true
+                }
+              },
+              "frame": {
+                "showTitle": true,
+                "title": "Open risk items by domain"
+              },
+              "mark": {
+                "colors": [
+                  "#FF3621",
+                  "#00A972",
+                  "#FFAB00",
+                  "#8BCAE7",
+                  "#AB4057",
+                  "#919191",
+                  "#BF7080",
+                  "#99DDB4"
+                ]
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 0,
+            "width": 3,
+            "height": 6
+          }
+        },
+        {
+          "widget": {
+            "name": "f31b8bbe",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "risk_framework",
+                  "fields": [
+                    {
+                      "name": "regulatory_framework",
+                      "expression": "`regulatory_framework`"
+                    },
+                    {
+                      "name": "sum(assessments)",
+                      "expression": "SUM(`assessments`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "version": 3,
+              "widgetType": "bar",
+              "encodings": {
+                "x": {
+                  "fieldName": "regulatory_framework",
+                  "scale": {
+                    "type": "categorical",
+                    "sort": {
+                      "by": "y-reversed"
+                    }
+                  },
+                  "displayName": "regulatory_framework"
+                },
+                "y": {
+                  "fieldName": "sum(assessments)",
+                  "scale": {
+                    "type": "quantitative"
+                  },
+                  "displayName": "SUM of assessments"
+                },
+                "label": {
+                  "show": true
+                }
+              },
+              "frame": {
+                "showTitle": true,
+                "title": "Risk assessments by regulatory framework (DORA, NIS2, GDPR, \u2026)"
+              },
+              "mark": {
+                "colors": [
+                  "#FF3621",
+                  "#00A972",
+                  "#FFAB00",
+                  "#8BCAE7",
+                  "#AB4057",
+                  "#919191",
+                  "#BF7080",
+                  "#99DDB4"
+                ]
+              }
+            }
+          },
+          "position": {
+            "x": 3,
+            "y": 0,
+            "width": 3,
+            "height": 6
+          }
+        },
+        {
+          "widget": {
+            "name": "58731e57",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "risk_time",
+                  "fields": [
+                    {
+                      "name": "risk_domain",
+                      "expression": "`risk_domain`"
+                    },
+                    {
+                      "name": "sum(avg_days)",
+                      "expression": "SUM(`avg_days`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "version": 3,
+              "widgetType": "bar",
+              "encodings": {
+                "x": {
+                  "fieldName": "risk_domain",
+                  "scale": {
+                    "type": "categorical",
+                    "sort": {
+                      "by": "y-reversed"
+                    }
+                  },
+                  "displayName": "risk_domain"
+                },
+                "y": {
+                  "fieldName": "sum(avg_days)",
+                  "scale": {
+                    "type": "quantitative"
+                  },
+                  "displayName": "SUM of avg_days"
+                },
+                "label": {
+                  "show": true
+                }
+              },
+              "frame": {
+                "showTitle": true,
+                "title": "Avg days to complete assessment (time-to-contract)"
+              },
+              "mark": {
+                "colors": [
+                  "#FF3621",
+                  "#00A972",
+                  "#FFAB00",
+                  "#8BCAE7",
+                  "#AB4057",
+                  "#919191",
+                  "#BF7080",
+                  "#99DDB4"
+                ]
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 6,
+            "width": 3,
+            "height": 6
+          }
+        },
+        {
+          "widget": {
+            "name": "089a728d",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "risk_tbl",
+                  "fields": [
+                    {
+                      "name": "risk_domain",
+                      "expression": "`risk_domain`"
+                    },
+                    {
+                      "name": "risk_rating",
+                      "expression": "`risk_rating`"
+                    },
+                    {
+                      "name": "assessments",
+                      "expression": "`assessments`"
+                    },
+                    {
+                      "name": "suppliers",
+                      "expression": "`suppliers`"
+                    },
+                    {
+                      "name": "open_items",
+                      "expression": "`open_items`"
+                    }
+                  ],
+                  "disaggregated": true
+                }
+              }
+            ],
+            "spec": {
+              "version": 1,
+              "widgetType": "table",
+              "encodings": {
+                "columns": [
+                  {
+                    "fieldName": "risk_domain",
+                    "type": "string",
+                    "displayAs": "string",
+                    "title": "Domain",
+                    "displayName": "Domain",
+                    "order": 100000,
+                    "alignContent": "left"
+                  },
+                  {
+                    "fieldName": "risk_rating",
+                    "type": "string",
+                    "displayAs": "string",
+                    "title": "Rating",
+                    "displayName": "Rating",
+                    "order": 100001,
+                    "alignContent": "left"
+                  },
+                  {
+                    "fieldName": "assessments",
+                    "type": "integer",
+                    "displayAs": "number",
+                    "title": "Assessments",
+                    "displayName": "Assessments",
+                    "order": 100002,
+                    "alignContent": "right"
+                  },
+                  {
+                    "fieldName": "suppliers",
+                    "type": "integer",
+                    "displayAs": "number",
+                    "title": "Suppliers",
+                    "displayName": "Suppliers",
+                    "order": 100003,
+                    "alignContent": "right"
+                  },
+                  {
+                    "fieldName": "open_items",
+                    "type": "integer",
+                    "displayAs": "number",
+                    "title": "Open",
+                    "displayName": "Open",
+                    "order": 100004,
+                    "alignContent": "right"
+                  }
+                ]
+              },
+              "frame": {
+                "showTitle": true,
+                "title": "Risk assessments"
+              }
+            }
+          },
+          "position": {
+            "x": 3,
+            "y": 6,
+            "width": 3,
+            "height": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "4573e091",
+      "displayName": "AI Value & Tokenomics",
+      "pageType": "PAGE_TYPE_CANVAS",
+      "layout": [
+        {
+          "widget": {
+            "name": "26dc8822",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "ai_cost",
+                  "fields": [
+                    {
+                      "name": "sum(token_cost_eur)",
+                      "expression": "SUM(`token_cost_eur`)"
+                    }
+                  ],
+                  "disaggregated": true
+                }
+              }
+            ],
+            "spec": {
+              "version": 2,
+              "widgetType": "counter",
+              "encodings": {
+                "value": {
+                  "fieldName": "sum(token_cost_eur)",
+                  "displayName": "Total token cost (EUR)"
+                }
+              },
+              "frame": {
+                "showTitle": true,
+                "title": "Total token cost (EUR)"
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 0,
+            "width": 2,
+            "height": 3
+          }
+        },
+        {
+          "widget": {
+            "name": "5c8db311",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "ai_value",
+                  "fields": [
+                    {
+                      "name": "sum(estimated_value_eur)",
+                      "expression": "SUM(`estimated_value_eur`)"
+                    }
+                  ],
+                  "disaggregated": true
+                }
+              }
+            ],
+            "spec": {
+              "version": 2,
+              "widgetType": "counter",
+              "encodings": {
+                "value": {
+                  "fieldName": "sum(estimated_value_eur)",
+                  "displayName": "Estimated value (EUR)"
+                }
+              },
+              "frame": {
+                "showTitle": true,
+                "title": "Estimated value (EUR)"
+              }
+            }
+          },
+          "position": {
+            "x": 2,
+            "y": 0,
+            "width": 2,
+            "height": 3
+          }
+        },
+        {
+          "widget": {
+            "name": "94412545",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "ai_by_usecase",
+                  "fields": [
+                    {
+                      "name": "use_case",
+                      "expression": "`use_case`"
+                    },
+                    {
+                      "name": "sum(estimated_value_eur)",
+                      "expression": "SUM(`estimated_value_eur`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "version": 3,
+              "widgetType": "bar",
+              "encodings": {
+                "x": {
+                  "fieldName": "use_case",
+                  "scale": {
+                    "type": "categorical",
+                    "sort": {
+                      "by": "y-reversed"
+                    }
+                  },
+                  "displayName": "use_case"
+                },
+                "y": {
+                  "fieldName": "sum(estimated_value_eur)",
+                  "scale": {
+                    "type": "quantitative"
+                  },
+                  "displayName": "SUM of estimated_value_eur"
+                },
+                "label": {
+                  "show": true
+                }
+              },
+              "frame": {
+                "showTitle": true,
+                "title": "Estimated business value by AI use case"
+              },
+              "mark": {
+                "colors": [
+                  "#FF3621",
+                  "#00A972",
+                  "#FFAB00",
+                  "#8BCAE7",
+                  "#AB4057",
+                  "#919191",
+                  "#BF7080",
+                  "#99DDB4"
+                ]
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 3,
+            "width": 3,
+            "height": 6
+          }
+        },
+        {
+          "widget": {
+            "name": "d87ab49a",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "ai_by_usecase",
+                  "fields": [
+                    {
+                      "name": "use_case",
+                      "expression": "`use_case`"
+                    },
+                    {
+                      "name": "sum(token_cost_eur)",
+                      "expression": "SUM(`token_cost_eur`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "version": 3,
+              "widgetType": "bar",
+              "encodings": {
+                "x": {
+                  "fieldName": "use_case",
+                  "scale": {
+                    "type": "categorical",
+                    "sort": {
+                      "by": "y-reversed"
+                    }
+                  },
+                  "displayName": "use_case"
+                },
+                "y": {
+                  "fieldName": "sum(token_cost_eur)",
+                  "scale": {
+                    "type": "quantitative"
+                  },
+                  "displayName": "SUM of token_cost_eur"
+                },
+                "label": {
+                  "show": true
+                }
+              },
+              "frame": {
+                "showTitle": true,
+                "title": "Token cost by AI use case"
+              },
+              "mark": {
+                "colors": [
+                  "#FF3621",
+                  "#00A972",
+                  "#FFAB00",
+                  "#8BCAE7",
+                  "#AB4057",
+                  "#919191",
+                  "#BF7080",
+                  "#99DDB4"
+                ]
+              }
+            }
+          },
+          "position": {
+            "x": 3,
+            "y": 3,
+            "width": 3,
+            "height": 6
+          }
+        },
+        {
+          "widget": {
+            "name": "f1d8d847",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "ai_roi",
+                  "fields": [
+                    {
+                      "name": "use_case",
+                      "expression": "`use_case`"
+                    },
+                    {
+                      "name": "sum(roi_multiple)",
+                      "expression": "SUM(`roi_multiple`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "version": 3,
+              "widgetType": "bar",
+              "encodings": {
+                "x": {
+                  "fieldName": "use_case",
+                  "scale": {
+                    "type": "categorical",
+                    "sort": {
+                      "by": "y-reversed"
+                    }
+                  },
+                  "displayName": "use_case"
+                },
+                "y": {
+                  "fieldName": "sum(roi_multiple)",
+                  "scale": {
+                    "type": "quantitative"
+                  },
+                  "displayName": "SUM of roi_multiple"
+                },
+                "label": {
+                  "show": true
+                }
+              },
+              "frame": {
+                "showTitle": true,
+                "title": "ROI multiple by AI use case (value \u00f7 token cost)"
+              },
+              "mark": {
+                "colors": [
+                  "#FF3621",
+                  "#00A972",
+                  "#FFAB00",
+                  "#8BCAE7",
+                  "#AB4057",
+                  "#919191",
+                  "#BF7080",
+                  "#99DDB4"
+                ]
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 9,
+            "width": 3,
+            "height": 6
+          }
+        },
+        {
+          "widget": {
+            "name": "a0431bde",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "ai_tbl",
+                  "fields": [
+                    {
+                      "name": "use_case",
+                      "expression": "`use_case`"
+                    },
+                    {
+                      "name": "adoption_stage",
+                      "expression": "`adoption_stage`"
+                    },
+                    {
+                      "name": "token_cost_eur",
+                      "expression": "`token_cost_eur`"
+                    },
+                    {
+                      "name": "estimated_value_eur",
+                      "expression": "`estimated_value_eur`"
+                    },
+                    {
+                      "name": "roi_multiple",
+                      "expression": "`roi_multiple`"
+                    }
+                  ],
+                  "disaggregated": true
+                }
+              }
+            ],
+            "spec": {
+              "version": 1,
+              "widgetType": "table",
+              "encodings": {
+                "columns": [
+                  {
+                    "fieldName": "use_case",
+                    "type": "string",
+                    "displayAs": "string",
+                    "title": "Use case",
+                    "displayName": "Use case",
+                    "order": 100000,
+                    "alignContent": "left"
+                  },
+                  {
+                    "fieldName": "adoption_stage",
+                    "type": "string",
+                    "displayAs": "string",
+                    "title": "Stage",
+                    "displayName": "Stage",
+                    "order": 100001,
+                    "alignContent": "left"
+                  },
+                  {
+                    "fieldName": "token_cost_eur",
+                    "type": "float",
+                    "displayAs": "number",
+                    "title": "Token cost (EUR)",
+                    "displayName": "Token cost (EUR)",
+                    "order": 100002,
+                    "alignContent": "right",
+                    "numberFormat": "#,##0"
+                  },
+                  {
+                    "fieldName": "estimated_value_eur",
+                    "type": "float",
+                    "displayAs": "number",
+                    "title": "Value (EUR)",
+                    "displayName": "Value (EUR)",
+                    "order": 100003,
+                    "alignContent": "right",
+                    "numberFormat": "#,##0"
+                  },
+                  {
+                    "fieldName": "roi_multiple",
+                    "type": "float",
+                    "displayAs": "number",
+                    "title": "ROI \u00d7",
+                    "displayName": "ROI \u00d7",
+                    "order": 100004,
+                    "alignContent": "right",
+                    "numberFormat": "#,##0.00"
+                  }
+                ]
+              },
+              "frame": {
+                "showTitle": true,
+                "title": "AI tokenomics"
+              }
+            }
+          },
+          "position": {
+            "x": 3,
+            "y": 9,
+            "width": 3,
+            "height": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "aa653eb0",
+      "displayName": "Suppliers & Sourcing",
+      "pageType": "PAGE_TYPE_CANVAS",
+      "layout": [
+        {
+          "widget": {
+            "name": "5793fb18",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "sup_top",
+                  "fields": [
+                    {
+                      "name": "supplier_name",
+                      "expression": "`supplier_name`"
+                    },
+                    {
+                      "name": "sum(spend_eur)",
+                      "expression": "SUM(`spend_eur`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "version": 3,
+              "widgetType": "bar",
+              "encodings": {
+                "x": {
+                  "fieldName": "supplier_name",
+                  "scale": {
+                    "type": "categorical",
+                    "sort": {
+                      "by": "y-reversed"
+                    }
+                  },
+                  "displayName": "supplier_name"
+                },
+                "y": {
+                  "fieldName": "sum(spend_eur)",
+                  "scale": {
+                    "type": "quantitative"
+                  },
+                  "displayName": "SUM of spend_eur"
+                },
+                "label": {
+                  "show": true
+                }
+              },
+              "frame": {
+                "showTitle": true,
+                "title": "Top suppliers by spend"
+              },
+              "mark": {
+                "colors": [
+                  "#FF3621",
+                  "#00A972",
+                  "#FFAB00",
+                  "#8BCAE7",
+                  "#AB4057",
+                  "#919191",
+                  "#BF7080",
+                  "#99DDB4"
+                ]
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 0,
+            "width": 3,
+            "height": 6
+          }
+        },
+        {
+          "widget": {
+            "name": "8fd07ff0",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "sup_region",
+                  "fields": [
+                    {
+                      "name": "sum(total_spend_eur)",
+                      "expression": "SUM(`total_spend_eur`)"
+                    },
+                    {
+                      "name": "region",
+                      "expression": "`region`"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "version": 3,
+              "widgetType": "pie",
+              "encodings": {
+                "angle": {
+                  "fieldName": "sum(total_spend_eur)",
+                  "scale": {
+                    "type": "quantitative"
+                  },
+                  "displayName": "SUM of total_spend_eur"
+                },
+                "color": {
+                  "fieldName": "region",
+                  "scale": {
+                    "type": "categorical"
+                  },
+                  "displayName": "region"
+                }
+              },
+              "frame": {
+                "showTitle": true,
+                "title": "Spend by vendor HQ region (sovereignty view)"
+              }
+            }
+          },
+          "position": {
+            "x": 3,
+            "y": 0,
+            "width": 3,
+            "height": 6
+          }
+        },
+        {
+          "widget": {
+            "name": "7023a175",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "s360",
+                  "fields": [
+                    {
+                      "name": "spend_share_pct",
+                      "expression": "`spend_share_pct`"
+                    },
+                    {
+                      "name": "customer_of_choice_score",
+                      "expression": "`customer_of_choice_score`"
+                    },
+                    {
+                      "name": "asymmetry_flag",
+                      "expression": "`asymmetry_flag`"
+                    }
+                  ],
+                  "disaggregated": true
+                }
+              }
+            ],
+            "spec": {
+              "version": 3,
+              "widgetType": "scatter",
+              "encodings": {
+                "x": {
+                  "fieldName": "spend_share_pct",
+                  "scale": {
+                    "type": "quantitative"
+                  },
+                  "displayName": "spend_share_pct"
+                },
+                "y": {
+                  "fieldName": "customer_of_choice_score",
+                  "scale": {
+                    "type": "quantitative"
+                  },
+                  "displayName": "customer_of_choice_score"
+                },
+                "color": {
+                  "fieldName": "asymmetry_flag",
+                  "scale": {
+                    "type": "categorical"
+                  },
+                  "displayName": "asymmetry_flag"
+                }
+              },
+              "frame": {
+                "showTitle": true,
+                "title": "Supplier asymmetry: concentration vs customer-of-choice"
+              },
+              "mark": {
+                "colors": [
+                  "#FF3621",
+                  "#00A972",
+                  "#FFAB00",
+                  "#8BCAE7",
+                  "#AB4057",
+                  "#919191",
+                  "#BF7080",
+                  "#99DDB4"
+                ]
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 6,
+            "width": 6,
+            "height": 7
+          }
+        },
+        {
+          "widget": {
+            "name": "951391f5",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "s360",
+                  "fields": [
+                    {
+                      "name": "supplier_name",
+                      "expression": "`supplier_name`"
+                    },
+                    {
+                      "name": "tier",
+                      "expression": "`tier`"
+                    },
+                    {
+                      "name": "primary_category",
+                      "expression": "`primary_category`"
+                    },
+                    {
+                      "name": "region",
+                      "expression": "`region`"
+                    },
+                    {
+                      "name": "total_spend_eur",
+                      "expression": "`total_spend_eur`"
+                    },
+                    {
+                      "name": "spend_share_pct",
+                      "expression": "`spend_share_pct`"
+                    },
+                    {
+                      "name": "asymmetry_flag",
+                      "expression": "`asymmetry_flag`"
+                    },
+                    {
+                      "name": "open_risks",
+                      "expression": "`open_risks`"
+                    },
+                    {
+                      "name": "customer_of_choice_score",
+                      "expression": "`customer_of_choice_score`"
+                    }
+                  ],
+                  "disaggregated": true
+                }
+              }
+            ],
+            "spec": {
+              "version": 1,
+              "widgetType": "table",
+              "encodings": {
+                "columns": [
+                  {
+                    "fieldName": "supplier_name",
+                    "type": "string",
+                    "displayAs": "string",
+                    "title": "Supplier",
+                    "displayName": "Supplier",
+                    "order": 100000,
+                    "alignContent": "left"
+                  },
+                  {
+                    "fieldName": "tier",
+                    "type": "string",
+                    "displayAs": "string",
+                    "title": "Tier",
+                    "displayName": "Tier",
+                    "order": 100001,
+                    "alignContent": "left"
+                  },
+                  {
+                    "fieldName": "primary_category",
+                    "type": "string",
+                    "displayAs": "string",
+                    "title": "Category",
+                    "displayName": "Category",
+                    "order": 100002,
+                    "alignContent": "left"
+                  },
+                  {
+                    "fieldName": "region",
+                    "type": "string",
+                    "displayAs": "string",
+                    "title": "Region",
+                    "displayName": "Region",
+                    "order": 100003,
+                    "alignContent": "left"
+                  },
+                  {
+                    "fieldName": "total_spend_eur",
+                    "type": "float",
+                    "displayAs": "number",
+                    "title": "Spend (EUR)",
+                    "displayName": "Spend (EUR)",
+                    "order": 100004,
+                    "alignContent": "right",
+                    "numberFormat": "#,##0"
+                  },
+                  {
+                    "fieldName": "spend_share_pct",
+                    "type": "float",
+                    "displayAs": "number",
+                    "title": "Share %",
+                    "displayName": "Share %",
+                    "order": 100005,
+                    "alignContent": "right",
+                    "numberFormat": "#,##0.0"
+                  },
+                  {
+                    "fieldName": "asymmetry_flag",
+                    "type": "string",
+                    "displayAs": "string",
+                    "title": "Relationship",
+                    "displayName": "Relationship",
+                    "order": 100006,
+                    "alignContent": "left"
+                  },
+                  {
+                    "fieldName": "open_risks",
+                    "type": "integer",
+                    "displayAs": "number",
+                    "title": "Open risks",
+                    "displayName": "Open risks",
+                    "order": 100007,
+                    "alignContent": "right"
+                  },
+                  {
+                    "fieldName": "customer_of_choice_score",
+                    "type": "integer",
+                    "displayAs": "number",
+                    "title": "Customer-of-choice",
+                    "displayName": "Customer-of-choice",
+                    "order": 100008,
+                    "alignContent": "right"
+                  }
+                ]
+              },
+              "frame": {
+                "showTitle": true,
+                "title": "Supplier 360 \u2014 concentration, asymmetry & sourcing"
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 13,
+            "width": 6,
+            "height": 7
+          }
+        }
+      ]
+    }
+  ],
+  "uiSettings": {
+    "theme": {
+      "widgetHeaderAlignment": "ALIGNMENT_UNSPECIFIED"
+    },
+    "applyModeEnabled": false
+  }
+}

@@ -1,0 +1,11 @@
+business_unit_id,business_unit_name,segment,country,region,local_currency,it_fte
+BU001,Retail Banking Belgium,Retail Banking,Belgium,Belgium,EUR,480
+BU002,Retail Banking Netherlands,Retail Banking,Netherlands,Netherlands,EUR,360
+BU003,Digital Bank (NL),Retail Banking,Netherlands,Netherlands,EUR,220
+BU004,SME & Corporate Banking,Corporate Banking,Belgium,Belgium,EUR,290
+BU005,Private Banking & Wealth (LU),Wealth Management,Luxembourg,Luxembourg,EUR,130
+BU006,Payments & Cards,Payments,Belgium,Belgium,EUR,210
+BU007,Markets & Treasury,Markets,Belgium,Belgium,EUR,150
+BU008,Leasing & Consumer Finance,Consumer Finance,Netherlands,Netherlands,EUR,95
+BU009,Group Operations & Technology,Group Functions,Belgium,Belgium,EUR,650
+BU010,"Group Risk, Compliance & Finance",Group Functions,Belgium,Belgium,EUR,170

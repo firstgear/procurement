@@ -1,0 +1,307 @@
+{
+  "_note": "Table + column documentation attached as Unity Catalog COMMENTs by the setup job. {TOTAL_LABEL} is replaced with '<company_name> (total)'.",
+  "gold_tables": [
+    "gold_spend_by_category",
+    "gold_spend_by_business_unit",
+    "gold_spend_by_supplier",
+    "gold_spend_by_application",
+    "gold_supplier_360",
+    "gold_contract_expiry_calendar",
+    "gold_risk_summary",
+    "gold_ai_value",
+    "gold_spend_monthly",
+    "gold_spend_forecast"
+  ],
+  "date_columns": {
+    "bronze_contracts": [
+      "start_date",
+      "end_date"
+    ],
+    "silver_contracts": [
+      "start_date",
+      "end_date"
+    ],
+    "bronze_spend_transactions": [
+      "transaction_date"
+    ],
+    "silver_spend": [
+      "transaction_date"
+    ],
+    "bronze_risk_assessments": [
+      "assessment_date"
+    ],
+    "silver_risk": [
+      "assessment_date"
+    ],
+    "bronze_ai_usage": [
+      "month"
+    ],
+    "gold_contract_expiry_calendar": [
+      "end_date"
+    ],
+    "gold_spend_monthly": [
+      "transaction_date"
+    ],
+    "gold_spend_forecast": [
+      "ds"
+    ]
+  },
+  "tables": {
+    "bronze_business_units": {
+      "comment": "Raw business-unit master of the group: the organisational units that own IT spend and contracts.",
+      "columns": {
+        "business_unit_id": "Surrogate key for the business unit.",
+        "business_unit_name": "Business unit name (e.g. 'Retail Banking Belgium', 'Payments & Cards').",
+        "segment": "Reporting segment (Retail Banking, Corporate Banking, Wealth Management, Payments, Markets, Consumer Finance, Group Functions).",
+        "region": "Country of the business unit: Belgium, Netherlands or Luxembourg.",
+        "local_currency": "Local reporting currency of the business unit.",
+        "it_fte": "Approximate IT full-time-equivalents in the unit."
+      }
+    },
+    "bronze_suppliers": {
+      "comment": "Raw IT supplier master. Vendors are real Gartner Magic Quadrant Leaders; all commercial attributes are synthetic.",
+      "columns": {
+        "supplier_id": "Surrogate key for the supplier.",
+        "supplier_name": "Supplier / vendor name.",
+        "primary_category": "Primary IT spend category (IT Applications, IT Services, IT Hosting, IT Security).",
+        "gartner_mq_leader": "Gartner Magic Quadrant in which the vendor was placed as a Leader (illustrative).",
+        "tier": "Sourcing tier: Strategic, Preferred, Tactical or Niche.",
+        "is_sole_source": "True when there is effectively no viable alternative supplier (monopoly risk).",
+        "market_alternatives": "Approximate number of viable alternative suppliers in the market.",
+        "esg_rating": "Responsible-procurement / ESG rating A (best) to E.",
+        "relationship_since": "Year the supplier relationship began."
+      }
+    },
+    "bronze_applications": {
+      "comment": "Raw IT application inventory; each application is owned by a business unit and served by a supplier.",
+      "columns": {
+        "application_id": "Surrogate key for the application.",
+        "application_name": "Application name.",
+        "business_unit_id": "Owning business unit (FK to bronze_business_units).",
+        "supplier_id": "Primary supplier for the application (FK to bronze_suppliers).",
+        "category": "IT spend category the application belongs to.",
+        "criticality": "Business criticality: Critical, High, Medium or Low.",
+        "hosting_model": "SaaS, Public cloud, Private cloud or On-premise.",
+        "contains_pii": "Whether the application processes personal data (GDPR relevance).",
+        "ai_enabled": "Whether the application uses AI / GenAI capabilities."
+      }
+    },
+    "bronze_contracts": {
+      "comment": "Raw IT supplier contracts with commercial terms, term dates, renewal chain and the responsible procurement owner.",
+      "columns": {
+        "contract_id": "Surrogate key for the contract.",
+        "supplier_id": "Supplier on the contract (FK to bronze_suppliers).",
+        "business_unit_id": "Business unit the contract serves (FK to bronze_business_units).",
+        "category": "IT spend category.",
+        "contract_type": "Commercial type (SaaS subscription, Managed service, Software license, etc.).",
+        "start_date": "Contract start date.",
+        "end_date": "Contract end / expiry date.",
+        "acv_eur": "Annual contract value in EUR.",
+        "tcv_eur": "Total contract value in EUR over the full term.",
+        "currency": "Original contract currency.",
+        "payment_terms_days": "Payment terms in days (Net 30/60/90/120) -- relevant to customer-of-choice.",
+        "auto_renew": "Whether the contract auto-renews if not actively cancelled.",
+        "notice_period_days": "Notice period required to terminate, in days.",
+        "status": "Active, In renewal or Expired relative to the as-of date (2026-06-01).",
+        "procurement_owner": "Procurement professional accountable for the contract.",
+        "sole_source": "Whether the supplier is sole-source for this contract.",
+        "renewal_of": "Contract id this contract renews (null for an original contract) -- use to analyse renewal price uplift."
+      }
+    },
+    "bronze_spend_transactions": {
+      "comment": "Raw invoice/PO-level IT spend transactions, monthly cadence 2022-2026, linked to contract, supplier, business unit and (where applicable) application.",
+      "columns": {
+        "transaction_id": "Surrogate key for the spend transaction.",
+        "transaction_date": "Month of the spend (first day of month).",
+        "contract_id": "Contract the spend is booked against (FK to bronze_contracts).",
+        "supplier_id": "Supplier (FK to bronze_suppliers).",
+        "business_unit_id": "Business unit (FK to bronze_business_units).",
+        "application_id": "Application the spend relates to (FK to bronze_applications); null for pure services.",
+        "category": "IT spend category.",
+        "cost_type": "Nature of cost (Subscription, License, Usage, Professional services, Support, Hosting).",
+        "currency": "Original transaction currency.",
+        "amount_original": "Amount in the original currency.",
+        "amount_eur": "Amount converted to EUR."
+      }
+    },
+    "bronze_risk_assessments": {
+      "comment": "Raw supplier/contract risk assessments across cyber, ICT third-party (DORA), privacy, financial, concentration, ESG and continuity domains.",
+      "columns": {
+        "assessment_id": "Surrogate key for the assessment.",
+        "supplier_id": "Assessed supplier (FK to bronze_suppliers).",
+        "risk_domain": "Risk domain assessed.",
+        "risk_score": "Risk score 1 (low) to 5 (critical).",
+        "risk_rating": "Risk rating label derived from the score.",
+        "status": "Open, In review, Mitigated or Accepted.",
+        "regulatory_framework": "Regulatory framework in scope (DORA, EBA Outsourcing Guidelines, NIS2, GDPR, EU AI Act, ISO 27001).",
+        "reviewer": "Assessor.",
+        "days_to_complete": "Elapsed days to complete the assessment (contracting time-to-value)."
+      }
+    },
+    "bronze_ai_usage": {
+      "comment": "Raw AI / GenAI usage and tokenomics per AI-enabled application: tokens, token cost and estimated business value by month.",
+      "columns": {
+        "usage_id": "Surrogate key.",
+        "month": "Usage month.",
+        "application_id": "AI-enabled application (FK to bronze_applications).",
+        "supplier_id": "AI platform / model provider (FK to bronze_suppliers).",
+        "use_case": "AI use case (e.g. KYC / AML screening, Credit decisioning copilot).",
+        "model_family": "Model family used.",
+        "tokens_consumed": "Tokens consumed in the month.",
+        "token_cost_eur": "Token cost in EUR.",
+        "estimated_value_eur": "Estimated business value delivered in EUR (efficiency gains).",
+        "adoption_stage": "Pilot, Scaling or Production."
+      }
+    },
+    "bronze_contract_applications": {
+      "comment": "Bridge table linking contracts to the applications they cover (many-to-many).",
+      "columns": {
+        "contract_id": "Contract (FK to bronze_contracts).",
+        "application_id": "Application covered by the contract (FK to bronze_applications)."
+      }
+    },
+    "silver_contracts": {
+      "comment": "Cleaned, conformed contracts enriched with supplier and business-unit attributes and derived expiry fields.",
+      "columns": {
+        "days_to_expiry": "Days from the as-of date (2026-06-01) to contract end (negative = already expired).",
+        "expiring_within_180d": "True when the contract expires within 180 days of the as-of date.",
+        "acv_eur": "Annual contract value in EUR.",
+        "procurement_owner": "Accountable procurement professional.",
+        "renewal_of": "Contract id this contract renews (null for an original contract)."
+      }
+    },
+    "silver_spend": {
+      "comment": "Cleaned, EUR-normalised spend transactions joined to supplier, business unit and application dimensions; ready for aggregation.",
+      "columns": {
+        "amount_eur": "Spend amount in EUR.",
+        "application_name": "Application name (null for pure services spend).",
+        "year": "Calendar year of the transaction.",
+        "month_num": "Calendar month number of the transaction."
+      }
+    },
+    "silver_suppliers": {
+      "comment": "Supplier dimension enriched with spend, risk and contract rollups plus a customer-of-choice score.",
+      "columns": {
+        "total_spend_eur": "Total historical spend with the supplier in EUR.",
+        "spend_share_pct": "Supplier's share of total IT spend (%).",
+        "contract_count": "Number of contracts with the supplier.",
+        "avg_payment_terms": "Average payment terms across the supplier's contracts (days).",
+        "avg_risk_score": "Average risk score across the supplier's assessments.",
+        "open_risks": "Count of open / in-review risk assessments.",
+        "customer_of_choice_score": "0-100 proxy for how attractive the company is as a customer (faster pay + ESG + strategic)."
+      }
+    },
+    "silver_applications": {
+      "comment": "Application dimension enriched with supplier, business unit and total application spend.",
+      "columns": {
+        "app_spend_eur": "Total historical spend attributable to the application in EUR."
+      }
+    },
+    "silver_risk": {
+      "comment": "Risk assessments enriched with supplier attributes including sole-source status.",
+      "columns": {
+        "is_sole_source": "Whether the assessed supplier is sole-source."
+      }
+    },
+    "gold_spend_by_category": {
+      "comment": "Annual IT spend by category -- the four priority categories over time.",
+      "columns": {
+        "category": "IT spend category.",
+        "year": "Calendar year.",
+        "spend_eur": "Total spend in EUR.",
+        "transactions": "Number of spend transactions."
+      }
+    },
+    "gold_spend_by_business_unit": {
+      "comment": "Annual IT spend by business unit and segment -- spend per unit, a key management reporting need.",
+      "columns": {
+        "business_unit_name": "Business unit.",
+        "spend_eur": "Total spend in EUR.",
+        "year": "Calendar year."
+      }
+    },
+    "gold_spend_by_supplier": {
+      "comment": "Annual IT spend by supplier and tier, ranked by spend.",
+      "columns": {
+        "supplier_name": "Supplier.",
+        "spend_eur": "Total spend in EUR.",
+        "year": "Calendar year."
+      }
+    },
+    "gold_spend_by_application": {
+      "comment": "Total IT spend per application -- directly answers 'spend per application, not just per supplier'.",
+      "columns": {
+        "application_name": "Application.",
+        "business_unit_name": "Owning business unit.",
+        "category": "IT spend category.",
+        "criticality": "Business criticality.",
+        "spend_eur": "Total spend in EUR attributable to the application."
+      }
+    },
+    "gold_supplier_360": {
+      "comment": "Supplier 360: spend, concentration, risk, customer-of-choice and an asymmetry classification (supplier-dominant / buyer-dominant / balanced) for relationship strategy.",
+      "columns": {
+        "spend_share_pct": "Share of total IT spend (%) -- concentration indicator.",
+        "is_sole_source": "Whether the supplier is sole-source (monopoly risk).",
+        "gartner_mq_leader": "Gartner Magic Quadrant in which the vendor was placed as a Leader (illustrative).",
+        "customer_of_choice_score": "0-100 proxy for the company's attractiveness as a customer.",
+        "asymmetry_flag": "Relationship power balance: Supplier-dominant, Buyer-dominant or Balanced.",
+        "open_risks": "Open / in-review risk assessments."
+      }
+    },
+    "gold_contract_expiry_calendar": {
+      "comment": "Contract expiry calendar for renewal planning: end dates, days-to-expiry, ACV and owner.",
+      "columns": {
+        "end_date": "Contract expiry date.",
+        "days_to_expiry": "Days from the as-of date (2026-06-01) to expiry.",
+        "expiring_within_180d": "Flag: expires within 180 days.",
+        "procurement_owner": "Accountable procurement owner.",
+        "sole_source": "Whether the supplier is sole-source (renewal leverage).",
+        "renewal_of": "Contract id of the predecessor contract this one renews (null if original). Self-join on contract_id to compute renewal price uplift (acv_eur vs predecessor acv_eur)."
+      }
+    },
+    "gold_risk_summary": {
+      "comment": "Risk assessment summary by domain and rating, with counts of suppliers and open items.",
+      "columns": {
+        "risk_domain": "Risk domain.",
+        "risk_rating": "Risk rating.",
+        "assessments": "Number of assessments.",
+        "suppliers": "Distinct suppliers assessed.",
+        "open_items": "Open / in-review assessments."
+      }
+    },
+    "gold_ai_value": {
+      "comment": "AI / GenAI tokenomics: token cost vs estimated business value and ROI multiple by use case and adoption stage -- proven AI value vs investment.",
+      "columns": {
+        "use_case": "AI use case.",
+        "adoption_stage": "Pilot, Scaling or Production.",
+        "tokens": "Total tokens consumed.",
+        "token_cost_eur": "Total token cost in EUR.",
+        "estimated_value_eur": "Estimated business value in EUR.",
+        "roi_multiple": "Estimated value divided by token cost."
+      }
+    },
+    "gold_spend_monthly": {
+      "comment": "Monthly IT spend by category and business unit -- the input series for the Prophet forecast.",
+      "columns": {
+        "transaction_date": "Month.",
+        "category": "IT spend category.",
+        "business_unit_name": "Business unit.",
+        "spend_eur": "Total spend in EUR for the month."
+      }
+    },
+    "gold_spend_forecast": {
+      "comment": "Prophet cost forecast: fitted history + 18-month forward forecast with 80% interval, per total / category / business unit. Addresses manual workload/spend forecasting.",
+      "columns": {
+        "group_type": "Grain of the series: total, category or business_unit.",
+        "group_value": "Series label (e.g. 'IT Hosting', 'Payments & Cards', '{TOTAL_LABEL}').",
+        "ds": "Month.",
+        "y": "Actual spend in EUR (null for future months).",
+        "yhat": "Forecast spend in EUR.",
+        "yhat_lower": "Lower bound of the 80% interval.",
+        "yhat_upper": "Upper bound of the 80% interval.",
+        "is_forecast": "True for forecast (future) rows, false for fitted history."
+      }
+    }
+  }
+}

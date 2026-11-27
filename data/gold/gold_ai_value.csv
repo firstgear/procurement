@@ -1,0 +1,28 @@
+use_case,adoption_stage,tokens,token_cost_eur,estimated_value_eur,roi_multiple
+Contract analysis,Production,2684533739,15953.99,61978.05,3.88
+KYC / AML screening,Production,2698954195,15799.5,58594.65,3.71
+Code generation,Production,2372604114,14312.94,53284.9,3.72
+Customer service assistant,Production,2237445252,12656.82,49755.69,3.93
+Credit decisioning copilot,Production,2205715592,13354.88,47310.33,3.54
+Payment fraud detection,Production,1956016721,11985.09,44891.72,3.75
+Spend analytics,Production,1773773520,11412.29,40982.31,3.59
+Document intelligence,Production,1913656518,10907.95,40979.01,3.76
+Complaint triage,Production,1541823380,9223.53,34273.44,3.72
+Contract analysis,Scaling,176879240,1010.83,4317.25,4.27
+Code generation,Scaling,175617686,1134.89,4099.5,3.61
+KYC / AML screening,Scaling,180631865,1096.58,3994.49,3.64
+Customer service assistant,Scaling,130875868,913.98,3802.64,4.16
+Spend analytics,Scaling,132080846,866.76,3172.9,3.66
+Document intelligence,Scaling,132117198,747.09,2956.57,3.96
+Payment fraud detection,Scaling,145880131,782.71,2892.46,3.7
+Credit decisioning copilot,Scaling,103100163,627.96,2384.19,3.8
+Complaint triage,Scaling,87212573,493.02,1971.14,4.0
+Contract analysis,Pilot,30268165,181.96,610.96,3.36
+KYC / AML screening,Pilot,28516930,176.67,599.52,3.39
+Code generation,Pilot,26437251,149.39,536.13,3.59
+Payment fraud detection,Pilot,23600076,129.79,517.79,3.99
+Document intelligence,Pilot,22047890,121.54,441.68,3.63
+Spend analytics,Pilot,20046455,116.93,433.74,3.71
+Credit decisioning copilot,Pilot,17496746,106.23,428.13,4.03
+Customer service assistant,Pilot,20291106,118.76,420.07,3.54
+Complaint triage,Pilot,14968811,75.42,309.92,4.11

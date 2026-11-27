@@ -1,0 +1,33 @@
+resources:
+  jobs:
+    setup_tables:
+      name: "[${var.app_name}] setup tables + Genie"
+      description: >-
+        Loads the committed synthetic medallion CSVs into Unity Catalog Delta tables, attaches
+        table/column comments (Genie + AI/BI semantics), creates/updates the Genie space and
+        grants the app's service principal access. Runs on serverless.
+      parameters:
+        - name: catalog
+          default: ${var.catalog}
+        - name: schema
+          default: ${resources.schemas.procurement.name}
+        - name: bundle_root
+          default: ${workspace.file_path}
+        - name: company_name
+          default: ${var.company_name}
+        - name: grant_principal
+          default: ${resources.apps.procurement_app.service_principal_client_id}
+      tasks:
+        - task_key: load_tables
+          notebook_task:
+            notebook_path: ../src/notebooks/01_load_tables.py
+            base_parameters:
+              volume: ${resources.volumes.landing.name}
+        - task_key: setup_genie
+          depends_on:
+            - task_key: load_tables
+          notebook_task:
+            notebook_path: ../src/notebooks/02_setup_genie.py
+            base_parameters:
+              warehouse_id: ${var.warehouse_id}
+              parent_path: ${workspace.root_path}

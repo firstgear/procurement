@@ -1,0 +1,1999 @@
+transaction_date,category,business_unit_name,spend_eur
+2022-01-01,IT Security,Digital Bank (NL),251069.76
+2022-01-01,IT Security,Markets & Treasury,94919.83
+2022-01-01,IT Services,Digital Bank (NL),441709.13
+2022-01-01,IT Services,Markets & Treasury,673862.33
+2022-01-01,IT Applications,Payments & Cards,413601.47
+2022-01-01,IT Applications,Private Banking & Wealth (LU),82288.17
+2022-01-01,IT Hosting,Payments & Cards,1138857.32
+2022-01-01,IT Security,"Group Risk, Compliance & Finance",121680.06
+2022-01-01,IT Services,Leasing & Consumer Finance,455462.74
+2022-01-01,IT Hosting,Markets & Treasury,708007.08
+2022-01-01,IT Security,Retail Banking Netherlands,216807.51
+2022-01-01,IT Security,SME & Corporate Banking,36104.54
+2022-01-01,IT Applications,Markets & Treasury,1155181.26
+2022-01-01,IT Hosting,Retail Banking Netherlands,99162.52
+2022-01-01,IT Security,Group Operations & Technology,354162.48
+2022-01-01,IT Hosting,Leasing & Consumer Finance,432022.49
+2022-01-01,IT Applications,Group Operations & Technology,1102296.84
+2022-01-01,IT Applications,"Group Risk, Compliance & Finance",681370.47
+2022-01-01,IT Hosting,SME & Corporate Banking,328101.47
+2022-01-01,IT Services,Payments & Cards,217218.17
+2022-01-01,IT Services,Retail Banking Belgium,599543.28
+2022-01-01,IT Services,"Group Risk, Compliance & Finance",230688.58
+2022-01-01,IT Applications,Digital Bank (NL),843613.91
+2022-01-01,IT Applications,Retail Banking Netherlands,87670.15
+2022-01-01,IT Services,Private Banking & Wealth (LU),168023.12
+2022-01-01,IT Hosting,Private Banking & Wealth (LU),260438.37
+2022-01-01,IT Hosting,Retail Banking Belgium,737149.61
+2022-01-01,IT Security,Payments & Cards,114606.74
+2022-01-01,IT Hosting,Digital Bank (NL),663522.27
+2022-01-01,IT Applications,Retail Banking Belgium,619580.78
+2022-01-01,IT Hosting,Group Operations & Technology,681290.28
+2022-01-01,IT Applications,Leasing & Consumer Finance,567111.55
+2022-01-01,IT Services,Group Operations & Technology,1856867.97
+2022-01-01,IT Hosting,"Group Risk, Compliance & Finance",182193.52
+2022-01-01,IT Security,Retail Banking Belgium,202261.86
+2022-01-01,IT Security,Private Banking & Wealth (LU),152567.41
+2022-01-01,IT Applications,SME & Corporate Banking,1149928.01
+2022-02-01,IT Hosting,Leasing & Consumer Finance,404606.81
+2022-02-01,IT Hosting,Payments & Cards,1151487.83
+2022-02-01,IT Hosting,Retail Banking Belgium,779533.93
+2022-02-01,IT Applications,Group Operations & Technology,1183262.87
+2022-02-01,IT Security,SME & Corporate Banking,41445.93
+2022-02-01,IT Hosting,Markets & Treasury,689455.73
+2022-02-01,IT Applications,SME & Corporate Banking,1008928.43
+2022-02-01,IT Services,Digital Bank (NL),431078.58
+2022-02-01,IT Applications,Leasing & Consumer Finance,575322.3
+2022-02-01,IT Services,Payments & Cards,203267.14
+2022-02-01,IT Services,Retail Banking Belgium,669124.47
+2022-02-01,IT Applications,Retail Banking Belgium,646935.13
+2022-02-01,IT Security,"Group Risk, Compliance & Finance",118211.5
+2022-02-01,IT Security,Retail Banking Netherlands,211000.2
+2022-02-01,IT Hosting,Retail Banking Netherlands,100718.91
+2022-02-01,IT Security,Payments & Cards,112683.25
+2022-02-01,IT Applications,Digital Bank (NL),885028.4
+2022-02-01,IT Applications,Private Banking & Wealth (LU),79866.38
+2022-02-01,IT Security,Private Banking & Wealth (LU),156345.62
+2022-02-01,IT Services,Leasing & Consumer Finance,473769.45
+2022-02-01,IT Services,Group Operations & Technology,1995062.39
+2022-02-01,IT Services,"Group Risk, Compliance & Finance",235199.34
+2022-02-01,IT Hosting,SME & Corporate Banking,326825.32
+2022-02-01,IT Hosting,Group Operations & Technology,810566.11
+2022-02-01,IT Hosting,"Group Risk, Compliance & Finance",201714.04
+2022-02-01,IT Services,Markets & Treasury,717140.38
+2022-02-01,IT Hosting,Digital Bank (NL),766673.75
+2022-02-01,IT Applications,Markets & Treasury,1177336.83
+2022-02-01,IT Security,Markets & Treasury,128604.38
+2022-02-01,IT Security,Digital Bank (NL),257252.06
+2022-02-01,IT Applications,Payments & Cards,436986.24
+2022-02-01,IT Security,Group Operations & Technology,357160.09
+2022-02-01,IT Applications,"Group Risk, Compliance & Finance",718227.4
+2022-02-01,IT Security,Retail Banking Belgium,222171.35
+2022-02-01,IT Applications,Retail Banking Netherlands,91165.95
+2022-02-01,IT Hosting,Private Banking & Wealth (LU),263956.15
+2022-02-01,IT Services,Private Banking & Wealth (LU),173647.22
+2022-03-01,IT Security,Retail Banking Belgium,222864.55
+2022-03-01,IT Services,Digital Bank (NL),479577.53
+2022-03-01,IT Hosting,SME & Corporate Banking,373112.63
+2022-03-01,IT Security,SME & Corporate Banking,37144.97
+2022-03-01,IT Security,Digital Bank (NL),257129.64
+2022-03-01,IT Hosting,Digital Bank (NL),630752.31
+2022-03-01,IT Security,Markets & Treasury,122504.4
+2022-03-01,IT Hosting,Group Operations & Technology,714129.88
+2022-03-01,IT Services,Leasing & Consumer Finance,451925.0
+2022-03-01,IT Applications,Markets & Treasury,1181182.07
+2022-03-01,IT Security,"Group Risk, Compliance & Finance",127028.6
+2022-03-01,IT Applications,Payments & Cards,447319.78
+2022-03-01,IT Applications,Retail Banking Netherlands,218378.93
+2022-03-01,IT Hosting,Markets & Treasury,772395.06
+2022-03-01,IT Security,Private Banking & Wealth (LU),157122.4
+2022-03-01,IT Services,"Group Risk, Compliance & Finance",239992.9
+2022-03-01,IT Services,Group Operations & Technology,2045667.54
+2022-03-01,IT Services,Markets & Treasury,722767.32
+2022-03-01,IT Applications,SME & Corporate Banking,1077573.19
+2022-03-01,IT Applications,Group Operations & Technology,1118666.02
+2022-03-01,IT Applications,Leasing & Consumer Finance,590622.9
+2022-03-01,IT Applications,"Group Risk, Compliance & Finance",767333.46
+2022-03-01,IT Services,Payments & Cards,218772.14
+2022-03-01,IT Security,Payments & Cards,118855.3
+2022-03-01,IT Security,Group Operations & Technology,351697.61
+2022-03-01,IT Applications,Private Banking & Wealth (LU),89134.91
+2022-03-01,IT Applications,Retail Banking Belgium,616155.75
+2022-03-01,IT Services,Private Banking & Wealth (LU),183777.86
+2022-03-01,IT Security,Retail Banking Netherlands,228735.2
+2022-03-01,IT Hosting,Leasing & Consumer Finance,424350.33
+2022-03-01,IT Hosting,Payments & Cards,1116991.38
+2022-03-01,IT Applications,Digital Bank (NL),855337.44
+2022-03-01,IT Hosting,Private Banking & Wealth (LU),307575.5
+2022-03-01,IT Hosting,Retail Banking Netherlands,108666.48
+2022-03-01,IT Hosting,Retail Banking Belgium,860009.64
+2022-03-01,IT Services,Retail Banking Belgium,673925.82
+2022-03-01,IT Hosting,"Group Risk, Compliance & Finance",192044.3
+2022-04-01,IT Security,Retail Banking Belgium,233109.42
+2022-04-01,IT Services,"Group Risk, Compliance & Finance",219053.39
+2022-04-01,IT Security,SME & Corporate Banking,42306.91
+2022-04-01,IT Hosting,Payments & Cards,1283238.67
+2022-04-01,IT Security,"Group Risk, Compliance & Finance",135191.77
+2022-04-01,IT Applications,Private Banking & Wealth (LU),110257.45
+2022-04-01,IT Services,Private Banking & Wealth (LU),189762.11
+2022-04-01,IT Hosting,SME & Corporate Banking,332868.36
+2022-04-01,IT Services,Markets & Treasury,703684.44
+2022-04-01,IT Hosting,"Group Risk, Compliance & Finance",187306.25
+2022-04-01,IT Security,Markets & Treasury,110463.17
+2022-04-01,IT Services,Digital Bank (NL),489554.56
+2022-04-01,IT Applications,Retail Banking Netherlands,229008.83
+2022-04-01,IT Services,Leasing & Consumer Finance,455540.94
+2022-04-01,IT Hosting,Retail Banking Netherlands,107013.61
+2022-04-01,IT Applications,Digital Bank (NL),866913.56
+2022-04-01,IT Hosting,Group Operations & Technology,750045.9
+2022-04-01,IT Hosting,Retail Banking Belgium,825472.15
+2022-04-01,IT Applications,Markets & Treasury,1171080.63
+2022-04-01,IT Hosting,Markets & Treasury,756651.37
+2022-04-01,IT Services,Group Operations & Technology,2007887.44
+2022-04-01,IT Services,Payments & Cards,218921.43
+2022-04-01,IT Security,Digital Bank (NL),264119.42
+2022-04-01,IT Applications,Leasing & Consumer Finance,546661.31
+2022-04-01,IT Security,Private Banking & Wealth (LU),172794.01
+2022-04-01,IT Security,Group Operations & Technology,358089.3
+2022-04-01,IT Applications,Payments & Cards,441171.57
+2022-04-01,IT Applications,SME & Corporate Banking,1000118.85
+2022-04-01,IT Applications,Retail Banking Belgium,705999.58
+2022-04-01,IT Security,Retail Banking Netherlands,236439.85
+2022-04-01,IT Applications,"Group Risk, Compliance & Finance",786798.62
+2022-04-01,IT Hosting,Private Banking & Wealth (LU),282277.53
+2022-04-01,IT Hosting,Digital Bank (NL),717308.66
+2022-04-01,IT Hosting,Leasing & Consumer Finance,432540.54
+2022-04-01,IT Services,Retail Banking Belgium,675546.62
+2022-04-01,IT Security,Payments & Cards,114253.51
+2022-04-01,IT Applications,Group Operations & Technology,1203353.17
+2022-05-01,IT Services,Leasing & Consumer Finance,440909.66
+2022-05-01,IT Hosting,Retail Banking Belgium,738319.89
+2022-05-01,IT Hosting,Digital Bank (NL),699731.34
+2022-05-01,IT Applications,Leasing & Consumer Finance,589187.93
+2022-05-01,IT Applications,Markets & Treasury,1151856.77
+2022-05-01,IT Applications,Digital Bank (NL),896931.58
+2022-05-01,IT Security,Retail Banking Netherlands,226981.84
+2022-05-01,IT Security,Digital Bank (NL),243215.25
+2022-05-01,IT Hosting,SME & Corporate Banking,336246.48
+2022-05-01,IT Hosting,Payments & Cards,1175693.46
+2022-05-01,IT Security,Private Banking & Wealth (LU),141566.35
+2022-05-01,IT Security,"Group Risk, Compliance & Finance",127276.76
+2022-05-01,IT Applications,SME & Corporate Banking,993232.76
+2022-05-01,IT Services,Markets & Treasury,853666.82
+2022-05-01,IT Applications,Payments & Cards,410706.61
+2022-05-01,IT Security,Payments & Cards,110903.89
+2022-05-01,IT Hosting,Leasing & Consumer Finance,410047.94
+2022-05-01,IT Applications,"Group Risk, Compliance & Finance",637266.87
+2022-05-01,IT Security,Group Operations & Technology,326046.73
+2022-05-01,IT Security,Markets & Treasury,130295.39
+2022-05-01,IT Security,SME & Corporate Banking,40646.47
+2022-05-01,IT Services,"Group Risk, Compliance & Finance",246451.36
+2022-05-01,IT Applications,Retail Banking Belgium,674114.49
+2022-05-01,IT Services,Retail Banking Belgium,673528.68
+2022-05-01,IT Hosting,Markets & Treasury,703771.65
+2022-05-01,IT Applications,Group Operations & Technology,1193398.14
+2022-05-01,IT Services,Payments & Cards,222403.52
+2022-05-01,IT Hosting,"Group Risk, Compliance & Finance",188271.36
+2022-05-01,IT Applications,Private Banking & Wealth (LU),100311.85
+2022-05-01,IT Applications,Retail Banking Netherlands,212270.68
+2022-05-01,IT Hosting,Group Operations & Technology,743342.58
+2022-05-01,IT Services,Digital Bank (NL),467265.19
+2022-05-01,IT Hosting,Private Banking & Wealth (LU),297638.3
+2022-05-01,IT Services,Private Banking & Wealth (LU),166780.95
+2022-05-01,IT Services,Group Operations & Technology,2046433.69
+2022-05-01,IT Hosting,Retail Banking Netherlands,91353.49
+2022-05-01,IT Security,Retail Banking Belgium,218455.43
+2022-06-01,IT Hosting,Payments & Cards,1220482.31
+2022-06-01,IT Security,"Group Risk, Compliance & Finance",121867.32
+2022-06-01,IT Applications,Retail Banking Netherlands,198499.6
+2022-06-01,IT Security,Markets & Treasury,115614.66
+2022-06-01,IT Applications,Payments & Cards,388867.86
+2022-06-01,IT Security,Group Operations & Technology,350137.61
+2022-06-01,IT Applications,Markets & Treasury,1186528.53
+2022-06-01,IT Applications,Digital Bank (NL),829050.08
+2022-06-01,IT Hosting,Retail Banking Netherlands,96938.6
+2022-06-01,IT Applications,Group Operations & Technology,1044575.86
+2022-06-01,IT Hosting,Private Banking & Wealth (LU),268032.75
+2022-06-01,IT Security,Payments & Cards,102852.42
+2022-06-01,IT Applications,Leasing & Consumer Finance,621294.88
+2022-06-01,IT Hosting,Digital Bank (NL),654800.07
+2022-06-01,IT Security,Private Banking & Wealth (LU),146441.88
+2022-06-01,IT Security,SME & Corporate Banking,38776.37
+2022-06-01,IT Hosting,Retail Banking Belgium,741335.31
+2022-06-01,IT Applications,SME & Corporate Banking,976000.62
+2022-06-01,IT Applications,"Group Risk, Compliance & Finance",639339.43
+2022-06-01,IT Security,Retail Banking Belgium,197966.38
+2022-06-01,IT Services,"Group Risk, Compliance & Finance",206329.48
+2022-06-01,IT Hosting,"Group Risk, Compliance & Finance",167345.71
+2022-06-01,IT Applications,Private Banking & Wealth (LU),96643.0
+2022-06-01,IT Services,Private Banking & Wealth (LU),162315.13
+2022-06-01,IT Hosting,Group Operations & Technology,739390.4
+2022-06-01,IT Services,Leasing & Consumer Finance,421272.27
+2022-06-01,IT Applications,Retail Banking Belgium,643864.62
+2022-06-01,IT Services,Payments & Cards,203917.73
+2022-06-01,IT Security,Retail Banking Netherlands,230549.13
+2022-06-01,IT Hosting,Leasing & Consumer Finance,392215.72
+2022-06-01,IT Services,Markets & Treasury,838042.0
+2022-06-01,IT Services,Digital Bank (NL),476241.44
+2022-06-01,IT Security,Digital Bank (NL),244556.68
+2022-06-01,IT Hosting,SME & Corporate Banking,343583.35
+2022-06-01,IT Hosting,Markets & Treasury,707453.46
+2022-06-01,IT Services,Retail Banking Belgium,507674.51
+2022-06-01,IT Services,Group Operations & Technology,1939681.92
+2022-07-01,IT Applications,Group Operations & Technology,1020591.64
+2022-07-01,IT Hosting,SME & Corporate Banking,303530.15
+2022-07-01,IT Security,"Group Risk, Compliance & Finance",111933.13
+2022-07-01,IT Services,Group Operations & Technology,1739631.56
+2022-07-01,IT Applications,Payments & Cards,380702.42
+2022-07-01,IT Security,SME & Corporate Banking,39670.05
+2022-07-01,IT Applications,Digital Bank (NL),780126.56
+2022-07-01,IT Services,Leasing & Consumer Finance,627442.9
+2022-07-01,IT Applications,"Group Risk, Compliance & Finance",598529.94
+2022-07-01,IT Services,"Group Risk, Compliance & Finance",196019.86
+2022-07-01,IT Services,Payments & Cards,201396.31
+2022-07-01,IT Services,Digital Bank (NL),409795.71
+2022-07-01,IT Hosting,Digital Bank (NL),731635.16
+2022-07-01,IT Security,Retail Banking Belgium,208087.01
+2022-07-01,IT Services,Private Banking & Wealth (LU),178468.46
+2022-07-01,IT Security,Group Operations & Technology,323432.01
+2022-07-01,IT Hosting,Group Operations & Technology,652921.67
+2022-07-01,IT Services,Markets & Treasury,731456.32
+2022-07-01,IT Applications,Retail Banking Belgium,602075.51
+2022-07-01,IT Services,Retail Banking Belgium,548883.72
+2022-07-01,IT Applications,SME & Corporate Banking,917098.17
+2022-07-01,IT Hosting,Markets & Treasury,599819.68
+2022-07-01,IT Hosting,"Group Risk, Compliance & Finance",174046.66
+2022-07-01,IT Security,Retail Banking Netherlands,205121.9
+2022-07-01,IT Hosting,Retail Banking Belgium,763530.34
+2022-07-01,IT Hosting,Leasing & Consumer Finance,385170.73
+2022-07-01,IT Security,Private Banking & Wealth (LU),141209.29
+2022-07-01,IT Applications,Private Banking & Wealth (LU),99317.7
+2022-07-01,IT Applications,Markets & Treasury,1114450.12
+2022-07-01,IT Security,Payments & Cards,99279.7
+2022-07-01,IT Hosting,Retail Banking Netherlands,91306.6
+2022-07-01,IT Applications,Retail Banking Netherlands,189051.09
+2022-07-01,IT Applications,Leasing & Consumer Finance,560460.62
+2022-07-01,IT Security,Markets & Treasury,104760.9
+2022-07-01,IT Hosting,Payments & Cards,1097798.92
+2022-07-01,IT Hosting,Private Banking & Wealth (LU),270759.74
+2022-07-01,IT Security,Digital Bank (NL),263377.52
+2022-08-01,IT Services,Payments & Cards,186399.5
+2022-08-01,IT Hosting,Leasing & Consumer Finance,379844.34
+2022-08-01,IT Security,SME & Corporate Banking,38930.55
+2022-08-01,IT Hosting,Markets & Treasury,618964.64
+2022-08-01,IT Security,Markets & Treasury,97351.07
+2022-08-01,IT Security,Private Banking & Wealth (LU),148128.65
+2022-08-01,IT Services,"Group Risk, Compliance & Finance",181306.23
+2022-08-01,IT Services,Private Banking & Wealth (LU),174939.98
+2022-08-01,IT Hosting,Retail Banking Netherlands,92566.56
+2022-08-01,IT Hosting,Payments & Cards,1058360.22
+2022-08-01,IT Hosting,SME & Corporate Banking,304336.87
+2022-08-01,IT Hosting,Private Banking & Wealth (LU),244884.49
+2022-08-01,IT Applications,Retail Banking Belgium,561080.94
+2022-08-01,IT Applications,Markets & Treasury,1036313.9
+2022-08-01,IT Security,Digital Bank (NL),232872.34
+2022-08-01,IT Applications,Private Banking & Wealth (LU),89724.79
+2022-08-01,IT Hosting,Retail Banking Belgium,683490.12
+2022-08-01,IT Services,Digital Bank (NL),434987.58
+2022-08-01,IT Services,Leasing & Consumer Finance,563600.53
+2022-08-01,IT Applications,SME & Corporate Banking,867559.6
+2022-08-01,IT Security,"Group Risk, Compliance & Finance",113464.97
+2022-08-01,IT Services,Retail Banking Belgium,553159.84
+2022-08-01,IT Security,Payments & Cards,98458.83
+2022-08-01,IT Security,Retail Banking Netherlands,198889.15
+2022-08-01,IT Hosting,"Group Risk, Compliance & Finance",166557.47
+2022-08-01,IT Applications,Digital Bank (NL),786003.81
+2022-08-01,IT Applications,"Group Risk, Compliance & Finance",615384.12
+2022-08-01,IT Hosting,Group Operations & Technology,622798.77
+2022-08-01,IT Applications,Group Operations & Technology,1045993.22
+2022-08-01,IT Security,Retail Banking Belgium,205619.26
+2022-08-01,IT Hosting,Digital Bank (NL),570137.3
+2022-08-01,IT Applications,Payments & Cards,404230.83
+2022-08-01,IT Applications,Retail Banking Netherlands,191642.34
+2022-08-01,IT Applications,Leasing & Consumer Finance,563922.11
+2022-08-01,IT Services,Group Operations & Technology,1601114.86
+2022-08-01,IT Services,Markets & Treasury,752565.65
+2022-08-01,IT Security,Group Operations & Technology,323970.34
+2022-09-01,IT Security,Digital Bank (NL),239440.97
+2022-09-01,IT Security,"Group Risk, Compliance & Finance",115032.61
+2022-09-01,IT Applications,Retail Banking Netherlands,202958.97
+2022-09-01,IT Hosting,Private Banking & Wealth (LU),238729.21
+2022-09-01,IT Hosting,Retail Banking Netherlands,90047.45
+2022-09-01,IT Security,Payments & Cards,101248.13
+2022-09-01,IT Services,Digital Bank (NL),395378.17
+2022-09-01,IT Applications,Leasing & Consumer Finance,528523.14
+2022-09-01,IT Hosting,"Group Risk, Compliance & Finance",160924.87
+2022-09-01,IT Hosting,SME & Corporate Banking,301444.81
+2022-09-01,IT Hosting,Payments & Cards,1048395.43
+2022-09-01,IT Security,Markets & Treasury,107556.39
+2022-09-01,IT Services,Retail Banking Belgium,502541.7
+2022-09-01,IT Applications,Group Operations & Technology,1035032.38
+2022-09-01,IT Services,Leasing & Consumer Finance,568826.31
+2022-09-01,IT Services,Payments & Cards,197169.26
+2022-09-01,IT Applications,SME & Corporate Banking,877879.34
+2022-09-01,IT Applications,Payments & Cards,352398.13
+2022-09-01,IT Applications,Markets & Treasury,1043524.8
+2022-09-01,IT Services,Group Operations & Technology,1226098.95
+2022-09-01,IT Security,Private Banking & Wealth (LU),130043.64
+2022-09-01,IT Applications,Private Banking & Wealth (LU),89116.19
+2022-09-01,IT Hosting,Leasing & Consumer Finance,400652.69
+2022-09-01,IT Applications,Retail Banking Belgium,575645.89
+2022-09-01,IT Services,Private Banking & Wealth (LU),160437.95
+2022-09-01,IT Hosting,Retail Banking Belgium,691436.07
+2022-09-01,IT Applications,Digital Bank (NL),756541.61
+2022-09-01,IT Services,Markets & Treasury,738713.5
+2022-09-01,IT Security,Group Operations & Technology,316799.21
+2022-09-01,IT Hosting,Markets & Treasury,602874.0
+2022-09-01,IT Security,Retail Banking Netherlands,195086.2
+2022-09-01,IT Security,SME & Corporate Banking,38458.34
+2022-09-01,IT Services,"Group Risk, Compliance & Finance",191599.27
+2022-09-01,IT Hosting,Digital Bank (NL),591753.87
+2022-09-01,IT Security,Retail Banking Belgium,187411.02
+2022-09-01,IT Hosting,Group Operations & Technology,628969.02
+2022-09-01,IT Applications,"Group Risk, Compliance & Finance",622249.94
+2022-10-01,IT Security,Group Operations & Technology,323505.19
+2022-10-01,IT Hosting,Private Banking & Wealth (LU),258050.3
+2022-10-01,IT Security,Markets & Treasury,124418.69
+2022-10-01,IT Hosting,Digital Bank (NL),637926.41
+2022-10-01,IT Applications,"Group Risk, Compliance & Finance",646950.51
+2022-10-01,IT Hosting,Retail Banking Netherlands,83425.7
+2022-10-01,IT Services,Leasing & Consumer Finance,567841.25
+2022-10-01,IT Services,Markets & Treasury,731274.71
+2022-10-01,IT Hosting,"Group Risk, Compliance & Finance",175546.65
+2022-10-01,IT Applications,Private Banking & Wealth (LU),82227.14
+2022-10-01,IT Applications,Payments & Cards,361861.21
+2022-10-01,IT Applications,Digital Bank (NL),740033.43
+2022-10-01,IT Applications,Retail Banking Netherlands,193166.77
+2022-10-01,IT Applications,SME & Corporate Banking,911935.77
+2022-10-01,IT Hosting,Leasing & Consumer Finance,364960.83
+2022-10-01,IT Services,Private Banking & Wealth (LU),164674.04
+2022-10-01,IT Hosting,SME & Corporate Banking,309162.1
+2022-10-01,IT Services,Payments & Cards,182152.56
+2022-10-01,IT Hosting,Markets & Treasury,633083.58
+2022-10-01,IT Services,Digital Bank (NL),405755.35
+2022-10-01,IT Security,SME & Corporate Banking,36816.92
+2022-10-01,IT Applications,Leasing & Consumer Finance,575889.89
+2022-10-01,IT Applications,Group Operations & Technology,1032353.26
+2022-10-01,IT Services,"Group Risk, Compliance & Finance",210170.29
+2022-10-01,IT Hosting,Group Operations & Technology,728420.61
+2022-10-01,IT Hosting,Retail Banking Belgium,661021.57
+2022-10-01,IT Services,Retail Banking Belgium,565100.38
+2022-10-01,IT Security,Retail Banking Belgium,205966.91
+2022-10-01,IT Security,Retail Banking Netherlands,195596.66
+2022-10-01,IT Security,Digital Bank (NL),238614.26
+2022-10-01,IT Hosting,Payments & Cards,1103600.95
+2022-10-01,IT Security,Private Banking & Wealth (LU),133238.5
+2022-10-01,IT Security,"Group Risk, Compliance & Finance",106318.56
+2022-10-01,IT Services,Group Operations & Technology,1140623.33
+2022-10-01,IT Security,Payments & Cards,107976.42
+2022-10-01,IT Applications,Markets & Treasury,1049865.57
+2022-10-01,IT Applications,Retail Banking Belgium,566896.89
+2022-11-01,IT Applications,Private Banking & Wealth (LU),103503.69
+2022-11-01,IT Applications,Digital Bank (NL),736060.08
+2022-11-01,IT Applications,Retail Banking Belgium,595833.27
+2022-11-01,IT Applications,Markets & Treasury,1101678.43
+2022-11-01,IT Applications,SME & Corporate Banking,952855.57
+2022-11-01,IT Services,Private Banking & Wealth (LU),179319.18
+2022-11-01,IT Services,Payments & Cards,201155.34
+2022-11-01,IT Services,Retail Banking Belgium,555209.55
+2022-11-01,IT Services,Group Operations & Technology,1335161.9
+2022-11-01,IT Security,"Group Risk, Compliance & Finance",115750.49
+2022-11-01,IT Hosting,Digital Bank (NL),603146.39
+2022-11-01,IT Applications,Payments & Cards,416408.77
+2022-11-01,IT Hosting,Group Operations & Technology,710434.68
+2022-11-01,IT Hosting,"Group Risk, Compliance & Finance",179787.82
+2022-11-01,IT Hosting,Retail Banking Belgium,741218.95
+2022-11-01,IT Applications,"Group Risk, Compliance & Finance",651210.02
+2022-11-01,IT Services,Markets & Treasury,748819.62
+2022-11-01,IT Hosting,Payments & Cards,1153666.87
+2022-11-01,IT Security,Retail Banking Belgium,66558.2
+2022-11-01,IT Services,Digital Bank (NL),413809.21
+2022-11-01,IT Hosting,Leasing & Consumer Finance,412055.76
+2022-11-01,IT Security,Private Banking & Wealth (LU),150803.1
+2022-11-01,IT Applications,Retail Banking Netherlands,214932.38
+2022-11-01,IT Security,Digital Bank (NL),249803.87
+2022-11-01,IT Applications,Group Operations & Technology,1058955.05
+2022-11-01,IT Services,"Group Risk, Compliance & Finance",208582.92
+2022-11-01,IT Security,Group Operations & Technology,327608.93
+2022-11-01,IT Hosting,Retail Banking Netherlands,84142.6
+2022-11-01,IT Hosting,Private Banking & Wealth (LU),259782.06
+2022-11-01,IT Security,Payments & Cards,111899.62
+2022-11-01,IT Security,Markets & Treasury,119170.15
+2022-11-01,IT Security,Retail Banking Netherlands,221519.61
+2022-11-01,IT Hosting,SME & Corporate Banking,330981.95
+2022-11-01,IT Applications,Leasing & Consumer Finance,612041.65
+2022-11-01,IT Security,SME & Corporate Banking,42473.78
+2022-11-01,IT Services,Leasing & Consumer Finance,579226.88
+2022-11-01,IT Hosting,Markets & Treasury,638502.23
+2022-12-01,IT Services,Markets & Treasury,812418.3
+2022-12-01,IT Applications,"Group Risk, Compliance & Finance",727005.04
+2022-12-01,IT Security,Retail Banking Belgium,85963.65
+2022-12-01,IT Security,Retail Banking Netherlands,254081.41
+2022-12-01,IT Applications,SME & Corporate Banking,1093496.93
+2022-12-01,IT Security,Digital Bank (NL),308310.86
+2022-12-01,IT Hosting,SME & Corporate Banking,387891.55
+2022-12-01,IT Services,Leasing & Consumer Finance,676705.28
+2022-12-01,IT Applications,Group Operations & Technology,1280918.29
+2022-12-01,IT Services,Private Banking & Wealth (LU),183937.95
+2022-12-01,IT Hosting,Retail Banking Netherlands,109006.37
+2022-12-01,IT Applications,Private Banking & Wealth (LU),102418.54
+2022-12-01,IT Security,Markets & Treasury,139746.03
+2022-12-01,IT Applications,Leasing & Consumer Finance,678506.66
+2022-12-01,IT Hosting,"Group Risk, Compliance & Finance",206278.71
+2022-12-01,IT Security,SME & Corporate Banking,47057.54
+2022-12-01,IT Applications,Retail Banking Netherlands,230580.27
+2022-12-01,IT Services,Retail Banking Belgium,613544.97
+2022-12-01,IT Hosting,Private Banking & Wealth (LU),291533.69
+2022-12-01,IT Security,"Group Risk, Compliance & Finance",134326.51
+2022-12-01,IT Applications,Payments & Cards,441148.74
+2022-12-01,IT Services,Digital Bank (NL),483692.18
+2022-12-01,IT Hosting,Markets & Treasury,808087.89
+2022-12-01,IT Security,Payments & Cards,121431.62
+2022-12-01,IT Hosting,Group Operations & Technology,887621.5
+2022-12-01,IT Services,Payments & Cards,229717.01
+2022-12-01,IT Applications,Markets & Treasury,1293523.82
+2022-12-01,IT Hosting,Leasing & Consumer Finance,439397.14
+2022-12-01,IT Services,"Group Risk, Compliance & Finance",232097.91
+2022-12-01,IT Applications,Retail Banking Belgium,687273.09
+2022-12-01,IT Hosting,Payments & Cards,1395499.34
+2022-12-01,IT Security,Private Banking & Wealth (LU),174485.63
+2022-12-01,IT Hosting,Digital Bank (NL),818479.59
+2022-12-01,IT Services,Group Operations & Technology,1355383.31
+2022-12-01,IT Hosting,Retail Banking Belgium,804262.63
+2022-12-01,IT Security,Group Operations & Technology,397775.43
+2022-12-01,IT Applications,Digital Bank (NL),860279.14
+2023-01-01,IT Security,Markets & Treasury,138630.13
+2023-01-01,IT Security,Retail Banking Netherlands,248881.91
+2023-01-01,IT Hosting,Retail Banking Belgium,769584.76
+2023-01-01,IT Applications,SME & Corporate Banking,1073828.28
+2023-01-01,IT Hosting,SME & Corporate Banking,371845.42
+2023-01-01,IT Hosting,Markets & Treasury,775433.11
+2023-01-01,IT Services,Markets & Treasury,966882.64
+2023-01-01,IT Applications,Retail Banking Belgium,760409.97
+2023-01-01,IT Applications,"Group Risk, Compliance & Finance",706249.45
+2023-01-01,IT Applications,Retail Banking Netherlands,232890.51
+2023-01-01,IT Security,Group Operations & Technology,387511.71
+2023-01-01,IT Security,Payments & Cards,119719.39
+2023-01-01,IT Hosting,Group Operations & Technology,780201.69
+2023-01-01,IT Hosting,Leasing & Consumer Finance,434242.77
+2023-01-01,IT Applications,Group Operations & Technology,1200482.95
+2023-01-01,IT Services,Digital Bank (NL),478555.88
+2023-01-01,IT Applications,Markets & Treasury,1223907.12
+2023-01-01,IT Security,Private Banking & Wealth (LU),174462.43
+2023-01-01,IT Security,SME & Corporate Banking,46072.33
+2023-01-01,IT Hosting,Payments & Cards,1343147.06
+2023-01-01,IT Security,Retail Banking Belgium,82676.18
+2023-01-01,IT Services,Retail Banking Belgium,644580.61
+2023-01-01,IT Services,Private Banking & Wealth (LU),162419.34
+2023-01-01,IT Security,"Group Risk, Compliance & Finance",138316.64
+2023-01-01,IT Services,"Group Risk, Compliance & Finance",237460.42
+2023-01-01,IT Services,Group Operations & Technology,1315785.03
+2023-01-01,IT Applications,Payments & Cards,419935.37
+2023-01-01,IT Services,Leasing & Consumer Finance,671030.64
+2023-01-01,IT Hosting,"Group Risk, Compliance & Finance",202802.45
+2023-01-01,IT Hosting,Retail Banking Netherlands,115554.58
+2023-01-01,IT Hosting,Digital Bank (NL),796293.79
+2023-01-01,IT Applications,Private Banking & Wealth (LU),100043.48
+2023-01-01,IT Hosting,Private Banking & Wealth (LU),305956.91
+2023-01-01,IT Services,Payments & Cards,235057.18
+2023-01-01,IT Applications,Digital Bank (NL),888978.44
+2023-01-01,IT Security,Digital Bank (NL),310930.21
+2023-01-01,IT Applications,Leasing & Consumer Finance,653870.37
+2023-02-01,IT Hosting,SME & Corporate Banking,405738.31
+2023-02-01,IT Services,Private Banking & Wealth (LU),208491.49
+2023-02-01,IT Security,Payments & Cards,128358.79
+2023-02-01,IT Hosting,Payments & Cards,1328361.01
+2023-02-01,IT Security,Private Banking & Wealth (LU),172009.9
+2023-02-01,IT Services,Leasing & Consumer Finance,682745.76
+2023-02-01,IT Security,Markets & Treasury,138270.01
+2023-02-01,IT Applications,Payments & Cards,450774.83
+2023-02-01,IT Services,"Group Risk, Compliance & Finance",251283.16
+2023-02-01,IT Services,Retail Banking Belgium,610776.88
+2023-02-01,IT Services,Markets & Treasury,934188.79
+2023-02-01,IT Security,Retail Banking Belgium,86021.17
+2023-02-01,IT Services,Payments & Cards,226605.98
+2023-02-01,IT Hosting,Group Operations & Technology,831344.09
+2023-02-01,IT Hosting,Markets & Treasury,806419.99
+2023-02-01,IT Applications,"Group Risk, Compliance & Finance",728851.88
+2023-02-01,IT Applications,Group Operations & Technology,1263189.79
+2023-02-01,IT Services,Digital Bank (NL),476965.14
+2023-02-01,IT Hosting,Digital Bank (NL),776762.11
+2023-02-01,IT Hosting,Private Banking & Wealth (LU),303219.89
+2023-02-01,IT Applications,Digital Bank (NL),913821.97
+2023-02-01,IT Applications,Leasing & Consumer Finance,680241.78
+2023-02-01,IT Hosting,Retail Banking Belgium,871507.75
+2023-02-01,IT Security,"Group Risk, Compliance & Finance",138432.93
+2023-02-01,IT Security,Retail Banking Netherlands,254862.18
+2023-02-01,IT Applications,Retail Banking Netherlands,251968.37
+2023-02-01,IT Hosting,Leasing & Consumer Finance,503414.27
+2023-02-01,IT Services,Group Operations & Technology,1390909.67
+2023-02-01,IT Hosting,"Group Risk, Compliance & Finance",191758.71
+2023-02-01,IT Applications,SME & Corporate Banking,980462.37
+2023-02-01,IT Security,Group Operations & Technology,406739.01
+2023-02-01,IT Applications,Private Banking & Wealth (LU),103128.49
+2023-02-01,IT Applications,Markets & Treasury,1266214.13
+2023-02-01,IT Hosting,Retail Banking Netherlands,110597.31
+2023-02-01,IT Applications,Retail Banking Belgium,787426.78
+2023-02-01,IT Security,SME & Corporate Banking,45226.53
+2023-02-01,IT Security,Digital Bank (NL),307952.07
+2023-03-01,IT Hosting,Private Banking & Wealth (LU),314637.93
+2023-03-01,IT Applications,Markets & Treasury,1246986.57
+2023-03-01,IT Hosting,Retail Banking Belgium,916186.43
+2023-03-01,IT Security,Payments & Cards,141056.18
+2023-03-01,IT Hosting,SME & Corporate Banking,394937.45
+2023-03-01,IT Services,Markets & Treasury,989148.72
+2023-03-01,IT Security,Private Banking & Wealth (LU),184151.98
+2023-03-01,IT Applications,Group Operations & Technology,1283922.93
+2023-03-01,IT Services,Leasing & Consumer Finance,710403.11
+2023-03-01,IT Services,Group Operations & Technology,1452545.39
+2023-03-01,IT Hosting,Group Operations & Technology,857785.0
+2023-03-01,IT Security,"Group Risk, Compliance & Finance",144985.7
+2023-03-01,IT Applications,SME & Corporate Banking,1043633.01
+2023-03-01,IT Applications,Leasing & Consumer Finance,712722.97
+2023-03-01,IT Hosting,Markets & Treasury,868738.64
+2023-03-01,IT Hosting,Payments & Cards,1421856.19
+2023-03-01,IT Hosting,Leasing & Consumer Finance,479500.46
+2023-03-01,IT Security,Digital Bank (NL),308060.73
+2023-03-01,IT Services,Retail Banking Belgium,634509.37
+2023-03-01,IT Applications,Payments & Cards,497214.09
+2023-03-01,IT Services,Payments & Cards,257966.95
+2023-03-01,IT Applications,Retail Banking Netherlands,238886.0
+2023-03-01,IT Security,Markets & Treasury,147105.91
+2023-03-01,IT Security,Retail Banking Belgium,92093.94
+2023-03-01,IT Applications,Retail Banking Belgium,829690.72
+2023-03-01,IT Security,SME & Corporate Banking,47067.55
+2023-03-01,IT Hosting,Retail Banking Netherlands,127016.65
+2023-03-01,IT Security,Retail Banking Netherlands,350131.48
+2023-03-01,IT Security,Group Operations & Technology,406086.22
+2023-03-01,IT Services,Private Banking & Wealth (LU),212676.13
+2023-03-01,IT Hosting,"Group Risk, Compliance & Finance",214320.68
+2023-03-01,IT Services,Digital Bank (NL),482308.08
+2023-03-01,IT Services,"Group Risk, Compliance & Finance",250691.05
+2023-03-01,IT Applications,Digital Bank (NL),932950.79
+2023-03-01,IT Applications,"Group Risk, Compliance & Finance",752237.34
+2023-03-01,IT Hosting,Digital Bank (NL),809078.8
+2023-03-01,IT Applications,Private Banking & Wealth (LU),97774.71
+2023-04-01,IT Applications,Markets & Treasury,1299648.26
+2023-04-01,IT Security,"Group Risk, Compliance & Finance",149806.39
+2023-04-01,IT Hosting,"Group Risk, Compliance & Finance",222926.26
+2023-04-01,IT Services,Markets & Treasury,968633.93
+2023-04-01,IT Services,Payments & Cards,254587.67
+2023-04-01,IT Applications,SME & Corporate Banking,1027779.55
+2023-04-01,IT Security,Group Operations & Technology,402233.49
+2023-04-01,IT Security,Private Banking & Wealth (LU),190284.11
+2023-04-01,IT Applications,Leasing & Consumer Finance,665764.94
+2023-04-01,IT Hosting,SME & Corporate Banking,419074.52
+2023-04-01,IT Hosting,Digital Bank (NL),814096.04
+2023-04-01,IT Hosting,Group Operations & Technology,871056.75
+2023-04-01,IT Security,Payments & Cards,138420.95
+2023-04-01,IT Applications,Payments & Cards,428383.09
+2023-04-01,IT Services,"Group Risk, Compliance & Finance",211031.41
+2023-04-01,IT Hosting,Leasing & Consumer Finance,481966.19
+2023-04-01,IT Hosting,Markets & Treasury,828548.46
+2023-04-01,IT Applications,Private Banking & Wealth (LU),113944.55
+2023-04-01,IT Security,Digital Bank (NL),300180.4
+2023-04-01,IT Services,Private Banking & Wealth (LU),221847.01
+2023-04-01,IT Security,Retail Banking Netherlands,352743.17
+2023-04-01,IT Applications,Digital Bank (NL),880358.27
+2023-04-01,IT Services,Leasing & Consumer Finance,668020.35
+2023-04-01,IT Security,Markets & Treasury,131360.38
+2023-04-01,IT Security,Retail Banking Belgium,98338.17
+2023-04-01,IT Services,Retail Banking Belgium,624891.3
+2023-04-01,IT Applications,Group Operations & Technology,1285457.05
+2023-04-01,IT Hosting,Private Banking & Wealth (LU),333024.87
+2023-04-01,IT Applications,Retail Banking Netherlands,231992.99
+2023-04-01,IT Applications,Retail Banking Belgium,799752.13
+2023-04-01,IT Hosting,Retail Banking Netherlands,122023.77
+2023-04-01,IT Hosting,Payments & Cards,1442661.62
+2023-04-01,IT Services,Digital Bank (NL),496067.28
+2023-04-01,IT Applications,"Group Risk, Compliance & Finance",676766.04
+2023-04-01,IT Security,SME & Corporate Banking,51646.27
+2023-04-01,IT Hosting,Retail Banking Belgium,885482.63
+2023-04-01,IT Services,Group Operations & Technology,1434163.7
+2023-05-01,IT Security,Private Banking & Wealth (LU),166995.49
+2023-05-01,IT Applications,Retail Banking Netherlands,230615.75
+2023-05-01,IT Applications,Leasing & Consumer Finance,649275.21
+2023-05-01,IT Security,Payments & Cards,133080.44
+2023-05-01,IT Applications,Markets & Treasury,1285893.79
+2023-05-01,IT Applications,SME & Corporate Banking,1056135.94
+2023-05-01,IT Hosting,Digital Bank (NL),772789.39
+2023-05-01,IT Hosting,Group Operations & Technology,884594.76
+2023-05-01,IT Security,"Group Risk, Compliance & Finance",138604.43
+2023-05-01,IT Hosting,Retail Banking Belgium,855604.86
+2023-05-01,IT Hosting,SME & Corporate Banking,390873.74
+2023-05-01,IT Hosting,Payments & Cards,1354839.15
+2023-05-01,IT Services,Payments & Cards,212609.29
+2023-05-01,IT Security,Markets & Treasury,127534.67
+2023-05-01,IT Security,SME & Corporate Banking,47099.82
+2023-05-01,IT Hosting,Leasing & Consumer Finance,465908.27
+2023-05-01,IT Services,Retail Banking Belgium,656266.73
+2023-05-01,IT Applications,Retail Banking Belgium,784041.68
+2023-05-01,IT Services,Private Banking & Wealth (LU),207771.37
+2023-05-01,IT Hosting,Markets & Treasury,819254.36
+2023-05-01,IT Security,Retail Banking Belgium,95511.52
+2023-05-01,IT Applications,Group Operations & Technology,1209107.02
+2023-05-01,IT Services,Group Operations & Technology,1489748.19
+2023-05-01,IT Hosting,Retail Banking Netherlands,122632.57
+2023-05-01,IT Applications,Private Banking & Wealth (LU),108632.51
+2023-05-01,IT Security,Digital Bank (NL),319203.47
+2023-05-01,IT Services,Leasing & Consumer Finance,688936.82
+2023-05-01,IT Applications,"Group Risk, Compliance & Finance",629113.96
+2023-05-01,IT Security,Retail Banking Netherlands,338454.48
+2023-05-01,IT Applications,Digital Bank (NL),927034.41
+2023-05-01,IT Services,Markets & Treasury,897858.45
+2023-05-01,IT Hosting,Private Banking & Wealth (LU),306122.06
+2023-05-01,IT Services,"Group Risk, Compliance & Finance",239158.57
+2023-05-01,IT Applications,Payments & Cards,452576.35
+2023-05-01,IT Services,Digital Bank (NL),446800.07
+2023-05-01,IT Security,Group Operations & Technology,394317.22
+2023-05-01,IT Hosting,"Group Risk, Compliance & Finance",206931.97
+2023-06-01,IT Security,Markets & Treasury,140686.87
+2023-06-01,IT Hosting,SME & Corporate Banking,372120.34
+2023-06-01,IT Applications,Retail Banking Netherlands,219342.42
+2023-06-01,IT Applications,Digital Bank (NL),854060.13
+2023-06-01,IT Services,Group Operations & Technology,1287592.55
+2023-06-01,IT Security,Digital Bank (NL),288439.89
+2023-06-01,IT Hosting,Digital Bank (NL),681197.54
+2023-06-01,IT Services,"Group Risk, Compliance & Finance",224169.73
+2023-06-01,IT Applications,Payments & Cards,466537.39
+2023-06-01,IT Applications,Private Banking & Wealth (LU),101634.22
+2023-06-01,IT Services,Leasing & Consumer Finance,636621.6
+2023-06-01,IT Services,Digital Bank (NL),462727.17
+2023-06-01,IT Applications,SME & Corporate Banking,1022723.28
+2023-06-01,IT Security,Payments & Cards,128772.75
+2023-06-01,IT Services,Payments & Cards,213829.81
+2023-06-01,IT Hosting,"Group Risk, Compliance & Finance",194217.51
+2023-06-01,IT Security,"Group Risk, Compliance & Finance",140150.91
+2023-06-01,IT Applications,Group Operations & Technology,1175078.24
+2023-06-01,IT Services,Private Banking & Wealth (LU),176015.57
+2023-06-01,IT Hosting,Payments & Cards,1283619.32
+2023-06-01,IT Applications,Retail Banking Belgium,785375.38
+2023-06-01,IT Security,Private Banking & Wealth (LU),165869.32
+2023-06-01,IT Security,Group Operations & Technology,388644.85
+2023-06-01,IT Applications,Leasing & Consumer Finance,616246.71
+2023-06-01,IT Hosting,Leasing & Consumer Finance,445504.97
+2023-06-01,IT Hosting,Group Operations & Technology,839434.7
+2023-06-01,IT Security,SME & Corporate Banking,43716.07
+2023-06-01,IT Hosting,Retail Banking Netherlands,106515.26
+2023-06-01,IT Applications,"Group Risk, Compliance & Finance",715824.92
+2023-06-01,IT Hosting,Retail Banking Belgium,795997.02
+2023-06-01,IT Security,Retail Banking Netherlands,335709.14
+2023-06-01,IT Hosting,Markets & Treasury,767779.29
+2023-06-01,IT Services,Retail Banking Belgium,651682.82
+2023-06-01,IT Security,Retail Banking Belgium,159726.4
+2023-06-01,IT Services,Markets & Treasury,911610.33
+2023-06-01,IT Applications,Markets & Treasury,1182803.6
+2023-06-01,IT Hosting,Private Banking & Wealth (LU),330219.17
+2023-07-01,IT Applications,Leasing & Consumer Finance,581895.18
+2023-07-01,IT Applications,Payments & Cards,409271.35
+2023-07-01,IT Applications,SME & Corporate Banking,947186.04
+2023-07-01,IT Security,Retail Banking Belgium,164700.8
+2023-07-01,IT Hosting,"Group Risk, Compliance & Finance",69752.6
+2023-07-01,IT Applications,Digital Bank (NL),807569.59
+2023-07-01,IT Applications,Retail Banking Netherlands,206783.8
+2023-07-01,IT Applications,Group Operations & Technology,1124422.65
+2023-07-01,IT Services,Payments & Cards,188657.29
+2023-07-01,IT Hosting,Private Banking & Wealth (LU),309421.33
+2023-07-01,IT Security,"Group Risk, Compliance & Finance",122663.0
+2023-07-01,IT Security,SME & Corporate Banking,46769.39
+2023-07-01,IT Services,Leasing & Consumer Finance,603580.82
+2023-07-01,IT Services,Private Banking & Wealth (LU),168000.84
+2023-07-01,IT Services,"Group Risk, Compliance & Finance",197972.71
+2023-07-01,IT Services,Retail Banking Belgium,609241.19
+2023-07-01,IT Security,Markets & Treasury,116951.52
+2023-07-01,IT Services,Group Operations & Technology,1200501.74
+2023-07-01,IT Services,Markets & Treasury,859153.25
+2023-07-01,IT Services,Digital Bank (NL),419585.5
+2023-07-01,IT Hosting,Payments & Cards,1270949.14
+2023-07-01,IT Applications,Markets & Treasury,1157103.71
+2023-07-01,IT Security,Digital Bank (NL),299302.57
+2023-07-01,IT Hosting,Digital Bank (NL),752914.63
+2023-07-01,IT Security,Group Operations & Technology,377385.85
+2023-07-01,IT Hosting,Retail Banking Netherlands,98387.13
+2023-07-01,IT Hosting,Retail Banking Belgium,867720.68
+2023-07-01,IT Hosting,SME & Corporate Banking,331605.16
+2023-07-01,IT Security,Private Banking & Wealth (LU),137599.67
+2023-07-01,IT Security,Retail Banking Netherlands,342825.63
+2023-07-01,IT Security,Payments & Cards,118081.03
+2023-07-01,IT Hosting,Leasing & Consumer Finance,418278.72
+2023-07-01,IT Applications,"Group Risk, Compliance & Finance",665590.92
+2023-07-01,IT Hosting,Group Operations & Technology,816655.69
+2023-07-01,IT Hosting,Markets & Treasury,764953.34
+2023-07-01,IT Applications,Retail Banking Belgium,741504.44
+2023-07-01,IT Applications,Private Banking & Wealth (LU),97721.79
+2023-08-01,IT Applications,Markets & Treasury,1115975.95
+2023-08-01,IT Applications,Retail Banking Belgium,681864.73
+2023-08-01,IT Hosting,Retail Banking Belgium,742123.72
+2023-08-01,IT Applications,Digital Bank (NL),755598.59
+2023-08-01,IT Hosting,"Group Risk, Compliance & Finance",72946.55
+2023-08-01,IT Hosting,SME & Corporate Banking,349279.36
+2023-08-01,IT Security,Markets & Treasury,171805.34
+2023-08-01,IT Hosting,Markets & Treasury,732096.86
+2023-08-01,IT Services,Markets & Treasury,809910.14
+2023-08-01,IT Hosting,Payments & Cards,1202896.6
+2023-08-01,IT Security,Group Operations & Technology,365623.84
+2023-08-01,IT Security,Digital Bank (NL),293114.74
+2023-08-01,IT Security,"Group Risk, Compliance & Finance",136596.46
+2023-08-01,IT Security,Private Banking & Wealth (LU),160424.86
+2023-08-01,IT Hosting,Leasing & Consumer Finance,409185.42
+2023-08-01,IT Applications,Retail Banking Netherlands,208847.81
+2023-08-01,IT Applications,Private Banking & Wealth (LU),102480.26
+2023-08-01,IT Applications,Leasing & Consumer Finance,623471.11
+2023-08-01,IT Security,Retail Banking Netherlands,290945.74
+2023-08-01,IT Hosting,Private Banking & Wealth (LU),302310.79
+2023-08-01,IT Services,Payments & Cards,201885.96
+2023-08-01,IT Security,Retail Banking Belgium,169195.13
+2023-08-01,IT Hosting,Group Operations & Technology,799931.03
+2023-08-01,IT Security,SME & Corporate Banking,39072.78
+2023-08-01,IT Services,"Group Risk, Compliance & Finance",205484.18
+2023-08-01,IT Applications,Payments & Cards,392338.33
+2023-08-01,IT Hosting,Retail Banking Netherlands,94579.02
+2023-08-01,IT Applications,Group Operations & Technology,1082325.33
+2023-08-01,IT Hosting,Digital Bank (NL),708019.87
+2023-08-01,IT Services,Private Banking & Wealth (LU),169096.03
+2023-08-01,IT Security,Payments & Cards,106476.88
+2023-08-01,IT Applications,"Group Risk, Compliance & Finance",646651.33
+2023-08-01,IT Services,Retail Banking Belgium,614165.37
+2023-08-01,IT Services,Leasing & Consumer Finance,617317.48
+2023-08-01,IT Services,Group Operations & Technology,1236499.14
+2023-08-01,IT Services,Digital Bank (NL),378636.11
+2023-08-01,IT Applications,SME & Corporate Banking,1141028.39
+2023-09-01,IT Security,Retail Banking Netherlands,304615.35
+2023-09-01,IT Security,Group Operations & Technology,380721.17
+2023-09-01,IT Applications,"Group Risk, Compliance & Finance",648454.4
+2023-09-01,IT Applications,Private Banking & Wealth (LU),101274.89
+2023-09-01,IT Hosting,Markets & Treasury,713181.44
+2023-09-01,IT Services,Private Banking & Wealth (LU),146485.16
+2023-09-01,IT Security,Markets & Treasury,158277.8
+2023-09-01,IT Hosting,Retail Banking Belgium,777318.59
+2023-09-01,IT Security,"Group Risk, Compliance & Finance",143702.53
+2023-09-01,IT Applications,Payments & Cards,380191.72
+2023-09-01,IT Applications,Retail Banking Netherlands,198671.55
+2023-09-01,IT Hosting,SME & Corporate Banking,341890.07
+2023-09-01,IT Applications,SME & Corporate Banking,1170938.86
+2023-09-01,IT Security,Payments & Cards,107000.56
+2023-09-01,IT Services,Leasing & Consumer Finance,588233.34
+2023-09-01,IT Hosting,Retail Banking Netherlands,104048.2
+2023-09-01,IT Services,Markets & Treasury,871284.43
+2023-09-01,IT Security,Retail Banking Belgium,165404.55
+2023-09-01,IT Hosting,"Group Risk, Compliance & Finance",71965.9
+2023-09-01,IT Services,Retail Banking Belgium,557545.45
+2023-09-01,IT Services,Payments & Cards,187973.39
+2023-09-01,IT Services,Group Operations & Technology,1169915.4
+2023-09-01,IT Hosting,Group Operations & Technology,1161132.88
+2023-09-01,IT Hosting,Payments & Cards,1208075.5
+2023-09-01,IT Hosting,Leasing & Consumer Finance,428308.71
+2023-09-01,IT Security,SME & Corporate Banking,44420.45
+2023-09-01,IT Applications,Group Operations & Technology,1060891.91
+2023-09-01,IT Hosting,Private Banking & Wealth (LU),290622.22
+2023-09-01,IT Services,"Group Risk, Compliance & Finance",210907.9
+2023-09-01,IT Services,Digital Bank (NL),423079.58
+2023-09-01,IT Applications,Retail Banking Belgium,736103.25
+2023-09-01,IT Hosting,Digital Bank (NL),673611.59
+2023-09-01,IT Security,Private Banking & Wealth (LU),161282.0
+2023-09-01,IT Applications,Leasing & Consumer Finance,600095.78
+2023-09-01,IT Applications,Digital Bank (NL),782780.29
+2023-09-01,IT Security,Digital Bank (NL),269791.17
+2023-09-01,IT Applications,Markets & Treasury,1077869.54
+2023-10-01,IT Services,Group Operations & Technology,1177014.48
+2023-10-01,IT Applications,Group Operations & Technology,1096726.25
+2023-10-01,IT Applications,Leasing & Consumer Finance,613824.22
+2023-10-01,IT Applications,Payments & Cards,388422.76
+2023-10-01,IT Applications,Digital Bank (NL),810780.86
+2023-10-01,IT Security,SME & Corporate Banking,45851.89
+2023-10-01,IT Security,Private Banking & Wealth (LU),180156.08
+2023-10-01,IT Applications,Retail Banking Netherlands,201813.15
+2023-10-01,IT Hosting,Leasing & Consumer Finance,426274.8
+2023-10-01,IT Security,Group Operations & Technology,360609.29
+2023-10-01,IT Services,Payments & Cards,198261.22
+2023-10-01,IT Hosting,SME & Corporate Banking,337496.1
+2023-10-01,IT Applications,Private Banking & Wealth (LU),94743.87
+2023-10-01,IT Applications,Retail Banking Belgium,698441.87
+2023-10-01,IT Security,Payments & Cards,118059.16
+2023-10-01,IT Services,Leasing & Consumer Finance,615202.45
+2023-10-01,IT Hosting,Group Operations & Technology,1322078.37
+2023-10-01,IT Security,Retail Banking Netherlands,305213.88
+2023-10-01,IT Applications,SME & Corporate Banking,1263869.36
+2023-10-01,IT Security,"Group Risk, Compliance & Finance",145683.35
+2023-10-01,IT Hosting,Retail Banking Belgium,769898.92
+2023-10-01,IT Hosting,Digital Bank (NL),704689.27
+2023-10-01,IT Hosting,Markets & Treasury,724719.36
+2023-10-01,IT Security,Retail Banking Belgium,165103.24
+2023-10-01,IT Security,Markets & Treasury,214183.13
+2023-10-01,IT Hosting,Retail Banking Netherlands,94389.31
+2023-10-01,IT Hosting,Private Banking & Wealth (LU),328284.64
+2023-10-01,IT Hosting,Payments & Cards,1214298.51
+2023-10-01,IT Services,Retail Banking Belgium,568558.81
+2023-10-01,IT Security,Digital Bank (NL),449975.22
+2023-10-01,IT Hosting,"Group Risk, Compliance & Finance",69509.09
+2023-10-01,IT Services,"Group Risk, Compliance & Finance",193982.03
+2023-10-01,IT Applications,"Group Risk, Compliance & Finance",752834.92
+2023-10-01,IT Services,Private Banking & Wealth (LU),155581.25
+2023-10-01,IT Services,Digital Bank (NL),385137.7
+2023-10-01,IT Services,Markets & Treasury,870614.23
+2023-10-01,IT Applications,Markets & Treasury,1079770.12
+2023-11-01,IT Applications,Retail Banking Belgium,742209.17
+2023-11-01,IT Hosting,Retail Banking Belgium,835485.81
+2023-11-01,IT Applications,"Group Risk, Compliance & Finance",766665.22
+2023-11-01,IT Security,Retail Banking Belgium,176324.49
+2023-11-01,IT Applications,Group Operations & Technology,1101924.81
+2023-11-01,IT Security,Private Banking & Wealth (LU),157527.45
+2023-11-01,IT Hosting,Digital Bank (NL),816539.11
+2023-11-01,IT Applications,Leasing & Consumer Finance,631104.5
+2023-11-01,IT Applications,Private Banking & Wealth (LU),102942.37
+2023-11-01,IT Hosting,"Group Risk, Compliance & Finance",71171.49
+2023-11-01,IT Hosting,SME & Corporate Banking,359706.37
+2023-11-01,IT Security,Retail Banking Netherlands,339849.19
+2023-11-01,IT Hosting,Private Banking & Wealth (LU),299060.25
+2023-11-01,IT Hosting,Payments & Cards,1342524.68
+2023-11-01,IT Services,Payments & Cards,209602.0
+2023-11-01,IT Hosting,Retail Banking Netherlands,99403.36
+2023-11-01,IT Applications,SME & Corporate Banking,1288780.15
+2023-11-01,IT Security,SME & Corporate Banking,48083.31
+2023-11-01,IT Applications,Payments & Cards,431200.56
+2023-11-01,IT Services,Retail Banking Belgium,576413.34
+2023-11-01,IT Hosting,Markets & Treasury,772529.11
+2023-11-01,IT Services,Leasing & Consumer Finance,613237.34
+2023-11-01,IT Services,"Group Risk, Compliance & Finance",220334.74
+2023-11-01,IT Hosting,Leasing & Consumer Finance,419265.97
+2023-11-01,IT Applications,Digital Bank (NL),889069.54
+2023-11-01,IT Hosting,Group Operations & Technology,1300814.02
+2023-11-01,IT Security,"Group Risk, Compliance & Finance",154252.94
+2023-11-01,IT Security,Payments & Cards,115328.49
+2023-11-01,IT Services,Group Operations & Technology,1322485.42
+2023-11-01,IT Services,Markets & Treasury,883772.47
+2023-11-01,IT Services,Digital Bank (NL),440515.94
+2023-11-01,IT Services,Private Banking & Wealth (LU),167664.35
+2023-11-01,IT Applications,Retail Banking Netherlands,214834.22
+2023-11-01,IT Security,Markets & Treasury,230502.02
+2023-11-01,IT Security,Group Operations & Technology,373635.46
+2023-11-01,IT Applications,Markets & Treasury,1152598.45
+2023-11-01,IT Security,Digital Bank (NL),436184.62
+2023-12-01,IT Hosting,Markets & Treasury,879084.93
+2023-12-01,IT Applications,"Group Risk, Compliance & Finance",803289.81
+2023-12-01,IT Hosting,Group Operations & Technology,1602190.38
+2023-12-01,IT Hosting,Retail Banking Netherlands,121179.98
+2023-12-01,IT Services,Private Banking & Wealth (LU),205397.91
+2023-12-01,IT Hosting,Leasing & Consumer Finance,502946.96
+2023-12-01,IT Applications,Private Banking & Wealth (LU),101848.27
+2023-12-01,IT Applications,Group Operations & Technology,1275013.24
+2023-12-01,IT Hosting,Private Banking & Wealth (LU),346452.9
+2023-12-01,IT Security,Markets & Treasury,246434.57
+2023-12-01,IT Services,"Group Risk, Compliance & Finance",242583.51
+2023-12-01,IT Security,SME & Corporate Banking,54008.97
+2023-12-01,IT Security,Group Operations & Technology,451056.54
+2023-12-01,IT Security,Retail Banking Netherlands,392483.36
+2023-12-01,IT Hosting,Payments & Cards,1613930.72
+2023-12-01,IT Hosting,Digital Bank (NL),848864.1
+2023-12-01,IT Services,Leasing & Consumer Finance,723841.29
+2023-12-01,IT Security,Private Banking & Wealth (LU),202705.54
+2023-12-01,IT Security,Digital Bank (NL),529501.29
+2023-12-01,IT Applications,Retail Banking Netherlands,238163.76
+2023-12-01,IT Security,"Group Risk, Compliance & Finance",177589.75
+2023-12-01,IT Security,Retail Banking Belgium,200846.03
+2023-12-01,IT Hosting,Retail Banking Belgium,921076.94
+2023-12-01,IT Applications,Markets & Treasury,1349277.08
+2023-12-01,IT Applications,Leasing & Consumer Finance,728863.71
+2023-12-01,IT Applications,Payments & Cards,467511.61
+2023-12-01,IT Applications,Digital Bank (NL),934884.37
+2023-12-01,IT Security,Payments & Cards,130991.89
+2023-12-01,IT Services,Retail Banking Belgium,756269.62
+2023-12-01,IT Services,Payments & Cards,283102.86
+2023-12-01,IT Applications,Retail Banking Belgium,826389.55
+2023-12-01,IT Services,Digital Bank (NL),491243.12
+2023-12-01,IT Hosting,"Group Risk, Compliance & Finance",80039.02
+2023-12-01,IT Services,Group Operations & Technology,1425479.04
+2023-12-01,IT Hosting,SME & Corporate Banking,418634.51
+2023-12-01,IT Applications,SME & Corporate Banking,1463962.12
+2023-12-01,IT Services,Markets & Treasury,1045965.4
+2024-01-01,IT Security,"Group Risk, Compliance & Finance",191641.55
+2024-01-01,IT Hosting,Digital Bank (NL),759964.96
+2024-01-01,IT Security,Group Operations & Technology,466968.58
+2024-01-01,IT Security,Retail Banking Netherlands,386007.78
+2024-01-01,IT Security,Retail Banking Belgium,191362.75
+2024-01-01,IT Applications,Retail Banking Belgium,855318.47
+2024-01-01,IT Services,Group Operations & Technology,1361019.01
+2024-01-01,IT Applications,Payments & Cards,459521.23
+2024-01-01,IT Security,Digital Bank (NL),509983.63
+2024-01-01,IT Hosting,"Group Risk, Compliance & Finance",81664.23
+2024-01-01,IT Applications,Group Operations & Technology,1285746.11
+2024-01-01,IT Security,Markets & Treasury,239580.41
+2024-01-01,IT Services,Leasing & Consumer Finance,690570.62
+2024-01-01,IT Hosting,Leasing & Consumer Finance,523040.42
+2024-01-01,IT Applications,"Group Risk, Compliance & Finance",895358.73
+2024-01-01,IT Applications,Retail Banking Netherlands,245865.43
+2024-01-01,IT Hosting,SME & Corporate Banking,406994.64
+2024-01-01,IT Hosting,Retail Banking Netherlands,125111.72
+2024-01-01,IT Applications,Private Banking & Wealth (LU),110632.55
+2024-01-01,IT Applications,Leasing & Consumer Finance,680827.23
+2024-01-01,IT Applications,SME & Corporate Banking,1416165.34
+2024-01-01,IT Applications,Digital Bank (NL),944556.76
+2024-01-01,IT Hosting,Payments & Cards,1446574.2
+2024-01-01,IT Services,Payments & Cards,233983.38
+2024-01-01,IT Services,Digital Bank (NL),515944.49
+2024-01-01,IT Services,"Group Risk, Compliance & Finance",193973.4
+2024-01-01,IT Services,Retail Banking Belgium,614805.28
+2024-01-01,IT Hosting,Markets & Treasury,845832.01
+2024-01-01,IT Services,Markets & Treasury,1014274.36
+2024-01-01,IT Hosting,Retail Banking Belgium,1000726.11
+2024-01-01,IT Security,Private Banking & Wealth (LU),184969.55
+2024-01-01,IT Applications,Markets & Treasury,1288362.89
+2024-01-01,IT Hosting,Group Operations & Technology,1498071.88
+2024-01-01,IT Services,Private Banking & Wealth (LU),200589.39
+2024-01-01,IT Security,Payments & Cards,140753.68
+2024-01-01,IT Security,SME & Corporate Banking,51720.82
+2024-01-01,IT Hosting,Private Banking & Wealth (LU),349209.98
+2024-02-01,IT Hosting,Leasing & Consumer Finance,519156.37
+2024-02-01,IT Hosting,Digital Bank (NL),893294.1
+2024-02-01,IT Security,"Group Risk, Compliance & Finance",185158.34
+2024-02-01,IT Applications,Retail Banking Belgium,859466.52
+2024-02-01,IT Applications,"Group Risk, Compliance & Finance",844526.32
+2024-02-01,IT Services,Private Banking & Wealth (LU),193357.36
+2024-02-01,IT Services,Group Operations & Technology,1440260.35
+2024-02-01,IT Hosting,Private Banking & Wealth (LU),350591.65
+2024-02-01,IT Services,Markets & Treasury,1054395.96
+2024-02-01,IT Applications,Payments & Cards,453899.25
+2024-02-01,IT Security,Digital Bank (NL),524758.94
+2024-02-01,IT Applications,Markets & Treasury,1380810.88
+2024-02-01,IT Applications,Group Operations & Technology,1268116.46
+2024-02-01,IT Security,Private Banking & Wealth (LU),207465.17
+2024-02-01,IT Hosting,"Group Risk, Compliance & Finance",76997.08
+2024-02-01,IT Applications,SME & Corporate Banking,1534408.86
+2024-02-01,IT Security,Markets & Treasury,256239.85
+2024-02-01,IT Hosting,Retail Banking Netherlands,122731.64
+2024-02-01,IT Services,Retail Banking Belgium,716891.73
+2024-02-01,IT Hosting,SME & Corporate Banking,462007.54
+2024-02-01,IT Applications,Private Banking & Wealth (LU),108376.86
+2024-02-01,IT Applications,Leasing & Consumer Finance,654528.13
+2024-02-01,IT Services,Payments & Cards,241272.23
+2024-02-01,IT Security,Retail Banking Belgium,202673.67
+2024-02-01,IT Services,"Group Risk, Compliance & Finance",239988.25
+2024-02-01,IT Security,Retail Banking Netherlands,395018.88
+2024-02-01,IT Hosting,Retail Banking Belgium,993295.96
+2024-02-01,IT Security,SME & Corporate Banking,64041.99
+2024-02-01,IT Applications,Digital Bank (NL),959301.5
+2024-02-01,IT Security,Payments & Cards,162586.42
+2024-02-01,IT Security,Group Operations & Technology,472086.01
+2024-02-01,IT Hosting,Payments & Cards,1564740.65
+2024-02-01,IT Services,Digital Bank (NL),489354.57
+2024-02-01,IT Hosting,Markets & Treasury,1071015.92
+2024-02-01,IT Applications,Retail Banking Netherlands,256367.8
+2024-02-01,IT Hosting,Group Operations & Technology,1632389.68
+2024-02-01,IT Services,Leasing & Consumer Finance,768185.34
+2024-03-01,IT Hosting,SME & Corporate Banking,440635.84
+2024-03-01,IT Applications,Retail Banking Netherlands,261509.95
+2024-03-01,IT Applications,Digital Bank (NL),1056713.77
+2024-03-01,IT Hosting,Retail Banking Netherlands,140530.55
+2024-03-01,IT Security,Payments & Cards,128948.94
+2024-03-01,IT Security,"Group Risk, Compliance & Finance",185895.83
+2024-03-01,IT Security,Markets & Treasury,251783.23
+2024-03-01,IT Hosting,Leasing & Consumer Finance,551394.3
+2024-03-01,IT Applications,Payments & Cards,493215.46
+2024-03-01,IT Hosting,Retail Banking Belgium,1079373.01
+2024-03-01,IT Services,"Group Risk, Compliance & Finance",247712.12
+2024-03-01,IT Hosting,Markets & Treasury,979345.49
+2024-03-01,IT Security,Retail Banking Netherlands,311154.65
+2024-03-01,IT Services,Digital Bank (NL),468868.32
+2024-03-01,IT Services,Leasing & Consumer Finance,708267.1
+2024-03-01,IT Hosting,Private Banking & Wealth (LU),362913.21
+2024-03-01,IT Security,Group Operations & Technology,446454.73
+2024-03-01,IT Hosting,"Group Risk, Compliance & Finance",88418.96
+2024-03-01,IT Security,Private Banking & Wealth (LU),175621.03
+2024-03-01,IT Applications,Leasing & Consumer Finance,769440.33
+2024-03-01,IT Security,SME & Corporate Banking,52114.81
+2024-03-01,IT Applications,"Group Risk, Compliance & Finance",1474149.57
+2024-03-01,IT Services,Payments & Cards,262526.38
+2024-03-01,IT Applications,Markets & Treasury,1417569.64
+2024-03-01,IT Hosting,Payments & Cards,1535917.96
+2024-03-01,IT Services,Markets & Treasury,995814.29
+2024-03-01,IT Hosting,Digital Bank (NL),953419.84
+2024-03-01,IT Services,Private Banking & Wealth (LU),181835.96
+2024-03-01,IT Security,Retail Banking Belgium,209947.54
+2024-03-01,IT Applications,Group Operations & Technology,1394147.86
+2024-03-01,IT Services,Group Operations & Technology,1572231.27
+2024-03-01,IT Security,Digital Bank (NL),527463.72
+2024-03-01,IT Hosting,Group Operations & Technology,1556599.95
+2024-03-01,IT Services,Retail Banking Belgium,731652.18
+2024-03-01,IT Applications,SME & Corporate Banking,1578256.04
+2024-03-01,IT Applications,Private Banking & Wealth (LU),112764.35
+2024-03-01,IT Applications,Retail Banking Belgium,829638.84
+2024-04-01,IT Security,Private Banking & Wealth (LU),150499.04
+2024-04-01,IT Security,Payments & Cards,133046.44
+2024-04-01,IT Applications,Leasing & Consumer Finance,784973.94
+2024-04-01,IT Applications,Markets & Treasury,1360665.6
+2024-04-01,IT Security,"Group Risk, Compliance & Finance",194559.15
+2024-04-01,IT Security,Retail Banking Belgium,221193.36
+2024-04-01,IT Applications,Digital Bank (NL),955540.32
+2024-04-01,IT Hosting,Retail Banking Netherlands,141760.88
+2024-04-01,IT Applications,Retail Banking Belgium,991080.72
+2024-04-01,IT Services,Private Banking & Wealth (LU),204969.71
+2024-04-01,IT Security,SME & Corporate Banking,59325.67
+2024-04-01,IT Security,Markets & Treasury,261834.83
+2024-04-01,IT Services,Digital Bank (NL),524631.04
+2024-04-01,IT Applications,Payments & Cards,511814.05
+2024-04-01,IT Hosting,Leasing & Consumer Finance,533931.19
+2024-04-01,IT Hosting,Markets & Treasury,970996.15
+2024-04-01,IT Services,Retail Banking Belgium,728050.05
+2024-04-01,IT Applications,Private Banking & Wealth (LU),110321.86
+2024-04-01,IT Services,Markets & Treasury,1058461.82
+2024-04-01,IT Applications,Group Operations & Technology,1325538.35
+2024-04-01,IT Hosting,Group Operations & Technology,1604944.41
+2024-04-01,IT Services,Leasing & Consumer Finance,765172.57
+2024-04-01,IT Security,Digital Bank (NL),542900.74
+2024-04-01,IT Services,Group Operations & Technology,1402970.04
+2024-04-01,IT Hosting,Payments & Cards,1473669.99
+2024-04-01,IT Hosting,"Group Risk, Compliance & Finance",86545.67
+2024-04-01,IT Applications,Retail Banking Netherlands,249034.25
+2024-04-01,IT Services,Payments & Cards,262065.69
+2024-04-01,IT Hosting,SME & Corporate Banking,432688.59
+2024-04-01,IT Security,Group Operations & Technology,466717.81
+2024-04-01,IT Hosting,Digital Bank (NL),856334.02
+2024-04-01,IT Hosting,Private Banking & Wealth (LU),384804.76
+2024-04-01,IT Applications,"Group Risk, Compliance & Finance",1388658.53
+2024-04-01,IT Services,"Group Risk, Compliance & Finance",236859.04
+2024-04-01,IT Hosting,Retail Banking Belgium,1047532.94
+2024-04-01,IT Applications,SME & Corporate Banking,1499211.29
+2024-04-01,IT Security,Retail Banking Netherlands,283707.33
+2024-05-01,IT Services,Group Operations & Technology,1449943.8
+2024-05-01,IT Applications,Payments & Cards,483496.04
+2024-05-01,IT Applications,Retail Banking Netherlands,251513.15
+2024-05-01,IT Applications,SME & Corporate Banking,1505194.06
+2024-05-01,IT Security,"Group Risk, Compliance & Finance",186096.72
+2024-05-01,IT Applications,Leasing & Consumer Finance,754577.0
+2024-05-01,IT Services,Retail Banking Belgium,640433.79
+2024-05-01,IT Applications,Group Operations & Technology,1341049.82
+2024-05-01,IT Hosting,SME & Corporate Banking,438349.21
+2024-05-01,IT Hosting,"Group Risk, Compliance & Finance",79147.58
+2024-05-01,IT Hosting,Markets & Treasury,981516.74
+2024-05-01,IT Hosting,Retail Banking Belgium,1016021.45
+2024-05-01,IT Applications,Markets & Treasury,1364168.93
+2024-05-01,IT Security,Retail Banking Belgium,204046.81
+2024-05-01,IT Applications,Private Banking & Wealth (LU),120659.07
+2024-05-01,IT Services,Markets & Treasury,963484.29
+2024-05-01,IT Security,Digital Bank (NL),522770.1
+2024-05-01,IT Security,Group Operations & Technology,460140.9
+2024-05-01,IT Security,Markets & Treasury,268069.41
+2024-05-01,IT Hosting,Private Banking & Wealth (LU),338696.72
+2024-05-01,IT Security,Private Banking & Wealth (LU),148469.14
+2024-05-01,IT Security,Payments & Cards,159602.15
+2024-05-01,IT Hosting,Group Operations & Technology,1593606.82
+2024-05-01,IT Hosting,Retail Banking Netherlands,107549.35
+2024-05-01,IT Applications,Digital Bank (NL),964000.58
+2024-05-01,IT Applications,"Group Risk, Compliance & Finance",1386025.94
+2024-05-01,IT Security,Retail Banking Netherlands,308910.73
+2024-05-01,IT Services,Payments & Cards,241239.89
+2024-05-01,IT Services,Private Banking & Wealth (LU),173458.75
+2024-05-01,IT Hosting,Leasing & Consumer Finance,535235.26
+2024-05-01,IT Services,Digital Bank (NL),507138.37
+2024-05-01,IT Security,SME & Corporate Banking,55568.26
+2024-05-01,IT Services,"Group Risk, Compliance & Finance",238324.68
+2024-05-01,IT Services,Leasing & Consumer Finance,705952.33
+2024-05-01,IT Hosting,Digital Bank (NL),913941.0
+2024-05-01,IT Applications,Retail Banking Belgium,987388.35
+2024-05-01,IT Hosting,Payments & Cards,1539003.84
+2024-06-01,IT Security,Markets & Treasury,243550.34
+2024-06-01,IT Services,Private Banking & Wealth (LU),174281.48
+2024-06-01,IT Applications,"Group Risk, Compliance & Finance",1370280.94
+2024-06-01,IT Security,Retail Banking Netherlands,271798.67
+2024-06-01,IT Hosting,Markets & Treasury,899974.9
+2024-06-01,IT Services,Retail Banking Belgium,599210.12
+2024-06-01,IT Security,Payments & Cards,138892.82
+2024-06-01,IT Hosting,Group Operations & Technology,1552104.53
+2024-06-01,IT Services,Digital Bank (NL),443050.44
+2024-06-01,IT Applications,Retail Banking Netherlands,257761.19
+2024-06-01,IT Security,Digital Bank (NL),493450.12
+2024-06-01,IT Security,Retail Banking Belgium,199486.04
+2024-06-01,IT Hosting,Digital Bank (NL),847641.35
+2024-06-01,IT Hosting,Leasing & Consumer Finance,506365.58
+2024-06-01,IT Hosting,SME & Corporate Banking,412781.57
+2024-06-01,IT Services,"Group Risk, Compliance & Finance",220915.99
+2024-06-01,IT Applications,Markets & Treasury,1258007.87
+2024-06-01,IT Services,Leasing & Consumer Finance,700503.74
+2024-06-01,IT Security,SME & Corporate Banking,52180.89
+2024-06-01,IT Applications,Private Banking & Wealth (LU),159112.94
+2024-06-01,IT Applications,Payments & Cards,467651.24
+2024-06-01,IT Hosting,Retail Banking Belgium,952492.9
+2024-06-01,IT Security,Private Banking & Wealth (LU),148609.93
+2024-06-01,IT Applications,SME & Corporate Banking,1425846.22
+2024-06-01,IT Hosting,Retail Banking Netherlands,126212.5
+2024-06-01,IT Security,Group Operations & Technology,598985.58
+2024-06-01,IT Hosting,Payments & Cards,1395592.65
+2024-06-01,IT Applications,Leasing & Consumer Finance,689066.93
+2024-06-01,IT Hosting,Private Banking & Wealth (LU),357552.51
+2024-06-01,IT Applications,Retail Banking Belgium,948187.56
+2024-06-01,IT Services,Group Operations & Technology,1325183.33
+2024-06-01,IT Security,"Group Risk, Compliance & Finance",181991.51
+2024-06-01,IT Applications,Digital Bank (NL),949792.31
+2024-06-01,IT Hosting,"Group Risk, Compliance & Finance",76857.35
+2024-06-01,IT Services,Markets & Treasury,953695.16
+2024-06-01,IT Applications,Group Operations & Technology,1226266.75
+2024-06-01,IT Services,Payments & Cards,242407.79
+2024-07-01,IT Services,Leasing & Consumer Finance,684823.97
+2024-07-01,IT Security,"Group Risk, Compliance & Finance",168165.83
+2024-07-01,IT Services,Digital Bank (NL),458284.04
+2024-07-01,IT Security,Private Banking & Wealth (LU),146160.04
+2024-07-01,IT Applications,Retail Banking Netherlands,245388.83
+2024-07-01,IT Services,Markets & Treasury,863829.81
+2024-07-01,IT Security,SME & Corporate Banking,46026.57
+2024-07-01,IT Hosting,Retail Banking Belgium,895556.82
+2024-07-01,IT Hosting,Group Operations & Technology,1469487.36
+2024-07-01,IT Applications,Leasing & Consumer Finance,675638.98
+2024-07-01,IT Hosting,Leasing & Consumer Finance,484395.89
+2024-07-01,IT Services,Group Operations & Technology,1219835.57
+2024-07-01,IT Services,Retail Banking Belgium,605239.98
+2024-07-01,IT Applications,"Group Risk, Compliance & Finance",1257241.33
+2024-07-01,IT Services,Private Banking & Wealth (LU),173632.2
+2024-07-01,IT Hosting,Private Banking & Wealth (LU),329686.89
+2024-07-01,IT Hosting,Retail Banking Netherlands,113721.72
+2024-07-01,IT Security,Retail Banking Belgium,176671.86
+2024-07-01,IT Applications,Payments & Cards,417319.96
+2024-07-01,IT Applications,Markets & Treasury,1268210.67
+2024-07-01,IT Security,Payments & Cards,143455.79
+2024-07-01,IT Applications,Retail Banking Belgium,895651.09
+2024-07-01,IT Applications,Private Banking & Wealth (LU),165957.68
+2024-07-01,IT Security,Digital Bank (NL),476677.95
+2024-07-01,IT Services,Payments & Cards,248698.66
+2024-07-01,IT Applications,Digital Bank (NL),921065.84
+2024-07-01,IT Hosting,Digital Bank (NL),761810.34
+2024-07-01,IT Hosting,Payments & Cards,1360851.12
+2024-07-01,IT Applications,SME & Corporate Banking,1340703.0
+2024-07-01,IT Hosting,Markets & Treasury,866379.25
+2024-07-01,IT Security,Group Operations & Technology,566174.75
+2024-07-01,IT Security,Markets & Treasury,237587.11
+2024-07-01,IT Security,Retail Banking Netherlands,274621.54
+2024-07-01,IT Services,"Group Risk, Compliance & Finance",240747.44
+2024-07-01,IT Hosting,SME & Corporate Banking,380675.38
+2024-07-01,IT Applications,Group Operations & Technology,1290721.02
+2024-07-01,IT Hosting,"Group Risk, Compliance & Finance",74693.05
+2024-08-01,IT Services,Markets & Treasury,859088.66
+2024-08-01,IT Hosting,Markets & Treasury,813867.22
+2024-08-01,IT Security,SME & Corporate Banking,51704.9
+2024-08-01,IT Services,Group Operations & Technology,1161096.5
+2024-08-01,IT Hosting,"Group Risk, Compliance & Finance",80192.3
+2024-08-01,IT Applications,"Group Risk, Compliance & Finance",1154459.57
+2024-08-01,IT Services,"Group Risk, Compliance & Finance",199603.11
+2024-08-01,IT Applications,Digital Bank (NL),856362.59
+2024-08-01,IT Security,Group Operations & Technology,564212.14
+2024-08-01,IT Applications,Private Banking & Wealth (LU),164204.35
+2024-08-01,IT Hosting,Private Banking & Wealth (LU),293555.35
+2024-08-01,IT Security,Markets & Treasury,236019.86
+2024-08-01,IT Services,Payments & Cards,203904.13
+2024-08-01,IT Hosting,Leasing & Consumer Finance,463685.98
+2024-08-01,IT Hosting,Payments & Cards,1317065.85
+2024-08-01,IT Hosting,SME & Corporate Banking,378124.19
+2024-08-01,IT Security,"Group Risk, Compliance & Finance",160309.63
+2024-08-01,IT Security,Retail Banking Netherlands,270491.94
+2024-08-01,IT Security,Digital Bank (NL),482065.34
+2024-08-01,IT Hosting,Group Operations & Technology,1425079.22
+2024-08-01,IT Services,Retail Banking Belgium,604195.59
+2024-08-01,IT Applications,Retail Banking Belgium,834390.41
+2024-08-01,IT Applications,Markets & Treasury,1146894.1
+2024-08-01,IT Applications,Retail Banking Netherlands,218327.35
+2024-08-01,IT Hosting,Retail Banking Netherlands,120610.18
+2024-08-01,IT Services,Private Banking & Wealth (LU),150643.28
+2024-08-01,IT Services,Leasing & Consumer Finance,611700.17
+2024-08-01,IT Applications,Payments & Cards,404466.91
+2024-08-01,IT Applications,Group Operations & Technology,979815.8
+2024-08-01,IT Security,Retail Banking Belgium,175774.93
+2024-08-01,IT Hosting,Retail Banking Belgium,888810.1
+2024-08-01,IT Security,Private Banking & Wealth (LU),141500.93
+2024-08-01,IT Security,Payments & Cards,126609.48
+2024-08-01,IT Applications,Leasing & Consumer Finance,633337.16
+2024-08-01,IT Services,Digital Bank (NL),241901.15
+2024-08-01,IT Applications,SME & Corporate Banking,1287374.25
+2024-08-01,IT Hosting,Digital Bank (NL),813673.37
+2024-09-01,IT Security,Retail Banking Belgium,176563.74
+2024-09-01,IT Security,Retail Banking Netherlands,261937.19
+2024-09-01,IT Hosting,Retail Banking Netherlands,116841.03
+2024-09-01,IT Services,Digital Bank (NL),241041.14
+2024-09-01,IT Hosting,Markets & Treasury,806240.59
+2024-09-01,IT Applications,Leasing & Consumer Finance,661391.02
+2024-09-01,IT Applications,Private Banking & Wealth (LU),147867.52
+2024-09-01,IT Applications,Digital Bank (NL),818258.32
+2024-09-01,IT Services,Markets & Treasury,879549.44
+2024-09-01,IT Security,Group Operations & Technology,553017.05
+2024-09-01,IT Security,Markets & Treasury,232445.41
+2024-09-01,IT Hosting,Retail Banking Belgium,929844.08
+2024-09-01,IT Applications,Group Operations & Technology,1018527.58
+2024-09-01,IT Security,SME & Corporate Banking,51053.6
+2024-09-01,IT Services,"Group Risk, Compliance & Finance",192246.44
+2024-09-01,IT Applications,Retail Banking Netherlands,223318.84
+2024-09-01,IT Applications,Retail Banking Belgium,847838.57
+2024-09-01,IT Hosting,Private Banking & Wealth (LU),310915.14
+2024-09-01,IT Security,Digital Bank (NL),498064.64
+2024-09-01,IT Services,Retail Banking Belgium,559128.36
+2024-09-01,IT Applications,Markets & Treasury,1238554.36
+2024-09-01,IT Services,Payments & Cards,190992.93
+2024-09-01,IT Hosting,Digital Bank (NL),926602.48
+2024-09-01,IT Security,"Group Risk, Compliance & Finance",158088.01
+2024-09-01,IT Applications,"Group Risk, Compliance & Finance",1357187.92
+2024-09-01,IT Applications,SME & Corporate Banking,1262952.89
+2024-09-01,IT Hosting,"Group Risk, Compliance & Finance",72122.51
+2024-09-01,IT Hosting,Leasing & Consumer Finance,451792.88
+2024-09-01,IT Hosting,Group Operations & Technology,1434450.34
+2024-09-01,IT Applications,Payments & Cards,417422.65
+2024-09-01,IT Services,Private Banking & Wealth (LU),155533.28
+2024-09-01,IT Security,Payments & Cards,130021.67
+2024-09-01,IT Hosting,SME & Corporate Banking,405025.26
+2024-09-01,IT Services,Leasing & Consumer Finance,583698.02
+2024-09-01,IT Security,Private Banking & Wealth (LU),140621.51
+2024-09-01,IT Hosting,Payments & Cards,1352067.27
+2024-09-01,IT Services,Group Operations & Technology,1246506.88
+2024-10-01,IT Security,Digital Bank (NL),524168.16
+2024-10-01,IT Applications,SME & Corporate Banking,1362833.46
+2024-10-01,IT Security,Markets & Treasury,228657.92
+2024-10-01,IT Services,Group Operations & Technology,1278839.37
+2024-10-01,IT Services,Markets & Treasury,923889.08
+2024-10-01,IT Applications,Digital Bank (NL),904171.95
+2024-10-01,IT Security,SME & Corporate Banking,52540.57
+2024-10-01,IT Hosting,Markets & Treasury,831598.98
+2024-10-01,IT Applications,Markets & Treasury,1130145.65
+2024-10-01,IT Services,Leasing & Consumer Finance,625178.21
+2024-10-01,IT Security,Group Operations & Technology,565730.02
+2024-10-01,IT Security,Payments & Cards,130846.46
+2024-10-01,IT Security,Retail Banking Belgium,182153.23
+2024-10-01,IT Services,Digital Bank (NL),246331.83
+2024-10-01,IT Hosting,Retail Banking Netherlands,117352.34
+2024-10-01,IT Security,Private Banking & Wealth (LU),142774.44
+2024-10-01,IT Applications,Leasing & Consumer Finance,670468.5
+2024-10-01,IT Applications,Group Operations & Technology,1005983.77
+2024-10-01,IT Services,"Group Risk, Compliance & Finance",215045.46
+2024-10-01,IT Hosting,Payments & Cards,1424783.31
+2024-10-01,IT Hosting,Retail Banking Belgium,891265.98
+2024-10-01,IT Hosting,Group Operations & Technology,1310042.88
+2024-10-01,IT Hosting,Private Banking & Wealth (LU),318016.07
+2024-10-01,IT Hosting,"Group Risk, Compliance & Finance",80994.79
+2024-10-01,IT Applications,"Group Risk, Compliance & Finance",1326726.22
+2024-10-01,IT Security,Retail Banking Netherlands,275287.09
+2024-10-01,IT Hosting,SME & Corporate Banking,387931.0
+2024-10-01,IT Hosting,Leasing & Consumer Finance,495319.74
+2024-10-01,IT Applications,Retail Banking Netherlands,230695.69
+2024-10-01,IT Applications,Private Banking & Wealth (LU),152489.09
+2024-10-01,IT Services,Retail Banking Belgium,580639.85
+2024-10-01,IT Applications,Payments & Cards,405964.55
+2024-10-01,IT Hosting,Digital Bank (NL),938992.12
+2024-10-01,IT Services,Private Banking & Wealth (LU),175634.72
+2024-10-01,IT Security,"Group Risk, Compliance & Finance",168041.31
+2024-10-01,IT Services,Payments & Cards,237444.21
+2024-10-01,IT Applications,Retail Banking Belgium,835274.24
+2024-11-01,IT Security,Retail Banking Netherlands,282324.79
+2024-11-01,IT Applications,Leasing & Consumer Finance,670379.84
+2024-11-01,IT Hosting,Group Operations & Technology,1525936.32
+2024-11-01,IT Applications,"Group Risk, Compliance & Finance",1285272.77
+2024-11-01,IT Applications,Retail Banking Belgium,906897.96
+2024-11-01,IT Services,"Group Risk, Compliance & Finance",210140.1
+2024-11-01,IT Hosting,SME & Corporate Banking,424340.03
+2024-11-01,IT Services,Leasing & Consumer Finance,627681.65
+2024-11-01,IT Security,Group Operations & Technology,588159.25
+2024-11-01,IT Applications,SME & Corporate Banking,1293090.71
+2024-11-01,IT Hosting,"Group Risk, Compliance & Finance",81906.05
+2024-11-01,IT Security,SME & Corporate Banking,57035.71
+2024-11-01,IT Security,Digital Bank (NL),523372.59
+2024-11-01,IT Applications,Digital Bank (NL),964641.8
+2024-11-01,IT Applications,Retail Banking Netherlands,232633.65
+2024-11-01,IT Services,Retail Banking Belgium,594253.62
+2024-11-01,IT Hosting,Payments & Cards,1455862.68
+2024-11-01,IT Hosting,Digital Bank (NL),1024757.67
+2024-11-01,IT Hosting,Leasing & Consumer Finance,496614.37
+2024-11-01,IT Hosting,Retail Banking Netherlands,120883.41
+2024-11-01,IT Services,Group Operations & Technology,1319890.72
+2024-11-01,IT Hosting,Private Banking & Wealth (LU),325300.2
+2024-11-01,IT Security,Payments & Cards,141346.3
+2024-11-01,IT Services,Markets & Treasury,888156.22
+2024-11-01,IT Security,Private Banking & Wealth (LU),151583.79
+2024-11-01,IT Security,Retail Banking Belgium,199745.02
+2024-11-01,IT Applications,Payments & Cards,463795.63
+2024-11-01,IT Security,"Group Risk, Compliance & Finance",173973.59
+2024-11-01,IT Services,Digital Bank (NL),269619.93
+2024-11-01,IT Hosting,Markets & Treasury,865945.36
+2024-11-01,IT Security,Markets & Treasury,267405.44
+2024-11-01,IT Applications,Group Operations & Technology,948710.66
+2024-11-01,IT Hosting,Retail Banking Belgium,996018.9
+2024-11-01,IT Services,Payments & Cards,222249.15
+2024-11-01,IT Applications,Private Banking & Wealth (LU),158117.1
+2024-11-01,IT Applications,Markets & Treasury,1215899.34
+2024-11-01,IT Services,Private Banking & Wealth (LU),180290.13
+2024-12-01,IT Services,Markets & Treasury,987404.75
+2024-12-01,IT Applications,Leasing & Consumer Finance,732376.38
+2024-12-01,IT Applications,Markets & Treasury,1468660.77
+2024-12-01,IT Hosting,Digital Bank (NL),1069725.4
+2024-12-01,IT Applications,Private Banking & Wealth (LU),187433.59
+2024-12-01,IT Services,Group Operations & Technology,1328608.64
+2024-12-01,IT Security,"Group Risk, Compliance & Finance",211873.15
+2024-12-01,IT Services,Payments & Cards,262791.65
+2024-12-01,IT Hosting,Markets & Treasury,994136.57
+2024-12-01,IT Applications,SME & Corporate Banking,1580560.26
+2024-12-01,IT Services,Private Banking & Wealth (LU),182520.53
+2024-12-01,IT Applications,Digital Bank (NL),1050443.66
+2024-12-01,IT Applications,Payments & Cards,530155.46
+2024-12-01,IT Security,Retail Banking Netherlands,327893.87
+2024-12-01,IT Security,Markets & Treasury,287945.56
+2024-12-01,IT Security,Digital Bank (NL),618088.16
+2024-12-01,IT Services,Leasing & Consumer Finance,702539.22
+2024-12-01,IT Security,Payments & Cards,162739.86
+2024-12-01,IT Hosting,Retail Banking Netherlands,126568.76
+2024-12-01,IT Hosting,Group Operations & Technology,1790909.45
+2024-12-01,IT Security,Retail Banking Belgium,229663.28
+2024-12-01,IT Hosting,"Group Risk, Compliance & Finance",93535.58
+2024-12-01,IT Security,SME & Corporate Banking,57809.8
+2024-12-01,IT Applications,Retail Banking Netherlands,286863.73
+2024-12-01,IT Security,Private Banking & Wealth (LU),181165.51
+2024-12-01,IT Services,Retail Banking Belgium,697392.79
+2024-12-01,IT Applications,"Group Risk, Compliance & Finance",1590798.72
+2024-12-01,IT Services,"Group Risk, Compliance & Finance",241711.71
+2024-12-01,IT Applications,Group Operations & Technology,1138068.77
+2024-12-01,IT Hosting,Leasing & Consumer Finance,582680.52
+2024-12-01,IT Hosting,Retail Banking Belgium,1109101.65
+2024-12-01,IT Security,Group Operations & Technology,706449.25
+2024-12-01,IT Services,Digital Bank (NL),289209.1
+2024-12-01,IT Hosting,SME & Corporate Banking,495331.77
+2024-12-01,IT Applications,Retail Banking Belgium,989894.17
+2024-12-01,IT Hosting,Private Banking & Wealth (LU),422124.88
+2024-12-01,IT Hosting,Payments & Cards,1724177.15
+2025-01-01,IT Security,"Group Risk, Compliance & Finance",199913.55
+2025-01-01,IT Security,Markets & Treasury,283406.79
+2025-01-01,IT Security,Private Banking & Wealth (LU),201849.57
+2025-01-01,IT Hosting,SME & Corporate Banking,471508.45
+2025-01-01,IT Applications,Retail Banking Belgium,1008039.5
+2025-01-01,IT Applications,Markets & Treasury,1446924.31
+2025-01-01,IT Hosting,Group Operations & Technology,1611129.8
+2025-01-01,IT Hosting,Digital Bank (NL),1057976.02
+2025-01-01,IT Security,Retail Banking Netherlands,317446.98
+2025-01-01,IT Security,SME & Corporate Banking,71574.48
+2025-01-01,IT Security,Retail Banking Belgium,245439.99
+2025-01-01,IT Applications,Private Banking & Wealth (LU),177516.9
+2025-01-01,IT Security,Digital Bank (NL),595928.59
+2025-01-01,IT Applications,Payments & Cards,530397.92
+2025-01-01,IT Applications,Group Operations & Technology,1130682.74
+2025-01-01,IT Services,Payments & Cards,489908.31
+2025-01-01,IT Services,Retail Banking Belgium,679027.16
+2025-01-01,IT Services,Digital Bank (NL),285243.56
+2025-01-01,IT Hosting,Payments & Cards,1695979.1
+2025-01-01,IT Applications,Retail Banking Netherlands,263599.27
+2025-01-01,IT Applications,Digital Bank (NL),1063316.74
+2025-01-01,IT Security,Payments & Cards,165798.66
+2025-01-01,IT Applications,Leasing & Consumer Finance,811775.78
+2025-01-01,IT Applications,SME & Corporate Banking,1545371.46
+2025-01-01,IT Services,Leasing & Consumer Finance,687031.92
+2025-01-01,IT Services,Markets & Treasury,964194.23
+2025-01-01,IT Services,Group Operations & Technology,1458938.14
+2025-01-01,IT Hosting,Leasing & Consumer Finance,547506.55
+2025-01-01,IT Hosting,Markets & Treasury,998702.95
+2025-01-01,IT Hosting,Private Banking & Wealth (LU),365178.03
+2025-01-01,IT Security,Group Operations & Technology,682588.74
+2025-01-01,IT Services,"Group Risk, Compliance & Finance",234202.95
+2025-01-01,IT Applications,"Group Risk, Compliance & Finance",1567429.57
+2025-01-01,IT Hosting,"Group Risk, Compliance & Finance",93742.17
+2025-01-01,IT Services,Private Banking & Wealth (LU),195194.32
+2025-01-01,IT Hosting,Retail Banking Belgium,1140167.92
+2025-01-01,IT Hosting,Retail Banking Netherlands,156545.79
+2025-02-01,IT Hosting,Private Banking & Wealth (LU),415273.14
+2025-02-01,IT Hosting,Retail Banking Belgium,1253527.88
+2025-02-01,IT Hosting,Payments & Cards,1810356.78
+2025-02-01,IT Security,Retail Banking Belgium,223496.13
+2025-02-01,IT Security,Payments & Cards,150976.27
+2025-02-01,IT Security,Group Operations & Technology,695660.28
+2025-02-01,IT Hosting,Retail Banking Netherlands,132362.01
+2025-02-01,IT Applications,Digital Bank (NL),1051397.44
+2025-02-01,IT Services,Group Operations & Technology,1467257.14
+2025-02-01,IT Security,"Group Risk, Compliance & Finance",210219.69
+2025-02-01,IT Services,Leasing & Consumer Finance,711078.51
+2025-02-01,IT Hosting,"Group Risk, Compliance & Finance",98300.0
+2025-02-01,IT Applications,Leasing & Consumer Finance,838330.81
+2025-02-01,IT Applications,Group Operations & Technology,1228338.66
+2025-02-01,IT Services,Private Banking & Wealth (LU),177927.98
+2025-02-01,IT Applications,Payments & Cards,530256.09
+2025-02-01,IT Security,Digital Bank (NL),581237.58
+2025-02-01,IT Applications,Markets & Treasury,1538431.47
+2025-02-01,IT Hosting,Group Operations & Technology,1788508.37
+2025-02-01,IT Services,Retail Banking Belgium,768250.95
+2025-02-01,IT Applications,SME & Corporate Banking,1642024.51
+2025-02-01,IT Security,Markets & Treasury,307679.81
+2025-02-01,IT Hosting,Digital Bank (NL),1121228.73
+2025-02-01,IT Hosting,SME & Corporate Banking,511868.39
+2025-02-01,IT Security,Private Banking & Wealth (LU),196324.98
+2025-02-01,IT Services,Payments & Cards,513760.7
+2025-02-01,IT Applications,Retail Banking Netherlands,284732.19
+2025-02-01,IT Security,Retail Banking Netherlands,345260.8
+2025-02-01,IT Services,Markets & Treasury,886260.22
+2025-02-01,IT Security,SME & Corporate Banking,55982.65
+2025-02-01,IT Applications,Private Banking & Wealth (LU),196079.75
+2025-02-01,IT Hosting,Leasing & Consumer Finance,589069.18
+2025-02-01,IT Hosting,Markets & Treasury,950429.9
+2025-02-01,IT Services,"Group Risk, Compliance & Finance",256633.59
+2025-02-01,IT Applications,Retail Banking Belgium,1015077.09
+2025-02-01,IT Services,Digital Bank (NL),318778.41
+2025-02-01,IT Applications,"Group Risk, Compliance & Finance",1635515.91
+2025-03-01,IT Applications,Markets & Treasury,1481472.13
+2025-03-01,IT Security,"Group Risk, Compliance & Finance",222065.3
+2025-03-01,IT Hosting,Retail Banking Netherlands,161569.64
+2025-03-01,IT Services,Retail Banking Belgium,734597.79
+2025-03-01,IT Hosting,"Group Risk, Compliance & Finance",101480.46
+2025-03-01,IT Security,Private Banking & Wealth (LU),204973.0
+2025-03-01,IT Hosting,Retail Banking Belgium,1019964.37
+2025-03-01,IT Security,Markets & Treasury,289250.04
+2025-03-01,IT Applications,Digital Bank (NL),1096469.04
+2025-03-01,IT Applications,"Group Risk, Compliance & Finance",1557580.48
+2025-03-01,IT Security,SME & Corporate Banking,63470.14
+2025-03-01,IT Security,Payments & Cards,164777.58
+2025-03-01,IT Services,Private Banking & Wealth (LU),208729.33
+2025-03-01,IT Hosting,Digital Bank (NL),1111123.49
+2025-03-01,IT Services,"Group Risk, Compliance & Finance",233279.68
+2025-03-01,IT Services,Leasing & Consumer Finance,709607.02
+2025-03-01,IT Security,Retail Banking Netherlands,334661.38
+2025-03-01,IT Security,Group Operations & Technology,696015.2
+2025-03-01,IT Hosting,Leasing & Consumer Finance,586091.77
+2025-03-01,IT Hosting,Payments & Cards,1794013.45
+2025-03-01,IT Hosting,Group Operations & Technology,1928001.35
+2025-03-01,IT Applications,SME & Corporate Banking,1633738.89
+2025-03-01,IT Applications,Retail Banking Netherlands,273478.66
+2025-03-01,IT Hosting,Markets & Treasury,1040169.31
+2025-03-01,IT Applications,Private Banking & Wealth (LU),192813.21
+2025-03-01,IT Services,Digital Bank (NL),320598.39
+2025-03-01,IT Services,Markets & Treasury,828950.66
+2025-03-01,IT Security,Digital Bank (NL),620821.27
+2025-03-01,IT Applications,Retail Banking Belgium,1065031.55
+2025-03-01,IT Services,Group Operations & Technology,1499437.96
+2025-03-01,IT Hosting,SME & Corporate Banking,515429.7
+2025-03-01,IT Applications,Payments & Cards,575581.05
+2025-03-01,IT Hosting,Private Banking & Wealth (LU),450322.65
+2025-03-01,IT Applications,Group Operations & Technology,1142540.27
+2025-03-01,IT Applications,Leasing & Consumer Finance,889130.83
+2025-03-01,IT Security,Retail Banking Belgium,250990.92
+2025-03-01,IT Services,Payments & Cards,507082.89
+2025-04-01,IT Applications,Digital Bank (NL),1089874.15
+2025-04-01,IT Hosting,Payments & Cards,1909546.01
+2025-04-01,IT Services,Markets & Treasury,902943.96
+2025-04-01,IT Security,SME & Corporate Banking,67187.49
+2025-04-01,IT Security,Digital Bank (NL),631331.75
+2025-04-01,IT Applications,Group Operations & Technology,642020.65
+2025-04-01,IT Services,"Group Risk, Compliance & Finance",259154.98
+2025-04-01,IT Hosting,Private Banking & Wealth (LU),404924.8
+2025-04-01,IT Services,Retail Banking Belgium,664161.73
+2025-04-01,IT Security,"Group Risk, Compliance & Finance",221152.09
+2025-04-01,IT Hosting,Markets & Treasury,1010702.06
+2025-04-01,IT Hosting,Retail Banking Belgium,1125107.54
+2025-04-01,IT Applications,"Group Risk, Compliance & Finance",1611849.41
+2025-04-01,IT Applications,SME & Corporate Banking,1620218.97
+2025-04-01,IT Hosting,Group Operations & Technology,1760094.69
+2025-04-01,IT Services,Private Banking & Wealth (LU),190950.5
+2025-04-01,IT Security,Retail Banking Netherlands,336810.45
+2025-04-01,IT Applications,Payments & Cards,1257959.91
+2025-04-01,IT Security,Private Banking & Wealth (LU),176269.93
+2025-04-01,IT Security,Retail Banking Belgium,226556.88
+2025-04-01,IT Applications,Leasing & Consumer Finance,915653.34
+2025-04-01,IT Hosting,Digital Bank (NL),1141092.8
+2025-04-01,IT Hosting,"Group Risk, Compliance & Finance",103844.28
+2025-04-01,IT Security,Group Operations & Technology,705231.87
+2025-04-01,IT Services,Group Operations & Technology,1456586.91
+2025-04-01,IT Applications,Markets & Treasury,1505829.1
+2025-04-01,IT Services,Payments & Cards,466577.21
+2025-04-01,IT Hosting,Retail Banking Netherlands,151675.67
+2025-04-01,IT Hosting,SME & Corporate Banking,541441.69
+2025-04-01,IT Applications,Private Banking & Wealth (LU),197122.99
+2025-04-01,IT Applications,Retail Banking Netherlands,925291.09
+2025-04-01,IT Applications,Retail Banking Belgium,1063347.67
+2025-04-01,IT Security,Markets & Treasury,309262.16
+2025-04-01,IT Services,Digital Bank (NL),295562.56
+2025-04-01,IT Hosting,Leasing & Consumer Finance,704210.1
+2025-04-01,IT Security,Payments & Cards,175226.14
+2025-04-01,IT Services,Leasing & Consumer Finance,714874.51
+2025-05-01,IT Services,Retail Banking Belgium,637544.81
+2025-05-01,IT Hosting,Retail Banking Belgium,1107416.75
+2025-05-01,IT Security,Private Banking & Wealth (LU),185138.19
+2025-05-01,IT Applications,Retail Banking Belgium,995855.44
+2025-05-01,IT Security,SME & Corporate Banking,67371.71
+2025-05-01,IT Applications,Markets & Treasury,1495959.48
+2025-05-01,IT Security,Group Operations & Technology,711675.88
+2025-05-01,IT Applications,Payments & Cards,1177227.77
+2025-05-01,IT Hosting,Payments & Cards,1665116.74
+2025-05-01,IT Applications,Retail Banking Netherlands,812045.27
+2025-05-01,IT Services,"Group Risk, Compliance & Finance",245672.31
+2025-05-01,IT Services,Digital Bank (NL),286663.28
+2025-05-01,IT Security,Payments & Cards,164125.36
+2025-05-01,IT Applications,SME & Corporate Banking,1568797.16
+2025-05-01,IT Hosting,Digital Bank (NL),1122174.12
+2025-05-01,IT Services,Payments & Cards,503730.74
+2025-05-01,IT Security,Markets & Treasury,272319.89
+2025-05-01,IT Hosting,Group Operations & Technology,1665182.86
+2025-05-01,IT Hosting,Private Banking & Wealth (LU),402793.59
+2025-05-01,IT Services,Group Operations & Technology,1462127.06
+2025-05-01,IT Hosting,Markets & Treasury,1032730.21
+2025-05-01,IT Hosting,Retail Banking Netherlands,137523.35
+2025-05-01,IT Security,"Group Risk, Compliance & Finance",203964.49
+2025-05-01,IT Applications,"Group Risk, Compliance & Finance",1596931.27
+2025-05-01,IT Applications,Private Banking & Wealth (LU),177240.19
+2025-05-01,IT Services,Private Banking & Wealth (LU),190136.52
+2025-05-01,IT Security,Digital Bank (NL),630036.59
+2025-05-01,IT Security,Retail Banking Belgium,227896.69
+2025-05-01,IT Applications,Digital Bank (NL),1005289.58
+2025-05-01,IT Applications,Group Operations & Technology,648433.16
+2025-05-01,IT Hosting,Leasing & Consumer Finance,567831.61
+2025-05-01,IT Applications,Leasing & Consumer Finance,812603.74
+2025-05-01,IT Services,Leasing & Consumer Finance,677405.31
+2025-05-01,IT Services,Markets & Treasury,818215.83
+2025-05-01,IT Hosting,"Group Risk, Compliance & Finance",98051.23
+2025-05-01,IT Security,Retail Banking Netherlands,351882.82
+2025-05-01,IT Hosting,SME & Corporate Banking,499826.69
+2025-06-01,IT Applications,Payments & Cards,1268703.5
+2025-06-01,IT Security,Private Banking & Wealth (LU),175815.51
+2025-06-01,IT Hosting,Group Operations & Technology,1626553.15
+2025-06-01,IT Hosting,Payments & Cards,1568239.39
+2025-06-01,IT Hosting,Retail Banking Netherlands,130911.05
+2025-06-01,IT Services,Leasing & Consumer Finance,674784.84
+2025-06-01,IT Services,Group Operations & Technology,1410256.81
+2025-06-01,IT Applications,"Group Risk, Compliance & Finance",1628361.38
+2025-06-01,IT Hosting,Leasing & Consumer Finance,596939.96
+2025-06-01,IT Applications,Digital Bank (NL),1021144.26
+2025-06-01,IT Security,Markets & Treasury,307325.69
+2025-06-01,IT Security,Payments & Cards,154553.41
+2025-06-01,IT Security,"Group Risk, Compliance & Finance",202904.0
+2025-06-01,IT Applications,SME & Corporate Banking,1416166.22
+2025-06-01,IT Applications,Group Operations & Technology,622273.16
+2025-06-01,IT Hosting,Private Banking & Wealth (LU),350033.61
+2025-06-01,IT Security,SME & Corporate Banking,66147.71
+2025-06-01,IT Services,"Group Risk, Compliance & Finance",251824.95
+2025-06-01,IT Security,Group Operations & Technology,674008.91
+2025-06-01,IT Applications,Markets & Treasury,1363053.5
+2025-06-01,IT Applications,Leasing & Consumer Finance,814159.11
+2025-06-01,IT Hosting,Retail Banking Belgium,1121693.34
+2025-06-01,IT Services,Retail Banking Belgium,679513.5
+2025-06-01,IT Hosting,SME & Corporate Banking,450446.9
+2025-06-01,IT Security,Retail Banking Belgium,226312.27
+2025-06-01,IT Applications,Retail Banking Belgium,991228.14
+2025-06-01,IT Hosting,Digital Bank (NL),1104429.54
+2025-06-01,IT Security,Retail Banking Netherlands,339350.02
+2025-06-01,IT Applications,Private Banking & Wealth (LU),175529.03
+2025-06-01,IT Security,Digital Bank (NL),597601.39
+2025-06-01,IT Services,Markets & Treasury,893396.42
+2025-06-01,IT Services,Private Banking & Wealth (LU),184752.63
+2025-06-01,IT Hosting,"Group Risk, Compliance & Finance",97567.62
+2025-06-01,IT Services,Payments & Cards,463713.4
+2025-06-01,IT Applications,Retail Banking Netherlands,794394.67
+2025-06-01,IT Services,Digital Bank (NL),235532.86
+2025-06-01,IT Hosting,Markets & Treasury,998891.2
+2025-07-01,IT Services,Retail Banking Belgium,625688.8
+2025-07-01,IT Hosting,Payments & Cards,1561476.42
+2025-07-01,IT Security,Digital Bank (NL),585581.45
+2025-07-01,IT Services,Leasing & Consumer Finance,630243.03
+2025-07-01,IT Security,"Group Risk, Compliance & Finance",190660.84
+2025-07-01,IT Security,Markets & Treasury,259578.57
+2025-07-01,IT Services,Payments & Cards,405651.49
+2025-07-01,IT Hosting,Digital Bank (NL),964614.4
+2025-07-01,IT Applications,Digital Bank (NL),941579.5
+2025-07-01,IT Security,Group Operations & Technology,667764.67
+2025-07-01,IT Security,Payments & Cards,153133.49
+2025-07-01,IT Applications,Private Banking & Wealth (LU),170124.35
+2025-07-01,IT Applications,Retail Banking Netherlands,789010.01
+2025-07-01,IT Security,SME & Corporate Banking,64618.09
+2025-07-01,IT Applications,Payments & Cards,1629932.43
+2025-07-01,IT Applications,Group Operations & Technology,577560.06
+2025-07-01,IT Hosting,Retail Banking Netherlands,118022.79
+2025-07-01,IT Services,Private Banking & Wealth (LU),168921.32
+2025-07-01,IT Services,"Group Risk, Compliance & Finance",218632.39
+2025-07-01,IT Hosting,Markets & Treasury,964071.94
+2025-07-01,IT Services,Group Operations & Technology,1308775.19
+2025-07-01,IT Hosting,"Group Risk, Compliance & Finance",85900.45
+2025-07-01,IT Services,Digital Bank (NL),265480.21
+2025-07-01,IT Security,Retail Banking Netherlands,315058.07
+2025-07-01,IT Hosting,Group Operations & Technology,1566944.1
+2025-07-01,IT Applications,SME & Corporate Banking,1365622.95
+2025-07-01,IT Applications,"Group Risk, Compliance & Finance",1444570.09
+2025-07-01,IT Hosting,Retail Banking Belgium,1044118.26
+2025-07-01,IT Applications,Leasing & Consumer Finance,828813.92
+2025-07-01,IT Security,Retail Banking Belgium,227152.92
+2025-07-01,IT Hosting,SME & Corporate Banking,447038.79
+2025-07-01,IT Services,Markets & Treasury,741699.3
+2025-07-01,IT Hosting,Leasing & Consumer Finance,579102.03
+2025-07-01,IT Applications,Retail Banking Belgium,873405.82
+2025-07-01,IT Hosting,Private Banking & Wealth (LU),344011.98
+2025-07-01,IT Security,Private Banking & Wealth (LU),179570.94
+2025-07-01,IT Applications,Markets & Treasury,1356749.07
+2025-08-01,IT Applications,Group Operations & Technology,593637.46
+2025-08-01,IT Services,Private Banking & Wealth (LU),166689.96
+2025-08-01,IT Services,Digital Bank (NL),265961.13
+2025-08-01,IT Hosting,Group Operations & Technology,1537987.48
+2025-08-01,IT Services,Retail Banking Belgium,695278.96
+2025-08-01,IT Security,Payments & Cards,161745.34
+2025-08-01,IT Applications,Markets & Treasury,1342290.44
+2025-08-01,IT Security,Private Banking & Wealth (LU),172179.2
+2025-08-01,IT Applications,Payments & Cards,1630232.61
+2025-08-01,IT Hosting,Payments & Cards,1502734.26
+2025-08-01,IT Security,Digital Bank (NL),562403.08
+2025-08-01,IT Hosting,Retail Banking Netherlands,126973.94
+2025-08-01,IT Security,Markets & Treasury,257946.36
+2025-08-01,IT Applications,Private Banking & Wealth (LU),163080.24
+2025-08-01,IT Hosting,"Group Risk, Compliance & Finance",87609.84
+2025-08-01,IT Applications,Digital Bank (NL),1029313.3
+2025-08-01,IT Services,Payments & Cards,449064.92
+2025-08-01,IT Services,Group Operations & Technology,1210138.22
+2025-08-01,IT Security,Retail Banking Belgium,208899.61
+2025-08-01,IT Hosting,Digital Bank (NL),1029205.9
+2025-08-01,IT Security,"Group Risk, Compliance & Finance",189916.21
+2025-08-01,IT Hosting,Markets & Treasury,907056.46
+2025-08-01,IT Services,Markets & Treasury,755069.32
+2025-08-01,IT Applications,"Group Risk, Compliance & Finance",1257191.67
+2025-08-01,IT Applications,Leasing & Consumer Finance,704886.26
+2025-08-01,IT Applications,Retail Banking Belgium,938730.84
+2025-08-01,IT Security,Group Operations & Technology,649546.44
+2025-08-01,IT Applications,Retail Banking Netherlands,736625.01
+2025-08-01,IT Security,SME & Corporate Banking,56072.29
+2025-08-01,IT Applications,SME & Corporate Banking,1390263.16
+2025-08-01,IT Hosting,SME & Corporate Banking,433601.24
+2025-08-01,IT Hosting,Leasing & Consumer Finance,539511.05
+2025-08-01,IT Hosting,Private Banking & Wealth (LU),374548.35
+2025-08-01,IT Services,Leasing & Consumer Finance,631433.07
+2025-08-01,IT Security,Retail Banking Netherlands,315238.24
+2025-08-01,IT Services,"Group Risk, Compliance & Finance",196107.83
+2025-08-01,IT Hosting,Retail Banking Belgium,971523.44
+2025-09-01,IT Applications,Retail Banking Netherlands,750640.94
+2025-09-01,IT Security,Retail Banking Netherlands,318588.43
+2025-09-01,IT Applications,Payments & Cards,1535133.24
+2025-09-01,IT Services,Group Operations & Technology,1292248.94
+2025-09-01,IT Applications,Digital Bank (NL),934841.76
+2025-09-01,IT Services,Leasing & Consumer Finance,634164.28
+2025-09-01,IT Applications,Private Banking & Wealth (LU),164214.13
+2025-09-01,IT Hosting,Private Banking & Wealth (LU),340434.02
+2025-09-01,IT Hosting,Leasing & Consumer Finance,573753.88
+2025-09-01,IT Hosting,Markets & Treasury,863431.23
+2025-09-01,IT Hosting,"Group Risk, Compliance & Finance",84757.03
+2025-09-01,IT Security,Digital Bank (NL),541052.92
+2025-09-01,IT Services,Markets & Treasury,736817.02
+2025-09-01,IT Hosting,Group Operations & Technology,1500352.1
+2025-09-01,IT Hosting,Payments & Cards,1474017.73
+2025-09-01,IT Services,Retail Banking Belgium,685350.92
+2025-09-01,IT Security,Private Banking & Wealth (LU),166083.62
+2025-09-01,IT Services,Digital Bank (NL),243844.9
+2025-09-01,IT Applications,SME & Corporate Banking,1401193.15
+2025-09-01,IT Services,Payments & Cards,410498.4
+2025-09-01,IT Services,Private Banking & Wealth (LU),189829.69
+2025-09-01,IT Security,Retail Banking Belgium,213100.93
+2025-09-01,IT Applications,Group Operations & Technology,554631.3
+2025-09-01,IT Applications,Markets & Treasury,1320037.37
+2025-09-01,IT Security,Group Operations & Technology,658904.87
+2025-09-01,IT Applications,Retail Banking Belgium,896245.71
+2025-09-01,IT Hosting,Retail Banking Netherlands,113495.5
+2025-09-01,IT Security,"Group Risk, Compliance & Finance",192926.23
+2025-09-01,IT Security,Markets & Treasury,268603.11
+2025-09-01,IT Security,SME & Corporate Banking,61284.16
+2025-09-01,IT Security,Payments & Cards,137975.17
+2025-09-01,IT Hosting,SME & Corporate Banking,430014.18
+2025-09-01,IT Applications,"Group Risk, Compliance & Finance",1256597.32
+2025-09-01,IT Hosting,Retail Banking Belgium,1101460.34
+2025-09-01,IT Hosting,Digital Bank (NL),992506.72
+2025-09-01,IT Applications,Leasing & Consumer Finance,738559.81
+2025-09-01,IT Services,"Group Risk, Compliance & Finance",207945.52
+2025-10-01,IT Security,Digital Bank (NL),523776.12
+2025-10-01,IT Services,Retail Banking Belgium,602037.84
+2025-10-01,IT Security,Payments & Cards,158764.17
+2025-10-01,IT Security,Group Operations & Technology,673240.38
+2025-10-01,IT Security,"Group Risk, Compliance & Finance",202163.56
+2025-10-01,IT Security,Private Banking & Wealth (LU),162342.56
+2025-10-01,IT Security,Markets & Treasury,285948.11
+2025-10-01,IT Security,Retail Banking Belgium,233061.0
+2025-10-01,IT Hosting,Retail Banking Netherlands,138167.92
+2025-10-01,IT Hosting,Group Operations & Technology,1635852.11
+2025-10-01,IT Services,Group Operations & Technology,1264072.52
+2025-10-01,IT Hosting,Retail Banking Belgium,1035964.03
+2025-10-01,IT Security,SME & Corporate Banking,56913.18
+2025-10-01,IT Applications,Markets & Treasury,1347354.93
+2025-10-01,IT Hosting,Leasing & Consumer Finance,539530.51
+2025-10-01,IT Hosting,Digital Bank (NL),1039050.59
+2025-10-01,IT Applications,Retail Banking Belgium,938751.03
+2025-10-01,IT Applications,Leasing & Consumer Finance,752170.82
+2025-10-01,IT Hosting,Private Banking & Wealth (LU),327647.39
+2025-10-01,IT Services,Leasing & Consumer Finance,648267.21
+2025-10-01,IT Applications,SME & Corporate Banking,1469223.83
+2025-10-01,IT Services,"Group Risk, Compliance & Finance",212919.89
+2025-10-01,IT Services,Private Banking & Wealth (LU),172100.87
+2025-10-01,IT Services,Payments & Cards,427165.94
+2025-10-01,IT Hosting,"Group Risk, Compliance & Finance",83715.4
+2025-10-01,IT Applications,Retail Banking Netherlands,829371.27
+2025-10-01,IT Hosting,Markets & Treasury,884756.26
+2025-10-01,IT Hosting,Payments & Cards,1567563.19
+2025-10-01,IT Security,Retail Banking Netherlands,315972.05
+2025-10-01,IT Applications,Payments & Cards,1614946.27
+2025-10-01,IT Hosting,SME & Corporate Banking,450122.95
+2025-10-01,IT Applications,Private Banking & Wealth (LU),169719.72
+2025-10-01,IT Applications,"Group Risk, Compliance & Finance",1299147.46
+2025-10-01,IT Services,Markets & Treasury,796973.05
+2025-10-01,IT Applications,Digital Bank (NL),1008251.49
+2025-10-01,IT Applications,Group Operations & Technology,542601.72
+2025-10-01,IT Services,Digital Bank (NL),274481.73
+2025-11-01,IT Services,Digital Bank (NL),293364.92
+2025-11-01,IT Hosting,Private Banking & Wealth (LU),375925.86
+2025-11-01,IT Security,Retail Banking Belgium,232457.51
+2025-11-01,IT Security,Markets & Treasury,276030.49
+2025-11-01,IT Services,Private Banking & Wealth (LU),184025.48
+2025-11-01,IT Applications,Retail Banking Belgium,1001982.83
+2025-11-01,IT Services,Retail Banking Belgium,670950.03
+2025-11-01,IT Applications,Group Operations & Technology,586610.45
+2025-11-01,IT Services,Group Operations & Technology,1364814.45
+2025-11-01,IT Security,SME & Corporate Banking,65311.3
+2025-11-01,IT Applications,Private Banking & Wealth (LU),155067.49
+2025-11-01,IT Hosting,Digital Bank (NL),1135036.91
+2025-11-01,IT Applications,Digital Bank (NL),841166.57
+2025-11-01,IT Hosting,Retail Banking Belgium,1121805.37
+2025-11-01,IT Security,Digital Bank (NL),581860.29
+2025-11-01,IT Hosting,Payments & Cards,1653592.27
+2025-11-01,IT Services,"Group Risk, Compliance & Finance",233643.02
+2025-11-01,IT Hosting,Retail Banking Netherlands,137492.95
+2025-11-01,IT Applications,SME & Corporate Banking,1443314.32
+2025-11-01,IT Security,Retail Banking Netherlands,325376.04
+2025-11-01,IT Applications,Retail Banking Netherlands,784384.93
+2025-11-01,IT Hosting,SME & Corporate Banking,451558.8
+2025-11-01,IT Applications,"Group Risk, Compliance & Finance",1407542.42
+2025-11-01,IT Security,Group Operations & Technology,681867.74
+2025-11-01,IT Hosting,Leasing & Consumer Finance,602969.52
+2025-11-01,IT Security,Private Banking & Wealth (LU),194224.21
+2025-11-01,IT Applications,Leasing & Consumer Finance,835189.67
+2025-11-01,IT Applications,Payments & Cards,1842692.56
+2025-11-01,IT Security,"Group Risk, Compliance & Finance",205777.17
+2025-11-01,IT Services,Payments & Cards,446400.63
+2025-11-01,IT Hosting,Markets & Treasury,923487.98
+2025-11-01,IT Security,Payments & Cards,149129.75
+2025-11-01,IT Services,Markets & Treasury,876628.05
+2025-11-01,IT Services,Leasing & Consumer Finance,659455.47
+2025-11-01,IT Hosting,"Group Risk, Compliance & Finance",85341.75
+2025-11-01,IT Hosting,Group Operations & Technology,1694353.24
+2025-11-01,IT Applications,Markets & Treasury,1317310.04
+2025-12-01,IT Security,Payments & Cards,219757.0
+2025-12-01,IT Security,Markets & Treasury,343518.76
+2025-12-01,IT Security,Group Operations & Technology,779357.26
+2025-12-01,IT Applications,Group Operations & Technology,685269.49
+2025-12-01,IT Applications,"Group Risk, Compliance & Finance",2195302.99
+2025-12-01,IT Applications,Digital Bank (NL),960375.99
+2025-12-01,IT Hosting,Markets & Treasury,1074825.68
+2025-12-01,IT Applications,Retail Banking Netherlands,915571.7
+2025-12-01,IT Services,Leasing & Consumer Finance,773528.89
+2025-12-01,IT Applications,Private Banking & Wealth (LU),198000.72
+2025-12-01,IT Hosting,SME & Corporate Banking,589527.62
+2025-12-01,IT Security,"Group Risk, Compliance & Finance",246862.32
+2025-12-01,IT Applications,SME & Corporate Banking,1689210.95
+2025-12-01,IT Security,Private Banking & Wealth (LU),178787.04
+2025-12-01,IT Security,Retail Banking Netherlands,391957.64
+2025-12-01,IT Hosting,Payments & Cards,1955069.73
+2025-12-01,IT Hosting,Digital Bank (NL),1174391.24
+2025-12-01,IT Applications,Retail Banking Belgium,1135301.38
+2025-12-01,IT Applications,Markets & Treasury,1548133.43
+2025-12-01,IT Applications,Payments & Cards,1973943.68
+2025-12-01,IT Hosting,Leasing & Consumer Finance,664301.21
+2025-12-01,IT Security,Digital Bank (NL),687849.57
+2025-12-01,IT Hosting,"Group Risk, Compliance & Finance",109835.0
+2025-12-01,IT Hosting,Private Banking & Wealth (LU),467754.91
+2025-12-01,IT Services,Markets & Treasury,946718.07
+2025-12-01,IT Services,Payments & Cards,478418.71
+2025-12-01,IT Applications,Leasing & Consumer Finance,942554.79
+2025-12-01,IT Hosting,Retail Banking Belgium,1292297.73
+2025-12-01,IT Security,SME & Corporate Banking,67256.8
+2025-12-01,IT Services,Digital Bank (NL),270937.6
+2025-12-01,IT Hosting,Retail Banking Netherlands,154812.22
+2025-12-01,IT Security,Retail Banking Belgium,261694.61
+2025-12-01,IT Services,Group Operations & Technology,1498006.23
+2025-12-01,IT Services,Retail Banking Belgium,701208.23
+2025-12-01,IT Hosting,Group Operations & Technology,1873654.89
+2025-12-01,IT Services,Private Banking & Wealth (LU),209760.09
+2025-12-01,IT Services,"Group Risk, Compliance & Finance",233380.32
+2026-01-01,IT Applications,"Group Risk, Compliance & Finance",2144748.5
+2026-01-01,IT Applications,Group Operations & Technology,634280.42
+2026-01-01,IT Applications,Retail Banking Netherlands,846907.4
+2026-01-01,IT Security,Payments & Cards,187367.64
+2026-01-01,IT Applications,SME & Corporate Banking,1573297.9
+2026-01-01,IT Security,Markets & Treasury,335092.09
+2026-01-01,IT Services,Private Banking & Wealth (LU),218328.98
+2026-01-01,IT Hosting,Leasing & Consumer Finance,658140.6
+2026-01-01,IT Hosting,Payments & Cards,1901553.18
+2026-01-01,IT Hosting,Retail Banking Belgium,1165287.31
+2026-01-01,IT Services,Leasing & Consumer Finance,751149.36
+2026-01-01,IT Services,Digital Bank (NL),277655.25
+2026-01-01,IT Security,Private Banking & Wealth (LU),202287.89
+2026-01-01,IT Security,Retail Banking Belgium,271484.23
+2026-01-01,IT Security,Digital Bank (NL),736501.14
+2026-01-01,IT Applications,Retail Banking Belgium,1105296.03
+2026-01-01,IT Applications,Payments & Cards,1888717.82
+2026-01-01,IT Hosting,Digital Bank (NL),1170227.95
+2026-01-01,IT Security,SME & Corporate Banking,62667.78
+2026-01-01,IT Security,"Group Risk, Compliance & Finance",239007.99
+2026-01-01,IT Applications,Leasing & Consumer Finance,856198.13
+2026-01-01,IT Hosting,Markets & Treasury,1073762.25
+2026-01-01,IT Hosting,Retail Banking Netherlands,153003.15
+2026-01-01,IT Services,Retail Banking Belgium,756511.09
+2026-01-01,IT Applications,Markets & Treasury,1438683.27
+2026-01-01,IT Applications,Private Banking & Wealth (LU),201234.91
+2026-01-01,IT Services,"Group Risk, Compliance & Finance",219894.67
+2026-01-01,IT Hosting,"Group Risk, Compliance & Finance",100760.91
+2026-01-01,IT Applications,Digital Bank (NL),955617.45
+2026-01-01,IT Security,Retail Banking Netherlands,383425.73
+2026-01-01,IT Hosting,Private Banking & Wealth (LU),421127.75
+2026-01-01,IT Services,Payments & Cards,480587.38
+2026-01-01,IT Hosting,Group Operations & Technology,1923623.55
+2026-01-01,IT Services,Markets & Treasury,857442.56
+2026-01-01,IT Security,Group Operations & Technology,758263.93
+2026-01-01,IT Hosting,SME & Corporate Banking,565735.75
+2026-01-01,IT Services,Group Operations & Technology,1520774.3
+2026-02-01,IT Applications,"Group Risk, Compliance & Finance",2374760.41
+2026-02-01,IT Hosting,Leasing & Consumer Finance,639574.91
+2026-02-01,IT Hosting,Markets & Treasury,1069850.71
+2026-02-01,IT Hosting,SME & Corporate Banking,527697.32
+2026-02-01,IT Hosting,Retail Banking Netherlands,161822.5
+2026-02-01,IT Hosting,Digital Bank (NL),1155195.41
+2026-02-01,IT Hosting,Retail Banking Belgium,1226603.63
+2026-02-01,IT Security,Markets & Treasury,342501.22
+2026-02-01,IT Services,Markets & Treasury,1038026.7
+2026-02-01,IT Security,Private Banking & Wealth (LU),222637.89
+2026-02-01,IT Services,Retail Banking Belgium,823496.23
+2026-02-01,IT Hosting,Private Banking & Wealth (LU),445409.99
+2026-02-01,IT Security,Retail Banking Belgium,281116.05
+2026-02-01,IT Hosting,Group Operations & Technology,1994242.94
+2026-02-01,IT Security,Payments & Cards,183609.31
+2026-02-01,IT Applications,Leasing & Consumer Finance,963423.78
+2026-02-01,IT Security,Digital Bank (NL),723684.07
+2026-02-01,IT Hosting,"Group Risk, Compliance & Finance",100368.04
+2026-02-01,IT Security,"Group Risk, Compliance & Finance",243058.51
+2026-02-01,IT Applications,Payments & Cards,2019606.56
+2026-02-01,IT Services,Digital Bank (NL),326964.66
+2026-02-01,IT Services,Leasing & Consumer Finance,735931.78
+2026-02-01,IT Applications,Retail Banking Netherlands,917632.18
+2026-02-01,IT Security,Group Operations & Technology,870894.08
+2026-02-01,IT Services,Payments & Cards,504442.95
+2026-02-01,IT Applications,Markets & Treasury,1561750.07
+2026-02-01,IT Hosting,Payments & Cards,1978670.81
+2026-02-01,IT Applications,Group Operations & Technology,674969.43
+2026-02-01,IT Services,Group Operations & Technology,1506919.66
+2026-02-01,IT Applications,Digital Bank (NL),899040.91
+2026-02-01,IT Applications,Retail Banking Belgium,1099729.58
+2026-02-01,IT Services,"Group Risk, Compliance & Finance",253453.3
+2026-02-01,IT Services,Private Banking & Wealth (LU),219913.67
+2026-02-01,IT Applications,SME & Corporate Banking,1728925.32
+2026-02-01,IT Security,SME & Corporate Banking,70699.25
+2026-02-01,IT Applications,Private Banking & Wealth (LU),187097.04
+2026-02-01,IT Security,Retail Banking Netherlands,386732.11
+2026-03-01,IT Security,Retail Banking Netherlands,419805.56
+2026-03-01,IT Security,Payments & Cards,188284.09
+2026-03-01,IT Hosting,Group Operations & Technology,2066312.5
+2026-03-01,IT Applications,SME & Corporate Banking,1786965.38
+2026-03-01,IT Services,"Group Risk, Compliance & Finance",281969.97
+2026-03-01,IT Applications,Markets & Treasury,1577241.88
+2026-03-01,IT Hosting,Digital Bank (NL),1223800.15
+2026-03-01,IT Services,Payments & Cards,491746.09
+2026-03-01,IT Hosting,Payments & Cards,1968952.04
+2026-03-01,IT Applications,"Group Risk, Compliance & Finance",2274693.47
+2026-03-01,IT Security,Group Operations & Technology,868486.6
+2026-03-01,IT Services,Retail Banking Belgium,773256.35
+2026-03-01,IT Security,Private Banking & Wealth (LU),217347.91
+2026-03-01,IT Hosting,Retail Banking Belgium,1355118.92
+2026-03-01,IT Hosting,Private Banking & Wealth (LU),469638.33
+2026-03-01,IT Applications,Private Banking & Wealth (LU),207154.81
+2026-03-01,IT Applications,Leasing & Consumer Finance,964660.51
+2026-03-01,IT Hosting,SME & Corporate Banking,544906.69
+2026-03-01,IT Security,Digital Bank (NL),735494.2
+2026-03-01,IT Applications,Digital Bank (NL),943134.63
+2026-03-01,IT Applications,Retail Banking Netherlands,950146.66
+2026-03-01,IT Services,Group Operations & Technology,1642310.87
+2026-03-01,IT Services,Private Banking & Wealth (LU),175862.12
+2026-03-01,IT Hosting,Markets & Treasury,1238377.29
+2026-03-01,IT Services,Markets & Treasury,991037.38
+2026-03-01,IT Hosting,Leasing & Consumer Finance,693781.08
+2026-03-01,IT Hosting,"Group Risk, Compliance & Finance",113023.18
+2026-03-01,IT Applications,Payments & Cards,2081809.13
+2026-03-01,IT Applications,Group Operations & Technology,648962.08
+2026-03-01,IT Security,Markets & Treasury,344034.63
+2026-03-01,IT Security,Retail Banking Belgium,277171.71
+2026-03-01,IT Services,Leasing & Consumer Finance,804243.22
+2026-03-01,IT Hosting,Retail Banking Netherlands,158802.34
+2026-03-01,IT Security,"Group Risk, Compliance & Finance",251821.69
+2026-03-01,IT Services,Digital Bank (NL),323202.47
+2026-03-01,IT Security,SME & Corporate Banking,62368.55
+2026-03-01,IT Applications,Retail Banking Belgium,1193449.54
+2026-04-01,IT Security,Group Operations & Technology,884389.59
+2026-04-01,IT Services,Leasing & Consumer Finance,737995.26
+2026-04-01,IT Applications,Markets & Treasury,1613485.63
+2026-04-01,IT Hosting,Private Banking & Wealth (LU),463608.52
+2026-04-01,IT Applications,Retail Banking Belgium,1102353.49
+2026-04-01,IT Applications,Group Operations & Technology,704457.87
+2026-04-01,IT Hosting,Leasing & Consumer Finance,652426.94
+2026-04-01,IT Services,Payments & Cards,516262.71
+2026-04-01,IT Security,Retail Banking Belgium,269096.95
+2026-04-01,IT Services,Group Operations & Technology,1513100.83
+2026-04-01,IT Services,"Group Risk, Compliance & Finance",261135.07
+2026-04-01,IT Services,Private Banking & Wealth (LU),196696.32
+2026-04-01,IT Security,Retail Banking Netherlands,402346.88
+2026-04-01,IT Hosting,Retail Banking Netherlands,159504.45
+2026-04-01,IT Applications,"Group Risk, Compliance & Finance",2153579.38
+2026-04-01,IT Security,SME & Corporate Banking,71053.6
+2026-04-01,IT Security,Markets & Treasury,343736.29
+2026-04-01,IT Hosting,Group Operations & Technology,2048048.57
+2026-04-01,IT Hosting,"Group Risk, Compliance & Finance",110757.69
+2026-04-01,IT Hosting,Payments & Cards,1976242.8
+2026-04-01,IT Services,Markets & Treasury,1008551.17
+2026-04-01,IT Hosting,Markets & Treasury,1168730.59
+2026-04-01,IT Applications,Digital Bank (NL),996692.05
+2026-04-01,IT Applications,Payments & Cards,2082121.86
+2026-04-01,IT Security,Digital Bank (NL),752998.56
+2026-04-01,IT Applications,Leasing & Consumer Finance,911954.31
+2026-04-01,IT Applications,Private Banking & Wealth (LU),206362.28
+2026-04-01,IT Applications,SME & Corporate Banking,1832349.43
+2026-04-01,IT Hosting,SME & Corporate Banking,577651.47
+2026-04-01,IT Applications,Retail Banking Netherlands,849044.44
+2026-04-01,IT Security,"Group Risk, Compliance & Finance",251642.11
+2026-04-01,IT Security,Payments & Cards,190963.99
+2026-04-01,IT Services,Retail Banking Belgium,735435.66
+2026-04-01,IT Security,Private Banking & Wealth (LU),207382.98
+2026-04-01,IT Hosting,Digital Bank (NL),1327226.26
+2026-04-01,IT Hosting,Retail Banking Belgium,1372565.33
+2026-04-01,IT Services,Digital Bank (NL),273443.92
+2026-05-01,IT Applications,Digital Bank (NL),878815.65
+2026-05-01,IT Security,Markets & Treasury,342269.08
+2026-05-01,IT Services,Group Operations & Technology,1474077.03
+2026-05-01,IT Services,Leasing & Consumer Finance,720443.61
+2026-05-01,IT Security,Retail Banking Netherlands,394645.83
+2026-05-01,IT Hosting,Private Banking & Wealth (LU),430094.76
+2026-05-01,IT Applications,Leasing & Consumer Finance,936721.28
+2026-05-01,IT Hosting,Markets & Treasury,1184237.96
+2026-05-01,IT Hosting,Group Operations & Technology,2054309.75
+2026-05-01,IT Services,Digital Bank (NL),267487.04
+2026-05-01,IT Hosting,Retail Banking Belgium,1251779.47
+2026-05-01,IT Security,Digital Bank (NL),703004.48
+2026-05-01,IT Security,Payments & Cards,190339.3
+2026-05-01,IT Applications,"Group Risk, Compliance & Finance",2013467.65
+2026-05-01,IT Security,SME & Corporate Banking,69352.26
+2026-05-01,IT Security,"Group Risk, Compliance & Finance",258576.83
+2026-05-01,IT Services,Payments & Cards,506298.59
+2026-05-01,IT Services,Markets & Treasury,862744.75
+2026-05-01,IT Hosting,Retail Banking Netherlands,175460.52
+2026-05-01,IT Hosting,Payments & Cards,2054093.37
+2026-05-01,IT Applications,Group Operations & Technology,665619.33
+2026-05-01,IT Security,Private Banking & Wealth (LU),211926.22
+2026-05-01,IT Services,"Group Risk, Compliance & Finance",253646.42
+2026-05-01,IT Hosting,"Group Risk, Compliance & Finance",105880.01
+2026-05-01,IT Hosting,Digital Bank (NL),1278964.73
+2026-05-01,IT Applications,Retail Banking Belgium,1122351.73
+2026-05-01,IT Security,Group Operations & Technology,874074.94
+2026-05-01,IT Applications,Private Banking & Wealth (LU),193736.45
+2026-05-01,IT Security,Retail Banking Belgium,272562.24
+2026-05-01,IT Applications,SME & Corporate Banking,1690025.92
+2026-05-01,IT Applications,Markets & Treasury,1538280.61
+2026-05-01,IT Hosting,SME & Corporate Banking,565117.53
+2026-05-01,IT Services,Retail Banking Belgium,754752.61
+2026-05-01,IT Applications,Payments & Cards,1984788.03
+2026-05-01,IT Hosting,Leasing & Consumer Finance,659605.44
+2026-05-01,IT Applications,Retail Banking Netherlands,900225.08
+2026-05-01,IT Services,Private Banking & Wealth (LU),221560.26
+2026-06-01,IT Hosting,Private Banking & Wealth (LU),399706.71
+2026-06-01,IT Security,Retail Banking Belgium,271392.63
+2026-06-01,IT Security,Retail Banking Netherlands,394043.01
+2026-06-01,IT Applications,Group Operations & Technology,638918.6
+2026-06-01,IT Hosting,Retail Banking Belgium,1175930.68
+2026-06-01,IT Security,"Group Risk, Compliance & Finance",235706.08
+2026-06-01,IT Security,SME & Corporate Banking,69825.85
+2026-06-01,IT Hosting,Retail Banking Netherlands,161093.87
+2026-06-01,IT Applications,Payments & Cards,1924061.01
+2026-06-01,IT Security,Private Banking & Wealth (LU),220669.17
+2026-06-01,IT Hosting,Payments & Cards,1762860.89
+2026-06-01,IT Applications,Private Banking & Wealth (LU),188133.96
+2026-06-01,IT Services,Retail Banking Belgium,735557.49
+2026-06-01,IT Applications,Digital Bank (NL),902725.64
+2026-06-01,IT Applications,SME & Corporate Banking,1646139.02
+2026-06-01,IT Services,Digital Bank (NL),291664.5
+2026-06-01,IT Services,Markets & Treasury,954335.38
+2026-06-01,IT Hosting,"Group Risk, Compliance & Finance",109115.75
+2026-06-01,IT Applications,Leasing & Consumer Finance,872920.43
+2026-06-01,IT Security,Digital Bank (NL),684273.85
+2026-06-01,IT Hosting,Leasing & Consumer Finance,632189.77
+2026-06-01,IT Hosting,SME & Corporate Banking,528084.04
+2026-06-01,IT Hosting,Markets & Treasury,1039010.71
+2026-06-01,IT Security,Markets & Treasury,329827.75
+2026-06-01,IT Security,Group Operations & Technology,771088.17
+2026-06-01,IT Applications,Markets & Treasury,1479849.12
+2026-06-01,IT Services,Leasing & Consumer Finance,709707.87
+2026-06-01,IT Applications,"Group Risk, Compliance & Finance",2004597.84
+2026-06-01,IT Security,Payments & Cards,184707.8
+2026-06-01,IT Services,Payments & Cards,457508.53
+2026-06-01,IT Hosting,Digital Bank (NL),1183525.34
+2026-06-01,IT Services,Private Banking & Wealth (LU),216228.06
+2026-06-01,IT Services,Group Operations & Technology,1473459.53
+2026-06-01,IT Services,"Group Risk, Compliance & Finance",213833.19
+2026-06-01,IT Hosting,Group Operations & Technology,1864453.02
+2026-06-01,IT Applications,Retail Banking Belgium,1016601.71
+2026-06-01,IT Applications,Retail Banking Netherlands,918478.38

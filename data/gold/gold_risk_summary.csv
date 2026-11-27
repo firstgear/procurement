@@ -1,0 +1,28 @@
+risk_domain,risk_rating,assessments,suppliers,open_items
+Business continuity / exit,High,2,2,2
+Business continuity / exit,Low,8,8,4
+Business continuity / exit,Medium,5,5,1
+Concentration,Critical,6,6,0
+Concentration,High,8,8,3
+Concentration,Low,5,5,3
+Concentration,Medium,2,2,0
+Cyber security,Critical,2,2,0
+Cyber security,High,5,5,2
+Cyber security,Low,7,7,3
+Cyber security,Medium,5,5,3
+Data privacy (GDPR),Critical,5,5,3
+Data privacy (GDPR),High,4,4,2
+Data privacy (GDPR),Low,7,7,5
+Data privacy (GDPR),Medium,4,4,2
+ESG / Responsible procurement,Critical,2,2,0
+ESG / Responsible procurement,High,8,8,3
+ESG / Responsible procurement,Low,8,8,3
+ESG / Responsible procurement,Medium,2,2,0
+Financial viability,Critical,3,3,1
+Financial viability,High,8,8,3
+Financial viability,Low,9,9,2
+Financial viability,Medium,6,6,3
+ICT third-party risk (DORA),Critical,9,9,2
+ICT third-party risk (DORA),High,5,5,3
+ICT third-party risk (DORA),Low,12,12,5
+ICT third-party risk (DORA),Medium,1,1,0

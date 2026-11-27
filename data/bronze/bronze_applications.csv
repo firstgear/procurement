@@ -1,0 +1,181 @@
+application_id,application_name,business_unit_id,supplier_id,category,criticality,hosting_model,data_classification,user_count,go_live_year,contains_pii,ai_enabled
+APP0001,Core Risk Engine 7,BU009,SUP042,IT Security,High,SaaS,Confidential,2265,2013,false,false
+APP0002,Data KYC Onboarding 2,BU005,SUP024,IT Applications,Medium,SaaS,Public,6176,2022,true,true
+APP0003,Unified AML Monitoring 4,BU006,SUP038,IT Security,High,SaaS,Internal,3580,2021,true,true
+APP0004,Data CRM 8,BU004,SUP027,IT Applications,Low,Public cloud,Internal,6118,2025,false,false
+APP0005,Core Payments Hub 4,BU005,SUP034,IT Security,High,Public cloud,Internal,7222,2022,false,true
+APP0006,Secure Treasury 6,BU005,SUP013,IT Applications,Medium,SaaS,Confidential,1138,2020,false,true
+APP0007,Secure General Ledger 2,BU005,SUP032,IT Security,Critical,SaaS,Internal,2652,2014,true,false
+APP0008,Unified Card Issuing 5,BU010,SUP025,IT Applications,High,SaaS,Restricted,3356,2018,false,true
+APP0009,Open KYC Onboarding 2,BU005,SUP012,IT Applications,High,Public cloud,Internal,4582,2025,true,false
+APP0010,Digital Core Banking 8,BU003,SUP014,IT Applications,Medium,SaaS,Confidential,2539,2013,false,true
+APP0011,Group Wealth Portal 3,BU007,SUP011,IT Applications,Medium,On-premise,Internal,879,2015,false,false
+APP0012,Open Risk Engine 3,BU004,SUP002,IT Hosting,Medium,On-premise,Internal,4982,2019,true,false
+APP0013,Secure Identity 8,BU002,SUP008,IT Hosting,Critical,Private cloud,Confidential,7939,2023,false,false
+APP0014,Data Identity 6,BU005,SUP038,IT Security,Medium,SaaS,Public,5898,2022,true,false
+APP0015,Retail Payments Hub 8,BU003,SUP040,IT Security,Critical,SaaS,Confidential,1243,2022,true,false
+APP0016,Secure Regulatory Reporting 5,BU010,SUP037,IT Security,Low,SaaS,Public,1410,2015,true,false
+APP0017,Unified Wealth Portal 7,BU002,SUP041,IT Security,Medium,SaaS,Restricted,4657,2012,false,true
+APP0018,Core CRM 4,BU005,SUP031,IT Applications,Low,SaaS,Confidential,4076,2021,false,true
+APP0019,Smart Card Issuing 2,BU010,SUP041,IT Security,Critical,SaaS,Internal,5079,2022,false,false
+APP0020,Secure Wealth Portal 4,BU002,SUP018,IT Applications,Medium,Private cloud,Public,5315,2013,false,false
+APP0021,Unified Regulatory Reporting 8,BU003,SUP020,IT Applications,Medium,Public cloud,Internal,6944,2013,true,false
+APP0022,Smart Treasury 2,BU010,SUP016,IT Applications,High,SaaS,Confidential,6730,2023,true,true
+APP0023,Retail General Ledger 3,BU006,SUP020,IT Applications,Critical,SaaS,Restricted,2496,2020,true,true
+APP0024,Group CRM 1,BU005,SUP007,IT Hosting,Critical,SaaS,Public,3445,2020,false,false
+APP0025,Retail Regulatory Reporting 7,BU004,SUP035,IT Security,Medium,SaaS,Internal,6812,2024,true,false
+APP0026,Core KYC Onboarding 3,BU010,SUP010,IT Applications,Critical,Public cloud,Internal,764,2023,true,false
+APP0027,Open Risk Engine 2,BU001,SUP029,IT Applications,Medium,Private cloud,Confidential,7836,2020,false,true
+APP0028,Open Credit Decisioning 7,BU009,SUP027,IT Applications,Medium,Public cloud,Internal,5495,2020,true,true
+APP0029,Cloud Card Issuing 3,BU005,SUP019,IT Applications,High,SaaS,Internal,2952,2018,false,true
+APP0030,Retail Lease Admin 4,BU008,SUP016,IT Applications,Low,SaaS,Confidential,7684,2023,false,false
+APP0031,Cloud Payments Hub 2,BU006,SUP024,IT Applications,Medium,SaaS,Confidential,5884,2019,true,false
+APP0032,Smart Payments Hub 1,BU007,SUP037,IT Security,Medium,On-premise,Internal,7680,2025,false,false
+APP0033,Open Wealth Portal 1,BU008,SUP019,IT Applications,Medium,Public cloud,Public,2041,2019,true,false
+APP0034,Unified Card Issuing 5,BU001,SUP026,IT Applications,High,Private cloud,Confidential,4151,2018,false,false
+APP0035,Core Contact Center 4,BU002,SUP036,IT Security,Critical,SaaS,Confidential,5269,2014,true,false
+APP0036,Group Regulatory Reporting 3,BU009,SUP029,IT Applications,High,SaaS,Internal,7691,2014,false,false
+APP0037,Smart General Ledger 8,BU004,SUP031,IT Applications,Medium,Private cloud,Confidential,7490,2013,false,false
+APP0038,Cloud Lease Admin 7,BU009,SUP016,IT Applications,Critical,Public cloud,Internal,3835,2020,false,true
+APP0039,Cloud KYC Onboarding 8,BU005,SUP005,IT Hosting,Medium,SaaS,Internal,3679,2019,false,true
+APP0040,Unified Lease Admin 3,BU004,SUP039,IT Security,Low,Private cloud,Internal,5332,2025,false,false
+APP0041,Core Treasury 2,BU001,SUP027,IT Applications,Low,SaaS,Confidential,1941,2023,false,false
+APP0042,Cloud Core Banking 1,BU010,SUP009,IT Hosting,Critical,Public cloud,Restricted,7706,2015,false,true
+APP0043,Group CRM 7,BU009,SUP029,IT Applications,Low,Private cloud,Public,5591,2018,true,false
+APP0044,Core Regulatory Reporting 7,BU006,SUP009,IT Hosting,Medium,SaaS,Confidential,443,2014,true,false
+APP0045,Core Credit Decisioning 1,BU010,SUP022,IT Applications,Medium,SaaS,Restricted,4938,2018,true,true
+APP0046,Smart General Ledger 4,BU008,SUP030,IT Applications,Low,Private cloud,Confidential,6984,2020,true,false
+APP0047,Unified Credit Decisioning 3,BU004,SUP023,IT Applications,Medium,On-premise,Internal,5200,2018,true,false
+APP0048,Open CRM 3,BU002,SUP022,IT Applications,Critical,SaaS,Internal,6288,2020,false,false
+APP0049,Smart Lease Admin 5,BU005,SUP007,IT Hosting,High,SaaS,Internal,2549,2018,true,false
+APP0050,Smart Card Issuing 6,BU004,SUP020,IT Applications,Medium,Public cloud,Internal,1985,2023,true,false
+APP0051,Smart Lease Admin 7,BU007,SUP023,IT Applications,High,Private cloud,Restricted,5898,2023,true,false
+APP0052,Data Identity 4,BU003,SUP022,IT Applications,Medium,SaaS,Public,6950,2023,true,true
+APP0053,Data Regulatory Reporting 1,BU004,SUP024,IT Applications,High,SaaS,Restricted,5946,2021,true,true
+APP0054,Smart Card Issuing 3,BU003,SUP036,IT Security,Critical,On-premise,Restricted,3607,2022,true,false
+APP0055,Unified Wealth Portal 3,BU008,SUP007,IT Hosting,High,SaaS,Confidential,105,2018,true,false
+APP0056,Cloud Lease Admin 7,BU010,SUP007,IT Hosting,Medium,On-premise,Internal,4033,2018,true,true
+APP0057,Secure AML Monitoring 8,BU008,SUP036,IT Security,High,SaaS,Restricted,1222,2025,true,true
+APP0058,Group AML Monitoring 4,BU002,SUP002,IT Hosting,Medium,SaaS,Internal,6727,2023,false,false
+APP0059,Core Mortgage Origination 6,BU007,SUP018,IT Applications,Medium,Public cloud,Internal,2945,2025,true,false
+APP0060,Secure Treasury 8,BU007,SUP036,IT Security,Medium,Public cloud,Restricted,3086,2016,true,false
+APP0061,Open Lease Admin 6,BU002,SUP022,IT Applications,High,SaaS,Internal,5054,2016,true,false
+APP0062,Digital AML Monitoring 5,BU007,SUP009,IT Hosting,High,SaaS,Internal,1378,2021,false,false
+APP0063,Group Lease Admin 6,BU007,SUP034,IT Security,High,Public cloud,Restricted,7228,2020,false,true
+APP0064,Unified Regulatory Reporting 5,BU006,SUP033,IT Security,High,Public cloud,Restricted,875,2025,true,false
+APP0065,Cloud Core Banking 3,BU008,SUP041,IT Security,High,Private cloud,Confidential,346,2024,true,false
+APP0066,Unified KYC Onboarding 1,BU003,SUP042,IT Security,Medium,Public cloud,Restricted,2143,2024,false,true
+APP0067,Digital Mobile Banking 8,BU004,SUP003,IT Hosting,Critical,Public cloud,Confidential,5408,2012,false,false
+APP0068,Digital Core Banking 5,BU004,SUP037,IT Security,High,Private cloud,Public,7614,2019,false,true
+APP0069,Unified Card Issuing 3,BU005,SUP032,IT Security,Low,Private cloud,Internal,1916,2022,true,false
+APP0070,Smart KYC Onboarding 8,BU005,SUP036,IT Security,High,SaaS,Public,5406,2016,false,false
+APP0071,Secure Regulatory Reporting 5,BU010,SUP023,IT Applications,High,Public cloud,Restricted,1111,2023,false,false
+APP0072,Data Wealth Portal 2,BU005,SUP030,IT Applications,High,SaaS,Public,2819,2014,true,false
+APP0073,Secure AML Monitoring 8,BU007,SUP041,IT Security,High,Private cloud,Confidential,7674,2025,false,true
+APP0074,Data Identity 5,BU006,SUP012,IT Applications,Low,Public cloud,Confidential,4966,2021,true,true
+APP0075,Retail Mobile Banking 1,BU004,SUP013,IT Applications,High,Public cloud,Confidential,2280,2020,true,false
+APP0076,Cloud Lease Admin 7,BU010,SUP033,IT Security,Medium,On-premise,Confidential,3772,2014,false,true
+APP0077,Smart Risk Engine 8,BU007,SUP018,IT Applications,Low,SaaS,Restricted,3475,2022,true,true
+APP0078,Cloud Payments Hub 5,BU006,SUP005,IT Hosting,High,SaaS,Public,6818,2013,true,true
+APP0079,Data Lease Admin 4,BU007,SUP038,IT Security,High,SaaS,Public,3165,2016,false,true
+APP0080,Core Credit Decisioning 3,BU002,SUP005,IT Hosting,High,SaaS,Confidential,3748,2023,true,false
+APP0081,Unified Treasury 3,BU003,SUP026,IT Applications,High,SaaS,Restricted,1841,2018,true,false
+APP0082,Data CRM 2,BU002,SUP003,IT Hosting,Critical,On-premise,Public,7464,2014,true,true
+APP0083,Smart Payments Hub 2,BU007,SUP030,IT Applications,High,Private cloud,Public,4729,2015,false,true
+APP0084,Cloud Regulatory Reporting 3,BU009,SUP036,IT Security,Low,On-premise,Confidential,7746,2020,false,false
+APP0085,Group Credit Decisioning 1,BU009,SUP031,IT Applications,High,SaaS,Internal,4813,2020,true,true
+APP0086,Group Mobile Banking 2,BU008,SUP014,IT Applications,Critical,Public cloud,Confidential,2425,2022,true,false
+APP0087,Digital Regulatory Reporting 6,BU006,SUP007,IT Hosting,Critical,SaaS,Confidential,5550,2013,true,true
+APP0088,Data Lease Admin 2,BU006,SUP042,IT Security,Medium,Private cloud,Restricted,3332,2019,false,true
+APP0089,Cloud CRM 3,BU001,SUP031,IT Applications,Medium,Private cloud,Public,5315,2012,true,false
+APP0090,Digital Data Platform 5,BU009,SUP026,IT Applications,Medium,SaaS,Confidential,4270,2022,false,false
+APP0091,Smart Wealth Portal 8,BU010,SUP031,IT Applications,High,Private cloud,Confidential,119,2017,true,false
+APP0092,Secure KYC Onboarding 2,BU007,SUP018,IT Applications,Medium,On-premise,Internal,5462,2014,false,false
+APP0093,Group Treasury 6,BU003,SUP011,IT Applications,High,SaaS,Confidential,7029,2013,false,false
+APP0094,Group Card Issuing 8,BU010,SUP032,IT Security,Critical,Private cloud,Confidential,4032,2013,true,false
+APP0095,Data Lease Admin 7,BU001,SUP020,IT Applications,Low,Private cloud,Internal,5760,2020,false,false
+APP0096,Smart KYC Onboarding 8,BU004,SUP014,IT Applications,Medium,Public cloud,Internal,2717,2017,true,true
+APP0097,Secure Core Banking 1,BU002,SUP014,IT Applications,Medium,SaaS,Public,7640,2018,false,true
+APP0098,Secure General Ledger 5,BU005,SUP032,IT Security,High,Public cloud,Internal,1041,2012,true,false
+APP0099,Digital Treasury 2,BU007,SUP011,IT Applications,High,SaaS,Confidential,2034,2016,false,false
+APP0100,Smart Lease Admin 1,BU007,SUP037,IT Security,Low,SaaS,Internal,1794,2019,true,false
+APP0101,Digital Credit Decisioning 1,BU007,SUP032,IT Security,Medium,SaaS,Restricted,2040,2017,false,true
+APP0102,Digital Mobile Banking 7,BU009,SUP025,IT Applications,High,Private cloud,Internal,4834,2025,true,false
+APP0103,Retail General Ledger 5,BU002,SUP031,IT Applications,High,SaaS,Internal,1452,2014,false,false
+APP0104,Smart Treasury 5,BU006,SUP011,IT Applications,High,SaaS,Internal,2383,2014,false,false
+APP0105,Secure Identity 4,BU008,SUP001,IT Hosting,Medium,Public cloud,Internal,4247,2017,true,false
+APP0106,Digital AML Monitoring 2,BU001,SUP006,IT Hosting,Low,Public cloud,Internal,1331,2015,true,true
+APP0107,Unified Wealth Portal 1,BU010,SUP007,IT Hosting,High,SaaS,Confidential,3730,2021,false,false
+APP0108,Retail Regulatory Reporting 2,BU009,SUP008,IT Hosting,High,On-premise,Internal,4482,2012,true,false
+APP0109,Group Mortgage Origination 7,BU007,SUP028,IT Applications,Medium,On-premise,Internal,1711,2016,true,false
+APP0110,Data Identity 4,BU003,SUP027,IT Applications,Critical,SaaS,Internal,6305,2020,true,false
+APP0111,Secure Contact Center 3,BU004,SUP028,IT Applications,Medium,Public cloud,Confidential,5286,2020,true,true
+APP0112,Smart Contact Center 1,BU001,SUP040,IT Security,Medium,SaaS,Restricted,5976,2022,false,false
+APP0113,Open Mobile Banking 6,BU007,SUP032,IT Security,High,Public cloud,Internal,2943,2024,false,false
+APP0114,Digital Wealth Portal 6,BU008,SUP024,IT Applications,High,SaaS,Internal,3725,2018,true,true
+APP0115,Unified Regulatory Reporting 3,BU007,SUP014,IT Applications,Medium,SaaS,Internal,177,2014,false,true
+APP0116,Retail Contact Center 3,BU010,SUP033,IT Security,Critical,SaaS,Internal,2263,2021,false,true
+APP0117,Open Regulatory Reporting 5,BU006,SUP041,IT Security,Medium,SaaS,Confidential,4888,2012,false,false
+APP0118,Smart Contact Center 4,BU005,SUP014,IT Applications,Critical,Private cloud,Confidential,2913,2018,false,false
+APP0119,Secure Contact Center 4,BU004,SUP014,IT Applications,Medium,SaaS,Internal,5064,2017,false,false
+APP0120,Open Lease Admin 7,BU010,SUP039,IT Security,Medium,Private cloud,Confidential,5017,2018,true,false
+APP0121,Smart AML Monitoring 3,BU003,SUP027,IT Applications,High,SaaS,Restricted,3291,2016,true,true
+APP0122,Digital Mobile Banking 7,BU001,SUP037,IT Security,Medium,SaaS,Confidential,4847,2013,true,false
+APP0123,Secure Core Banking 4,BU002,SUP013,IT Applications,High,On-premise,Restricted,4964,2020,true,false
+APP0124,Cloud Data Platform 6,BU003,SUP003,IT Hosting,Low,SaaS,Restricted,4613,2014,true,false
+APP0125,Unified Risk Engine 1,BU006,SUP011,IT Applications,Medium,On-premise,Confidential,7936,2013,false,false
+APP0126,Digital Identity 4,BU004,SUP004,IT Hosting,High,SaaS,Confidential,6109,2016,false,false
+APP0127,Data KYC Onboarding 2,BU009,SUP039,IT Security,High,Private cloud,Confidential,5995,2015,true,false
+APP0128,Data Payments Hub 5,BU010,SUP038,IT Security,High,SaaS,Public,1829,2012,true,false
+APP0129,Retail Regulatory Reporting 3,BU001,SUP005,IT Hosting,Medium,SaaS,Restricted,1360,2015,true,false
+APP0130,Smart Payments Hub 6,BU001,SUP035,IT Security,High,SaaS,Confidential,1627,2019,false,false
+APP0131,Cloud Mortgage Origination 6,BU004,SUP013,IT Applications,High,SaaS,Public,6016,2016,true,false
+APP0132,Retail KYC Onboarding 2,BU001,SUP008,IT Hosting,Low,Public cloud,Internal,7344,2017,false,false
+APP0133,Cloud Mortgage Origination 4,BU009,SUP041,IT Security,High,SaaS,Confidential,5255,2012,false,false
+APP0134,Smart Contact Center 1,BU004,SUP024,IT Applications,Critical,Public cloud,Confidential,4961,2015,true,false
+APP0135,Data CRM 7,BU009,SUP005,IT Hosting,Medium,Public cloud,Internal,2180,2018,false,true
+APP0136,Unified Core Banking 8,BU004,SUP024,IT Applications,High,Public cloud,Internal,6721,2024,true,false
+APP0137,Cloud Mobile Banking 4,BU010,SUP036,IT Security,Critical,SaaS,Confidential,4694,2012,true,true
+APP0138,Core KYC Onboarding 2,BU002,SUP009,IT Hosting,High,Private cloud,Internal,2763,2017,true,false
+APP0139,Cloud KYC Onboarding 7,BU003,SUP015,IT Applications,Medium,On-premise,Public,7109,2022,true,false
+APP0140,Open CRM 7,BU005,SUP005,IT Hosting,Low,Private cloud,Confidential,1163,2025,true,false
+APP0141,Smart Payments Hub 8,BU004,SUP003,IT Hosting,Low,SaaS,Restricted,6453,2016,true,false
+APP0142,Group Mobile Banking 5,BU010,SUP021,IT Applications,High,SaaS,Internal,1750,2014,true,false
+APP0143,Secure Contact Center 4,BU006,SUP002,IT Hosting,High,Public cloud,Restricted,3463,2023,true,false
+APP0144,Data AML Monitoring 4,BU003,SUP040,IT Security,Medium,Public cloud,Confidential,2971,2016,true,false
+APP0145,Group Credit Decisioning 8,BU001,SUP023,IT Applications,High,SaaS,Confidential,3124,2022,true,false
+APP0146,Digital Wealth Portal 6,BU010,SUP032,IT Security,Medium,SaaS,Restricted,6780,2017,false,false
+APP0147,Unified Wealth Portal 8,BU001,SUP042,IT Security,Critical,SaaS,Confidential,4510,2014,true,false
+APP0148,Open Core Banking 3,BU005,SUP036,IT Security,Medium,Private cloud,Internal,6810,2019,true,true
+APP0149,Smart General Ledger 2,BU008,SUP019,IT Applications,High,On-premise,Restricted,7724,2023,false,false
+APP0150,Data Mobile Banking 7,BU006,SUP008,IT Hosting,Critical,Public cloud,Confidential,5111,2025,false,false
+APP0151,Digital CRM 8,BU004,SUP040,IT Security,High,Private cloud,Internal,6362,2021,false,true
+APP0152,Secure Credit Decisioning 6,BU010,SUP013,IT Applications,High,SaaS,Confidential,926,2017,false,true
+APP0153,Cloud Wealth Portal 4,BU005,SUP025,IT Applications,Medium,SaaS,Internal,1134,2014,false,false
+APP0154,Cloud Risk Engine 1,BU003,SUP005,IT Hosting,Low,Public cloud,Restricted,7075,2020,true,false
+APP0155,Open Mobile Banking 4,BU001,SUP016,IT Applications,Medium,SaaS,Confidential,7670,2019,false,true
+APP0156,Open Wealth Portal 1,BU004,SUP013,IT Applications,Medium,SaaS,Restricted,7496,2014,true,false
+APP0157,Secure Risk Engine 8,BU006,SUP037,IT Security,High,On-premise,Internal,523,2023,true,false
+APP0158,Digital Payments Hub 6,BU002,SUP008,IT Hosting,Low,Private cloud,Restricted,4960,2023,false,true
+APP0159,Smart Mobile Banking 8,BU008,SUP039,IT Security,Medium,On-premise,Confidential,7193,2022,true,false
+APP0160,Digital Mobile Banking 1,BU003,SUP021,IT Applications,High,SaaS,Confidential,5801,2018,false,false
+APP0161,Cloud Treasury 3,BU001,SUP004,IT Hosting,High,SaaS,Confidential,7806,2021,false,true
+APP0162,Open Core Banking 1,BU006,SUP040,IT Security,High,SaaS,Confidential,2927,2024,true,false
+APP0163,Unified Treasury 6,BU003,SUP034,IT Security,Medium,On-premise,Internal,6915,2013,true,false
+APP0164,Data Lease Admin 7,BU007,SUP004,IT Hosting,High,Public cloud,Internal,4939,2016,false,false
+APP0165,Group Regulatory Reporting 8,BU005,SUP007,IT Hosting,High,On-premise,Internal,1367,2023,true,false
+APP0166,Cloud Credit Decisioning 8,BU001,SUP005,IT Hosting,High,Public cloud,Confidential,7375,2017,true,false
+APP0167,Core Mortgage Origination 5,BU003,SUP011,IT Applications,Medium,Public cloud,Restricted,7851,2015,true,false
+APP0168,Open Mortgage Origination 4,BU008,SUP020,IT Applications,Medium,Public cloud,Restricted,6168,2020,true,false
+APP0169,Data Contact Center 5,BU007,SUP033,IT Security,Low,Private cloud,Confidential,3412,2012,true,true
+APP0170,Data Regulatory Reporting 2,BU006,SUP031,IT Applications,Critical,Public cloud,Confidential,1812,2024,true,true
+APP0171,Digital Identity 4,BU010,SUP005,IT Hosting,High,Public cloud,Restricted,2344,2022,false,true
+APP0172,Retail Mobile Banking 2,BU008,SUP032,IT Security,High,SaaS,Internal,3071,2013,false,false
+APP0173,Retail Data Platform 5,BU001,SUP007,IT Hosting,High,Private cloud,Internal,5988,2018,true,false
+APP0174,Data General Ledger 4,BU002,SUP035,IT Security,High,SaaS,Confidential,1414,2016,true,true
+APP0175,Data Treasury 8,BU005,SUP001,IT Hosting,High,Private cloud,Restricted,1903,2017,false,false
+APP0176,Secure Lease Admin 8,BU007,SUP021,IT Applications,Medium,On-premise,Confidential,2883,2018,true,true
+APP0177,Secure AML Monitoring 4,BU005,SUP025,IT Applications,High,Public cloud,Restricted,4553,2025,true,false
+APP0178,Unified Treasury 7,BU001,SUP005,IT Hosting,Low,Private cloud,Internal,1042,2017,true,false
+APP0179,Smart Lease Admin 5,BU010,SUP027,IT Applications,High,SaaS,Internal,2384,2022,false,false
+APP0180,Unified Treasury 2,BU001,SUP003,IT Hosting,Medium,SaaS,Restricted,7833,2015,false,true

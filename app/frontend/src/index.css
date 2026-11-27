@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=DM+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Light theme */
+  --bg-light: #F9F7F4;
+  --surface-light: #FFFFFF;
+  --text-light: #0B2026;
+  --border-light: #E5E3DE;
+  --accent-light: #FF3621;
+
+  /* Dark theme */
+  --bg-dark: #0B2026;
+  --surface-dark: #102A31;
+  --text-dark: #F9F7F4;
+  --border-dark: #1F3D45;
+  --accent-dark: #FF3621;
+}
+
+html {
+  @apply bg-oat text-navy;
+}
+
+html.dark {
+  @apply bg-navy text-oat;
+}
+
+body {
+  @apply m-0 antialiased;
+}
+
+#root {
+  @apply min-h-screen flex flex-col;
+}
+
+* {
+  @apply border-gray-200 dark:border-gray-800;
+}
+
+@layer components {
+  .card {
+    @apply rounded-xl bg-white dark:bg-slate-900 border border-gray-200 dark:border-gray-800 shadow-sm;
+  }
+
+  .btn-primary {
+    @apply px-4 py-2 rounded-lg bg-lava text-white font-medium hover:opacity-90 transition-opacity;
+  }
+
+  .btn-secondary {
+    @apply px-4 py-2 rounded-lg bg-gray-200 dark:bg-gray-800 text-navy dark:text-oat font-medium hover:opacity-80 transition-opacity;
+  }
+
+  .badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+  }
+}

@@ -1,0 +1,49 @@
+supplier_id,supplier_name,primary_category,hq_country,region,tier,is_sole_source,market_alternatives,esg_rating,founded_year,gartner_mq_leader,relationship_since,diversity_owned
+SUP001,AWS,IT Hosting,United States,Americas,Strategic,false,3,B,2006,Strategic Cloud Platform Services,2006,false
+SUP002,Microsoft Azure,IT Hosting,United States,Americas,Strategic,false,3,B,2010,Strategic Cloud Platform Services,2018,false
+SUP003,Google Cloud,IT Hosting,United States,Americas,Preferred,false,3,A,2008,Strategic Cloud Platform Services,2006,true
+SUP004,Oracle Cloud Infrastructure,IT Hosting,United States,Americas,Preferred,false,3,C,2016,Strategic Cloud Platform Services,2017,false
+SUP005,Dell Technologies,IT Hosting,United States,Americas,Preferred,false,3,C,1984,Enterprise Storage Platforms,2018,false
+SUP006,NetApp,IT Hosting,United States,Americas,Preferred,false,3,B,1992,Enterprise Storage Platforms,2018,false
+SUP007,Pure Storage,IT Hosting,United States,Americas,Tactical,false,3,A,2009,Enterprise Storage Platforms,2020,false
+SUP008,HPE (Aruba),IT Hosting,United States,Americas,Preferred,false,2,B,2015,Enterprise Wired and Wireless LAN Infrastructure,2013,false
+SUP009,Juniper Networks,IT Hosting,United States,Americas,Tactical,false,2,B,1996,Enterprise Wired and Wireless LAN Infrastructure,2019,false
+SUP010,Microsoft,IT Applications,United States,Americas,Strategic,true,1,B,1975,Unified Communications as a Service,2016,false
+SUP011,SAP,IT Applications,Germany,EMEA,Strategic,true,1,B,1972,Cloud ERP for Service-Centric Enterprises,2013,false
+SUP012,Workday,IT Applications,United States,Americas,Preferred,false,2,A,2005,"Cloud HCM Suites for 1,000+ Employee Enterprises",2009,true
+SUP013,Salesforce,IT Applications,United States,Americas,Strategic,false,2,A,1999,Sales Force Automation Platforms,2020,false
+SUP014,ServiceNow,IT Applications,United States,Americas,Strategic,true,1,B,2004,Enterprise Low-Code Application Platforms,2019,false
+SUP015,Databricks,IT Applications,United States,Americas,Preferred,false,2,A,2013,Data Science and Machine Learning Platforms,2017,false
+SUP016,Informatica,IT Applications,United States,Americas,Preferred,false,2,B,1993,Integration Platform as a Service,2011,false
+SUP017,Boomi,IT Applications,United States,Americas,Tactical,false,3,B,2000,Integration Platform as a Service,2017,false
+SUP018,Atlassian,IT Applications,Australia,APAC,Preferred,false,3,B,2002,DevOps Platforms,2019,false
+SUP019,GitLab,IT Applications,United States,Americas,Tactical,false,3,A,2014,DevOps Platforms,2013,false
+SUP020,OutSystems,IT Applications,Portugal,EMEA,Preferred,true,1,B,2001,Enterprise Low-Code Application Platforms,2005,false
+SUP021,Mendix,IT Applications,Netherlands,EMEA,Tactical,false,2,A,2005,Enterprise Low-Code Application Platforms,2021,false
+SUP022,Appian,IT Applications,United States,Americas,Niche,false,3,B,1999,Enterprise Low-Code Application Platforms,2018,false
+SUP023,Genesys,IT Applications,United States,Americas,Preferred,false,2,C,1990,Contact Center as a Service,2021,false
+SUP024,NiCE,IT Applications,Israel,EMEA,Tactical,false,2,B,1986,Contact Center as a Service,2011,false
+SUP025,Zoom,IT Applications,United States,Americas,Tactical,false,3,B,2011,Unified Communications as a Service,2013,false
+SUP026,Coupa,IT Applications,United States,Americas,Preferred,false,2,B,2006,Source-to-Pay Suites,2007,false
+SUP027,Ivalua,IT Applications,France,EMEA,Niche,false,3,A,2000,Source-to-Pay Suites,2015,false
+SUP028,Sirion,IT Applications,United States,Americas,Niche,false,3,B,2012,Contract Life Cycle Management,2017,false
+SUP029,Qlik,IT Applications,United States,Americas,Tactical,false,3,B,1993,Analytics and BI Platforms,2016,false
+SUP030,Datadog,IT Applications,United States,Americas,Preferred,false,3,B,2010,Observability Platforms,2017,false
+SUP031,Dynatrace,IT Applications,United States,Americas,Tactical,false,3,B,2005,Observability Platforms,2012,false
+SUP032,CrowdStrike,IT Security,United States,Americas,Preferred,false,3,A,2011,Endpoint Protection Platforms,2019,false
+SUP033,SentinelOne,IT Security,United States,Americas,Tactical,false,3,B,2013,Endpoint Protection Platforms,2009,false
+SUP034,Palo Alto Networks,IT Security,United States,Americas,Preferred,false,3,B,2005,Security Service Edge,2017,false
+SUP035,Zscaler,IT Security,United States,Americas,Preferred,false,2,B,2007,Security Service Edge,2019,false
+SUP036,Netskope,IT Security,United States,Americas,Tactical,false,2,B,2012,Security Service Edge,2005,false
+SUP037,Fortinet,IT Security,United States,Americas,Preferred,false,3,C,2000,Enterprise Wired and Wireless LAN Infrastructure,2013,false
+SUP038,Okta,IT Security,United States,Americas,Preferred,false,3,B,2009,Access Management,2017,false
+SUP039,Ping Identity,IT Security,United States,Americas,Tactical,false,3,B,2002,Access Management,2014,false
+SUP040,CyberArk,IT Security,Israel,EMEA,Preferred,true,1,B,1999,Privileged Access Management,2015,true
+SUP041,BeyondTrust,IT Security,United States,Americas,Niche,false,2,B,1985,Privileged Access Management,2012,false
+SUP042,Splunk,IT Security,United States,Americas,Preferred,true,1,B,2003,Security Information and Event Management,2017,false
+SUP043,Accenture,IT Services,Ireland,EMEA,Strategic,false,3,A,1989,Public Cloud IT Transformation Services,2006,false
+SUP044,Capgemini,IT Services,France,EMEA,Strategic,false,3,B,1967,Public Cloud IT Transformation Services,2018,false
+SUP045,Deloitte,IT Services,United Kingdom,EMEA,Preferred,false,3,B,1845,Public Cloud IT Transformation Services,2006,false
+SUP046,TCS,IT Services,India,APAC,Strategic,false,3,B,1968,Public Cloud IT Transformation Services,2015,true
+SUP047,Infosys,IT Services,India,APAC,Preferred,false,3,B,1981,Public Cloud IT Transformation Services,2011,false
+SUP048,Cognizant,IT Services,United States,Americas,Preferred,false,3,B,1994,Public Cloud IT Transformation Services,2012,false

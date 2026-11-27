@@ -1,0 +1,149 @@
+assessment_id,supplier_id,assessment_date,risk_domain,risk_score,risk_rating,status,regulatory_framework,reviewer,days_to_complete
+RA00001,SUP041,2025-02-08,Concentration,5,Critical,Accepted,EBA Outsourcing Guidelines,Lotte Verbeke,63
+RA00002,SUP041,2025-01-05,Business continuity / exit,4,High,In review,NIS2,Maxime Renard,61
+RA00003,SUP045,2026-03-30,Business continuity / exit,2,Low,Open,DORA,Jeroen Bakker,85
+RA00004,SUP045,2025-10-12,Financial viability,4,High,Open,NIS2,Lotte Verbeke,28
+RA00005,SUP045,2025-07-30,Data privacy (GDPR),1,Low,In review,GDPR,Pieter Claes,81
+RA00006,SUP045,2025-10-01,Cyber security,1,Low,In review,GDPR,Daan Smit,88
+RA00007,SUP045,2026-01-30,Concentration,3,Medium,Mitigated,ISO 27001,Camille Lambert,83
+RA00008,SUP006,2025-12-14,ICT third-party risk (DORA),5,Critical,Mitigated,GDPR,Femke Visser,7
+RA00009,SUP006,2026-05-07,Data privacy (GDPR),3,Medium,Open,EBA Outsourcing Guidelines,Maxime Renard,72
+RA00010,SUP006,2025-07-17,Cyber security,2,Low,Open,DORA,Femke Visser,7
+RA00011,SUP006,2025-10-26,ESG / Responsible procurement,4,High,Mitigated,DORA,Camille Lambert,63
+RA00012,SUP013,2025-04-07,Data privacy (GDPR),2,Low,In review,ISO 27001,Nora El Amrani,67
+RA00013,SUP013,2025-09-17,ICT third-party risk (DORA),2,Low,In review,EBA Outsourcing Guidelines,Sanne de Vries,24
+RA00014,SUP013,2025-10-17,Business continuity / exit,1,Low,Accepted,GDPR,Pieter Claes,9
+RA00015,SUP034,2025-10-29,ICT third-party risk (DORA),1,Low,Accepted,GDPR,Ines Peeters,57
+RA00016,SUP034,2025-02-01,ESG / Responsible procurement,5,Critical,Accepted,ISO 27001,Ines Peeters,93
+RA00017,SUP034,2025-12-15,Cyber security,4,High,In review,GDPR,Sanne de Vries,26
+RA00018,SUP034,2024-12-10,Concentration,4,High,Mitigated,DORA,Daan Smit,78
+RA00019,SUP024,2025-10-09,Concentration,1,Low,Open,EU AI Act,Jeroen Bakker,84
+RA00020,SUP024,2025-06-15,Financial viability,1,Low,Mitigated,EBA Outsourcing Guidelines,Ines Peeters,27
+RA00021,SUP008,2025-01-25,Data privacy (GDPR),1,Low,Open,EBA Outsourcing Guidelines,Pieter Claes,12
+RA00022,SUP008,2025-03-07,ICT third-party risk (DORA),5,Critical,Mitigated,GDPR,Thomas Janssens,70
+RA00023,SUP008,2025-10-24,Business continuity / exit,2,Low,Mitigated,GDPR,Sanne de Vries,41
+RA00024,SUP008,2026-03-21,Cyber security,4,High,Accepted,ISO 27001,Camille Lambert,71
+RA00025,SUP008,2025-06-15,Financial viability,2,Low,Mitigated,EBA Outsourcing Guidelines,Bram Willems,41
+RA00026,SUP029,2025-11-01,Concentration,5,Critical,Mitigated,EBA Outsourcing Guidelines,Daan Smit,8
+RA00027,SUP029,2025-05-12,Data privacy (GDPR),5,Critical,Open,EBA Outsourcing Guidelines,Yara Hendriks,6
+RA00028,SUP029,2025-06-01,Financial viability,1,Low,In review,DORA,Maxime Renard,75
+RA00029,SUP029,2025-07-24,ICT third-party risk (DORA),2,Low,Mitigated,EU AI Act,Yara Hendriks,15
+RA00030,SUP029,2026-02-04,ESG / Responsible procurement,4,High,In review,DORA,Yara Hendriks,82
+RA00031,SUP005,2025-02-12,ICT third-party risk (DORA),5,Critical,Mitigated,EBA Outsourcing Guidelines,Daan Smit,49
+RA00032,SUP005,2026-02-28,Financial viability,5,Critical,Mitigated,EU AI Act,Nora El Amrani,44
+RA00033,SUP028,2026-05-12,Business continuity / exit,3,Medium,Accepted,DORA,Nora El Amrani,71
+RA00034,SUP028,2024-12-17,Cyber security,4,High,Open,ISO 27001,Maxime Renard,64
+RA00035,SUP028,2025-09-27,ICT third-party risk (DORA),4,High,In review,DORA,Elise Dubois,31
+RA00036,SUP028,2025-10-24,Concentration,2,Low,Open,NIS2,Sanne de Vries,45
+RA00037,SUP028,2025-10-22,ESG / Responsible procurement,4,High,Mitigated,GDPR,Nora El Amrani,7
+RA00038,SUP009,2026-04-28,ESG / Responsible procurement,3,Medium,Mitigated,ISO 27001,Pieter Claes,74
+RA00039,SUP009,2025-08-15,Cyber security,5,Critical,Mitigated,EBA Outsourcing Guidelines,Femke Visser,72
+RA00040,SUP048,2026-05-31,Cyber security,1,Low,Mitigated,GDPR,Nora El Amrani,28
+RA00041,SUP048,2025-05-31,Data privacy (GDPR),3,Medium,Mitigated,ISO 27001,Elise Dubois,75
+RA00042,SUP048,2025-11-21,Financial viability,2,Low,Accepted,ISO 27001,Daan Smit,78
+RA00043,SUP048,2025-01-24,Concentration,5,Critical,Accepted,DORA,Jeroen Bakker,40
+RA00044,SUP048,2025-04-23,Business continuity / exit,1,Low,Mitigated,GDPR,Daan Smit,39
+RA00045,SUP040,2026-05-13,Financial viability,2,Low,Accepted,NIS2,Maxime Renard,56
+RA00046,SUP040,2026-03-06,Data privacy (GDPR),4,High,Mitigated,EBA Outsourcing Guidelines,Bram Willems,24
+RA00047,SUP040,2026-05-17,ICT third-party risk (DORA),5,Critical,Open,ISO 27001,Bram Willems,87
+RA00048,SUP040,2025-10-10,Cyber security,3,Medium,Open,GDPR,Yara Hendriks,28
+RA00049,SUP014,2024-12-13,ICT third-party risk (DORA),1,Low,Mitigated,NIS2,Lotte Verbeke,60
+RA00050,SUP014,2025-07-03,Business continuity / exit,4,High,Open,GDPR,Nora El Amrani,85
+RA00051,SUP035,2025-12-21,ICT third-party risk (DORA),1,Low,Open,EU AI Act,Femke Visser,14
+RA00052,SUP035,2025-11-08,Financial viability,3,Medium,Open,DORA,Maxime Renard,92
+RA00053,SUP035,2026-01-21,Business continuity / exit,3,Medium,Accepted,DORA,Ines Peeters,13
+RA00054,SUP047,2025-06-10,Data privacy (GDPR),3,Medium,Open,EBA Outsourcing Guidelines,Elise Dubois,82
+RA00055,SUP047,2025-05-22,ESG / Responsible procurement,4,High,Mitigated,DORA,Pieter Claes,77
+RA00056,SUP047,2025-01-12,ICT third-party risk (DORA),3,Medium,Mitigated,DORA,Camille Lambert,94
+RA00057,SUP019,2025-02-16,Concentration,4,High,Mitigated,ISO 27001,Daan Smit,54
+RA00058,SUP019,2025-03-27,ESG / Responsible procurement,1,Low,Accepted,NIS2,Elise Dubois,77
+RA00059,SUP007,2025-03-07,Business continuity / exit,1,Low,In review,GDPR,Arnaud Lejeune,63
+RA00060,SUP007,2025-06-07,ICT third-party risk (DORA),5,Critical,Open,GDPR,Ines Peeters,93
+RA00061,SUP007,2025-01-15,Cyber security,1,Low,Mitigated,EU AI Act,Ines Peeters,25
+RA00062,SUP007,2025-01-11,Financial viability,4,High,In review,GDPR,Thomas Janssens,34
+RA00063,SUP007,2025-12-01,Concentration,5,Critical,Mitigated,NIS2,Femke Visser,75
+RA00064,SUP042,2025-06-01,Concentration,4,High,Open,ISO 27001,Ines Peeters,44
+RA00065,SUP042,2026-02-16,ICT third-party risk (DORA),5,Critical,Accepted,NIS2,Lotte Verbeke,44
+RA00066,SUP044,2025-03-23,ESG / Responsible procurement,1,Low,Mitigated,GDPR,Thomas Janssens,65
+RA00067,SUP044,2026-01-09,Concentration,3,Medium,Mitigated,EBA Outsourcing Guidelines,Camille Lambert,12
+RA00068,SUP044,2025-02-10,Data privacy (GDPR),4,High,Accepted,ISO 27001,Bram Willems,75
+RA00069,SUP036,2025-07-26,Cyber security,2,Low,Open,NIS2,Ines Peeters,23
+RA00070,SUP036,2026-03-26,ICT third-party risk (DORA),4,High,Mitigated,EBA Outsourcing Guidelines,Arnaud Lejeune,83
+RA00071,SUP033,2026-04-18,Data privacy (GDPR),1,Low,Mitigated,EBA Outsourcing Guidelines,Lotte Verbeke,24
+RA00072,SUP033,2026-02-26,Financial viability,3,Medium,Open,EBA Outsourcing Guidelines,Nora El Amrani,25
+RA00073,SUP033,2026-05-25,Business continuity / exit,3,Medium,Accepted,NIS2,Femke Visser,53
+RA00074,SUP030,2026-01-25,ICT third-party risk (DORA),4,High,Open,NIS2,Sanne de Vries,14
+RA00075,SUP030,2025-07-17,Cyber security,2,Low,Accepted,NIS2,Sanne de Vries,6
+RA00076,SUP021,2026-04-06,Financial viability,3,Medium,Accepted,DORA,Pieter Claes,71
+RA00077,SUP021,2025-06-27,ICT third-party risk (DORA),2,Low,Open,EU AI Act,Elise Dubois,8
+RA00078,SUP021,2025-02-02,Concentration,2,Low,Mitigated,EBA Outsourcing Guidelines,Daan Smit,29
+RA00079,SUP021,2025-12-24,Business continuity / exit,3,Medium,Mitigated,GDPR,Sanne de Vries,19
+RA00080,SUP021,2025-07-24,ESG / Responsible procurement,2,Low,In review,NIS2,Bram Willems,8
+RA00081,SUP031,2025-08-06,Data privacy (GDPR),5,Critical,Accepted,EBA Outsourcing Guidelines,Nora El Amrani,56
+RA00082,SUP031,2026-02-10,Concentration,2,Low,Mitigated,NIS2,Femke Visser,43
+RA00083,SUP031,2024-12-17,ESG / Responsible procurement,4,High,Accepted,NIS2,Camille Lambert,74
+RA00084,SUP037,2025-07-30,Concentration,5,Critical,Accepted,EBA Outsourcing Guidelines,Daan Smit,22
+RA00085,SUP037,2026-03-11,Financial viability,5,Critical,Mitigated,DORA,Jeroen Bakker,50
+RA00086,SUP017,2026-01-31,Data privacy (GDPR),5,Critical,Mitigated,EBA Outsourcing Guidelines,Yara Hendriks,68
+RA00087,SUP017,2025-06-23,ICT third-party risk (DORA),5,Critical,Mitigated,GDPR,Femke Visser,34
+RA00088,SUP017,2026-05-07,Financial viability,1,Low,Open,DORA,Thomas Janssens,68
+RA00089,SUP023,2024-12-20,Financial viability,3,Medium,Mitigated,EBA Outsourcing Guidelines,Sanne de Vries,40
+RA00090,SUP023,2025-07-07,ICT third-party risk (DORA),4,High,Mitigated,EU AI Act,Pieter Claes,82
+RA00091,SUP023,2025-11-13,ESG / Responsible procurement,2,Low,Mitigated,EBA Outsourcing Guidelines,Pieter Claes,43
+RA00092,SUP023,2026-03-10,Business continuity / exit,3,Medium,In review,DORA,Bram Willems,8
+RA00093,SUP046,2026-05-31,Concentration,5,Critical,Mitigated,ISO 27001,Elise Dubois,72
+RA00094,SUP046,2026-03-05,ESG / Responsible procurement,3,Medium,Accepted,GDPR,Daan Smit,65
+RA00095,SUP046,2025-05-17,Data privacy (GDPR),5,Critical,Open,EBA Outsourcing Guidelines,Bram Willems,38
+RA00096,SUP046,2025-05-07,ICT third-party risk (DORA),1,Low,Mitigated,ISO 27001,Yara Hendriks,48
+RA00097,SUP010,2025-05-03,Data privacy (GDPR),4,High,Open,EBA Outsourcing Guidelines,Thomas Janssens,91
+RA00098,SUP010,2024-12-13,ICT third-party risk (DORA),2,Low,Accepted,EBA Outsourcing Guidelines,Femke Visser,70
+RA00099,SUP010,2026-03-03,Financial viability,4,High,Mitigated,NIS2,Camille Lambert,23
+RA00100,SUP010,2025-09-07,ESG / Responsible procurement,4,High,In review,DORA,Arnaud Lejeune,84
+RA00101,SUP010,2025-07-29,Concentration,4,High,In review,ISO 27001,Nora El Amrani,90
+RA00102,SUP032,2025-02-24,Cyber security,3,Medium,Open,NIS2,Elise Dubois,62
+RA00103,SUP032,2025-01-16,Financial viability,4,High,Mitigated,EBA Outsourcing Guidelines,Jeroen Bakker,46
+RA00104,SUP011,2025-03-29,Concentration,4,High,Open,EU AI Act,Daan Smit,62
+RA00105,SUP011,2026-04-28,Financial viability,3,Medium,In review,DORA,Daan Smit,90
+RA00106,SUP011,2025-03-01,ESG / Responsible procurement,4,High,Mitigated,EBA Outsourcing Guidelines,Jeroen Bakker,80
+RA00107,SUP011,2025-11-22,Data privacy (GDPR),1,Low,Open,EBA Outsourcing Guidelines,Daan Smit,28
+RA00108,SUP011,2025-06-23,ICT third-party risk (DORA),2,Low,Open,EBA Outsourcing Guidelines,Daan Smit,79
+RA00109,SUP016,2025-09-28,ICT third-party risk (DORA),5,Critical,Mitigated,NIS2,Elise Dubois,49
+RA00110,SUP016,2025-01-23,Business continuity / exit,2,Low,In review,GDPR,Maxime Renard,64
+RA00111,SUP016,2025-12-12,Concentration,2,Low,Open,EBA Outsourcing Guidelines,Maxime Renard,54
+RA00112,SUP002,2024-12-30,Cyber security,4,High,Mitigated,GDPR,Maxime Renard,90
+RA00113,SUP002,2025-11-30,Data privacy (GDPR),5,Critical,In review,EU AI Act,Bram Willems,79
+RA00114,SUP002,2025-05-13,Financial viability,5,Critical,Open,EBA Outsourcing Guidelines,Camille Lambert,25
+RA00115,SUP002,2025-06-23,ICT third-party risk (DORA),1,Low,Mitigated,NIS2,Bram Willems,6
+RA00116,SUP038,2026-03-02,Financial viability,4,High,In review,ISO 27001,Yara Hendriks,42
+RA00117,SUP038,2025-06-20,ESG / Responsible procurement,1,Low,Open,EBA Outsourcing Guidelines,Pieter Claes,9
+RA00118,SUP038,2025-08-08,Concentration,4,High,Mitigated,EU AI Act,Maxime Renard,55
+RA00119,SUP004,2025-12-06,Concentration,4,High,Mitigated,EBA Outsourcing Guidelines,Lotte Verbeke,35
+RA00120,SUP004,2025-07-18,ICT third-party risk (DORA),1,Low,Open,GDPR,Elise Dubois,61
+RA00121,SUP004,2026-05-27,Data privacy (GDPR),1,Low,Open,ISO 27001,Elise Dubois,43
+RA00122,SUP004,2025-01-13,ESG / Responsible procurement,2,Low,Open,EBA Outsourcing Guidelines,Bram Willems,81
+RA00123,SUP004,2025-05-19,Cyber security,3,Medium,In review,EU AI Act,Pieter Claes,42
+RA00124,SUP022,2025-03-05,Financial viability,2,Low,Accepted,EU AI Act,Camille Lambert,48
+RA00125,SUP022,2026-03-21,Data privacy (GDPR),1,Low,Mitigated,DORA,Yara Hendriks,94
+RA00126,SUP015,2026-03-22,ESG / Responsible procurement,1,Low,Mitigated,EBA Outsourcing Guidelines,Bram Willems,59
+RA00127,SUP015,2026-01-24,Cyber security,5,Critical,Mitigated,NIS2,Daan Smit,27
+RA00128,SUP018,2025-06-30,Financial viability,1,Low,Mitigated,DORA,Lotte Verbeke,48
+RA00129,SUP018,2025-11-05,Concentration,4,High,Accepted,ISO 27001,Daan Smit,70
+RA00130,SUP018,2025-03-26,ESG / Responsible procurement,1,Low,Mitigated,EBA Outsourcing Guidelines,Camille Lambert,30
+RA00131,SUP018,2025-11-09,Cyber security,1,Low,Mitigated,ISO 27001,Yara Hendriks,14
+RA00132,SUP012,2025-12-06,Cyber security,3,Medium,Accepted,EBA Outsourcing Guidelines,Pieter Claes,38
+RA00133,SUP012,2025-02-18,Financial viability,4,High,Mitigated,EBA Outsourcing Guidelines,Yara Hendriks,94
+RA00134,SUP012,2025-10-03,ICT third-party risk (DORA),4,High,In review,EU AI Act,Nora El Amrani,73
+RA00135,SUP012,2025-01-13,ESG / Responsible procurement,5,Critical,Mitigated,NIS2,Jeroen Bakker,71
+RA00136,SUP012,2025-04-14,Business continuity / exit,2,Low,In review,ISO 27001,Thomas Janssens,92
+RA00137,SUP025,2025-11-21,Financial viability,4,High,Mitigated,EBA Outsourcing Guidelines,Daan Smit,31
+RA00138,SUP025,2025-06-23,Cyber security,4,High,Mitigated,GDPR,Thomas Janssens,81
+RA00139,SUP001,2026-02-22,Data privacy (GDPR),4,High,Open,GDPR,Ines Peeters,68
+RA00140,SUP001,2025-01-28,Financial viability,4,High,Accepted,EBA Outsourcing Guidelines,Elise Dubois,10
+RA00141,SUP043,2025-02-23,Data privacy (GDPR),3,Medium,Mitigated,ISO 27001,Femke Visser,33
+RA00142,SUP043,2025-10-06,Business continuity / exit,2,Low,Accepted,GDPR,Elise Dubois,40
+RA00143,SUP043,2025-07-22,Financial viability,3,Medium,Mitigated,NIS2,Pieter Claes,6
+RA00144,SUP003,2026-01-08,ICT third-party risk (DORA),5,Critical,Mitigated,DORA,Camille Lambert,62
+RA00145,SUP003,2026-03-31,ESG / Responsible procurement,4,High,In review,EBA Outsourcing Guidelines,Lotte Verbeke,23
+RA00146,SUP026,2025-04-22,Financial viability,2,Low,Mitigated,EBA Outsourcing Guidelines,Sanne de Vries,17
+RA00147,SUP026,2025-08-11,ICT third-party risk (DORA),2,Low,Mitigated,ISO 27001,Femke Visser,37
+RA00148,SUP026,2025-10-19,Cyber security,3,Medium,Mitigated,EU AI Act,Sanne de Vries,65
